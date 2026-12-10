@@ -1,6 +1,6 @@
 # MANIFEST
 
-58 files besides this one, 2,631,843 bytes in all, with the SHA-256 of each file.
+58 files besides this one, 2,632,481 bytes in all, with the SHA-256 of each file.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
@@ -11,11 +11,11 @@
 | `code/fig2_rho_pools.py` | 30,142 | `e590c629819deb274720946cea01a3c4941679795d07e8006c07e123ebe5a0d6` |
 | `code/fig3_item_person.py` | 26,605 | `2234ef1039f82ecc8541437c40fd0e8f848205be55a175d92624899a006e4e2a` |
 | `code/fig4_size.py` | 14,769 | `71a79259a45c641f1cb5e2ac2180dba56be6c96dd284325abe42330603c92d5c` |
-| `code/fig5_checks.py` | 28,079 | `c5d0ce6dd71944c908ef67d636e494768913a0a8a63e3626538c68701b092dc5` |
+| `code/fig5_checks.py` | 28,079 | `0b07968ba6d62f1537b49e50615101339b37d42f4f59e8f695ee78f1658cd6c7` |
 | `code/fig6_rho_vs_p.py` | 44,865 | `68527a11d7f6f4121fc15c38e2b184de484885492f6847da078cb51a65af2cea` |
 | `code/fig7_contrasts.py` | 23,394 | `cf6f6228e46ddd57f5ae70aadd3933c3edc818d2f4daf8eb167e19239958cae4` |
 | `code/fig_item_rates.py` | 16,026 | `e0f65beb8cf8de35e39f41d0971e5fb8e514c5fb604cd82f3a1fe52ce6b961c1` |
-| `code/make_tables.py` | 151,164 | `592931153bb36edc32d4fa3cc11226a95f86a39a94b02ae227c9f7361adcf70c` |
+| `code/make_tables.py` | 151,802 | `455ea8bacc4b4b5ff0b208ab7ce46519fc7c7ed19dd2d32c560300f17b8cda21` |
 | `code/numbers_map.py` | 117,786 | `4fe9e5e149c76f3b4db6faf5369a59de2e24a63f63452082d58037843cba9639` |
 | `code/r1_chain_twoway.py` | 14,464 | `a3ec23984074d2c5d84536c8703033b35b1be814440bb80c5c534bf39d91ce10` |
 | `code/r1_coppe_check.py` | 4,235 | `c867178245e331b1115ad5605d0453141f6a62cbcd92c3f0e247c98e6688d526` |

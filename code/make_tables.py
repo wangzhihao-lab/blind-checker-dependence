@@ -132,8 +132,14 @@ def rag(cell: str) -> str:
     return r"\raggedright " + cell
 
 
+FILL = r"@{\extracolsep{\fill}}"  # after the first column of a table set at the full text width
+
+
 def tabular(spec: str, head: list[str], body: list[str]) -> str:
     """The tabular body with booktabs rules; ``head`` may be empty when the body carries its own headers.
+
+    A spec that contains ``FILL`` gives a ``tabular*`` of the text width (tables of the main text), whose italic
+    block headings start flush left.
 
     When the first column is a ``p{}`` column, its cells are set ragged right (no extra package needed:
     the first column never ends a row).
@@ -143,10 +149,14 @@ def tabular(spec: str, head: list[str], body: list[str]) -> str:
 
     if spec.lstrip("@{}").startswith("p{"):
         head, body = [rag(x) for x in head], [rag(x) for x in body]
-    lines = [f"\\begin{{tabular}}{{{spec}}}", r"\toprule"]
+    full = FILL in spec
+    if full:
+        body = [x.replace(r"}{l}{\textit", r"}{@{}l}{\textit") for x in body]
+    env, width = ("tabular*", r"{\textwidth}") if full else ("tabular", "")
+    lines = [f"\\begin{{{env}}}{width}{{{spec}}}", r"\toprule"]
     if head:
         lines += head + [r"\midrule"]
-    lines += body + [r"\bottomrule", r"\end{tabular}", ""]
+    lines += body + [r"\bottomrule", f"\\end{{{env}}}", ""]
     return "\n".join(lines)
 
 
@@ -174,10 +184,10 @@ TARGET: dict[str, tuple[str, str, float | None]] = {
     "tabJ_sameperson": (SUPP_CLASS, "table", 16.0 * CM_PT),
 }
 # font size at which each table is set in the paper
-SECTION_SIZE = {"tab2_studies": "small", "tab3_forensic": "footnotesize", "tab4_inspection": "footnotesize",
-                "tab5_contrasts": "small", "tab6_example": "small", "tab7_published": "small",
+SECTION_SIZE = {"tab2_studies": "footnotesize", "tab3_forensic": "footnotesize", "tab4_inspection": "footnotesize",
+                "tab5_contrasts": "footnotesize", "tab6_example": "footnotesize", "tab7_published": "footnotesize",
                 "tabA_transcription": "footnotesize", "tabB_coverage": "footnotesize", "tabC_sizes": "footnotesize",
-                "tab8_levels": "small", "tabD_levelpools": "footnotesize", "tabE_decomp": "footnotesize",
+                "tab8_levels": "footnotesize", "tabD_levelpools": "footnotesize", "tabE_decomp": "footnotesize",
                 "tabF_cross": "footnotesize", "tabG_sens5": "footnotesize", "tabH_notinsp": "footnotesize",
                 "tabI_sacada": "footnotesize", "tabJ_sameperson": "footnotesize"}
 # landscape page of the supplementary material: usable height (its text width) is 360 pt, about 345 pt with the caption;
@@ -199,8 +209,13 @@ def write_shell(d: Path, table: Path, name: str) -> tuple[Path, int, float | Non
     """
     d.mkdir(parents=True, exist_ok=True)
     cls, env, limit = TARGET.get(name, (MAIN_CLASS, "table*", None))
-    parts = re.findall(r"\\begin\{tabular\}.*?\\end\{tabular\}", table.read_text(encoding="utf-8"), re.DOTALL)
+    # a tabular* is measured at its natural width, with the column padding that main.tex sets
+    source = table.read_text(encoding="utf-8").replace(r"\begin{tabular*}{\textwidth}", r"\begin{tabular}")
+    source = source.replace(r"\end{tabular*}", r"\end{tabular}").replace(FILL, "")
+    parts = re.findall(r"\\begin\{tabular\}.*?\\end\{tabular\}", source, re.DOTALL)
     lines = [cls, r"\usepackage{amsmath,amssymb,booktabs,microtype,pdflscape}", r"\begin{document}"]
+    if cls == MAIN_CLASS:
+        lines.insert(2, r"\setlength{\tabcolsep}{3pt}")
     for k, part in enumerate(parts):
         pf = d / f"{name}_part{k}.tex"
         pf.write_text(part + "\n", encoding="utf-8")
@@ -528,7 +543,7 @@ def table3(r: Reader, ck: Checker, spike: Path, j_seen: dict[str, float] | None 
         ck.note(f"T3 rare handwriting rows = the handwriting points of fig6_rho_vs_p.py (HW_POINTS): {sorted(fig6_hw)}")
     else:
         ck.problem(f"T3 rare handwriting rows {sorted(HW_COUNTED)} differ from fig6 HW_POINTS {sorted(fig6_hw)}")
-    return tabular("@{}p{2.6cm}rrrrrccrc@{}", head, body), len(rows) + len(COUNTED) + len(HW_COUNTED), 10
+    return tabular("@{}p{143pt}" + FILL + "rrrrrccrc@{}", head, body), len(rows) + len(COUNTED) + len(HW_COUNTED), 10
 
 
 def fig6_hw_modes(path: Path) -> set[str]:
@@ -732,7 +747,7 @@ def table4(r: Reader, ck: Checker, spencer: Path, spike: Path, flaws: dict[tuple
         ck.n_ok += 1
     else:
         ck.problem(f"T4: {marks} superscript marks in the body (only the visual row should carry one)")
-    return tabular("@{}p{3.3cm}rrcrccccc@{}", head, body), len(MISS_CODES) + 1 + len(FC_CODES), 10
+    return tabular("@{}p{143pt}" + FILL + "rrcrccccc@{}", head, body), len(MISS_CODES) + 1 + len(FC_CODES), 10
 
 
 def table5(r: Reader, ck: Checker) -> tuple[str, int, int]:
@@ -767,7 +782,7 @@ def table5(r: Reader, ck: Checker) -> tuple[str, int, int]:
             name, pct(r.f(x["pA"])), pct(r.f(x["cA"])), coef(r.f(x["rhoA"])), pct(r.f(x["pB"])),
             pct(r.f(x["cB"])), ci(r.f(x["rhoB"]), r.f(x["rhoB_twoway_lo"]), r.f(x["rhoB_twoway_hi"])),
             ci(r.f(d["drho"]), dlo, dhi)]) + r" \\")
-    return tabular("@{}p{2.8cm}rrrrrcc@{}", head_a, body_a), len(order), 8
+    return tabular("@{}p{111pt}" + FILL + "rrrrrcc@{}", head_a, body_a), len(order), 8
 
 
 def table_j(r: Reader, ck: Checker) -> tuple[str, int, int]:
@@ -1108,7 +1123,7 @@ def table6(r: Reader, ck: Checker, spike: Path) -> tuple[str, int, int]:
         body.append(" & ".join(cells) + r" \\")
     ck.note(f"T6: {len(WE_ROWS)} rows, p = 1e-2 and 1e-3; meas5 t interval from the five pools "
             f"{', '.join(f'{v:.4f}' for v in five)}; cond from the 11 block C rho_cond values")
-    return tabular("@{}lccccc@{}", head, body), len(WE_ROWS), 6
+    return tabular("@{}l" + FILL + "ccccc@{}", head, body), len(WE_ROWS), 6
 
 
 def table7(r: Reader, ck: Checker, pairs: list[dict[str, str]]) -> tuple[str, int, int]:
@@ -1199,12 +1214,12 @@ def table7(r: Reader, ck: Checker, pairs: list[dict[str, str]]) -> tuple[str, in
         ck.problem(f"T7: {len(rows)} rows built, {n_rows} printed; pairings {sorted({t[1] for t in rows})}")
     else:
         ck.n_ok += 1
-    spec = "@{}l" + f"p{{{T7_TASK_WIDTH}}}" + "lrrrc@{}"
+    spec = "@{}l" + FILL + f"p{{{T7_TASK_WIDTH}}}" + "lrrrc@{}"
     return tabular(spec, head, body), n_rows, 7
 
 
-# width of the "Task and error" column of Table 7 (folded so that the rows stay within 522 pt)
-T7_TASK_WIDTH = "3.3cm"
+# width of the "Task and error" column of Table 7: every row on one line at \footnotesize
+T7_TASK_WIDTH = "143.5pt"
 # unit of the n_pairs count of published_pairs.csv by source (r1_published.py: n_pairs pairs of judgements
 # on the same item; Monson: paired comparisons of one set, Erland: cracks inspected by both inspectors)
 T7_UNIT = {"Monson": "pairs", "Erland": "cracks"}
@@ -2019,9 +2034,7 @@ def table8(pools: list[dict[str, object]], ck: Checker, spike: Path, r: Reader) 
     return tabular(T8_SPEC, head, body), len(body), 11
 
 
-# 11 columns; with the default 12 pt between columns the tabular is 508 pt at \small, over a limit of 500 pt, so
-# 8 pt between columns
-T8_SPEC = seps(["l", "l"] + ["c"] * 9, "8pt")
+T8_SPEC = "@{}l" + FILL + "l" + "c" * 9 + "@{}"
 
 
 def table_d(pools: list[dict[str, object]]) -> tuple[str, int, int]:
@@ -2297,9 +2310,8 @@ def table2(r: Reader, ck: Checker, spike: Path, spencer: Path, figs: CellCounts)
         ck.problem(f"T2 total judgements {allj} != 79,218 + {HW_TOTAL:,}")
     head = [r"Study & Task & People & Items & Judge- & Ground truth & Judged & Pools \\",
             r" & & & & ments & & & \\"]
-    # widths chosen so that every row except Have Cracks wraps to at most two lines at \small;
-    # the Have Cracks task needs 4.6 cm for two lines, which does not fit in the text width
-    spec = "@{}p{2.2cm}p{3.5cm}p{1.2cm}p{2.0cm}rp{2.6cm}p{1.2cm}p{1.7cm}@{}"
+    # widths chosen so that every row takes at most two lines at \footnotesize
+    spec = "@{}p{66pt}" + FILL + "p{100pt}p{43pt}p{58pt}rp{68pt}p{42pt}p{44pt}@{}"
     return tabular(spec, head, body), len(body), 8
 
 

@@ -136,7 +136,7 @@ HEAD_IN = 0.190 * 7.0
 # single-panel layouts in inches; widths are written as shares of a 7.0 in page. (a): label column 0.190 x 7.0 in, axes
 # 0.245 x 7.0 in plus 0.25 in to fill one column. (b): space for row labels and group titles, axes width
 # 0.310 x 7.0 in, right margin 0.020 x 7.0 in
-A_LEFT_IN, A_AX_W_IN, A_AX_H_IN = 0.190 * 7.0, 0.245 * 7.0 + 0.25, 2.0
+A_LEFT_IN, A_AX_W_IN, A_AX_H_IN = 0.190 * 7.0, 0.245 * 7.0 + 0.25, 1.4
 B_LEFT_IN, B_AX_W_IN, B_RIGHT_IN = (0.670 - 0.190 - 0.245) * 7.0 + 0.04, 0.310 * 7.0, 0.020 * 7.0
 
 
