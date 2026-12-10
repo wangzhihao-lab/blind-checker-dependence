@@ -1,0 +1,64 @@
+# MANIFEST
+
+58 files besides this one, 2,631,843 bytes in all, with the SHA-256 of each file.
+
+| File | Bytes | SHA-256 |
+|---|---:|---|
+| `LICENSE-code.txt` | 1,170 | `b0c2d1d6b661813a20cff996fb842ca980ff6795ecf7550ee0e1455d1c424f48` |
+| `LICENSE-data.txt` | 1,094 | `9c74ef5db736734d23a82782b697d0857a87cbfdf9f0fc680db1e57335e666f5` |
+| `README.md` | 26,817 | `88352c4b4f00bc0573c5d3194726c1e9cfdee4bd5f132e9d9a9ba91dbadd6cfc` |
+| `code/fig1_overview.py` | 23,424 | `226054833201c06c5247ca617f69fc7152b39d60f40a3d9d986de2a0f34629b0` |
+| `code/fig2_rho_pools.py` | 30,142 | `e590c629819deb274720946cea01a3c4941679795d07e8006c07e123ebe5a0d6` |
+| `code/fig3_item_person.py` | 26,605 | `2234ef1039f82ecc8541437c40fd0e8f848205be55a175d92624899a006e4e2a` |
+| `code/fig4_size.py` | 14,769 | `71a79259a45c641f1cb5e2ac2180dba56be6c96dd284325abe42330603c92d5c` |
+| `code/fig5_checks.py` | 28,079 | `c5d0ce6dd71944c908ef67d636e494768913a0a8a63e3626538c68701b092dc5` |
+| `code/fig6_rho_vs_p.py` | 44,865 | `68527a11d7f6f4121fc15c38e2b184de484885492f6847da078cb51a65af2cea` |
+| `code/fig7_contrasts.py` | 23,394 | `cf6f6228e46ddd57f5ae70aadd3933c3edc818d2f4daf8eb167e19239958cae4` |
+| `code/fig_item_rates.py` | 16,026 | `e0f65beb8cf8de35e39f41d0971e5fb8e514c5fb604cd82f3a1fe52ce6b961c1` |
+| `code/make_tables.py` | 151,164 | `592931153bb36edc32d4fa3cc11226a95f86a39a94b02ae227c9f7361adcf70c` |
+| `code/numbers_map.py` | 117,786 | `4fe9e5e149c76f3b4db6faf5369a59de2e24a63f63452082d58037843cba9639` |
+| `code/r1_chain_twoway.py` | 14,464 | `a3ec23984074d2c5d84536c8703033b35b1be814440bb80c5c534bf39d91ce10` |
+| `code/r1_coppe_check.py` | 4,235 | `c867178245e331b1115ad5605d0453141f6a62cbcd92c3f0e247c98e6688d526` |
+| `code/r1_cover_extra.py` | 11,802 | `e63646b951286158f2e25a772f4ed818d8171411bdf12db416cc4bd94b91b58c` |
+| `code/r1_cover_pooled.py` | 18,227 | `e7f1508b88071a296c2d33b4f2766bb22e617cd82a8aa9a2d387d851d80d0b56` |
+| `code/r1_decomp.py` | 6,570 | `2876c23679a339f98b621f489bda41488447012ca58081318c4eee6cb9851730` |
+| `code/r1_dependence.py` | 18,473 | `783695c49ad2529565e92fafd5a3ca9697043b1769bcfacb713e0b3a439a10a0` |
+| `code/r1_derm.py` | 15,570 | `a10369ded118108b90b5a0b87c88676e7be152fd5509a491037109b983bd3911` |
+| `code/r1_handwriting.py` | 25,809 | `a633e2457ffabef3f03bf6f33c4aa10ccae46900a99327b317b69c56b5bed399` |
+| `code/r1_level_pooled.py` | 22,881 | `4f982b9ff15efc102cfe9dae545fc37dff111061e98f4c7452b9d9b74514783e` |
+| `code/r1_level_score.py` | 9,154 | `5b4d36727e4076ef69fcd79850a2ac8bfe876e9fd93781a3af70f577c66ddbce` |
+| `code/r1_missing.py` | 22,515 | `788b3b258f460019f3a7619946352f06a5c3af0e9003b5462d6bc60219f74b8e` |
+| `code/r1_mix.py` | 17,307 | `68c216c19091faf328698c1ff6e1c5f8743b8ca06a619871445c28f41788da40` |
+| `code/r1_nde.py` | 32,385 | `2f0761e252780a244da07f73b2c037dfde988b57d3157ea551747cf27731d1e2` |
+| `code/r1_nde_cols.py` | 32,293 | `79c004f1ba77d903935ba718ee13e7b2b157a6a4260a973be9896a927e21731d` |
+| `code/r1_nde_notinsp.py` | 18,668 | `0c7817266774d420b4552b79b618e471c66e4dc162e5162fd7379c9de94dab9b` |
+| `code/r1_nde_pairs.py` | 36,840 | `b90f9d55c51cac2d121c3a899b5fa70c1999d7e960cd8cf6d3b6da1a7893faa0` |
+| `code/r1_nde_twoway.py` | 25,784 | `91af181b37b0df8087558a7f945322f646345f867b47a27fc36152112f8094e4` |
+| `code/r1_oos2025.py` | 14,735 | `5b57baa758ccb693c806e6de43c225009816d128dbed055631bd5f71aa70d305` |
+| `code/r1_policy.py` | 21,589 | `3d36af5aeb59060b5196d2d756f252e6fc660f5a7e19922d86b83a541afe153d` |
+| `code/r1_policy_diff.py` | 7,091 | `37c27dd2485bdb0d3e4522d27933d0898125176e29fdc93d13022a9648fbdc3e` |
+| `code/r1_policy_twoway.py` | 15,444 | `ae7f7e0602829cd96e7670a4d2c18beda7d213f91ea1a796e45e71983a8c882a` |
+| `code/r1_pool_sizes.py` | 7,624 | `79accf9b77d6e9e79b1743ccc0dc29c26b8ae5b603068b4ee29688b4d38427b5` |
+| `code/r1_pools_summary.py` | 15,959 | `079fbb045f6457d61f8d9d0632870ef666f3a69f2ec245f1693c7fc813e58cf4` |
+| `code/r1_psa_example.py` | 21,454 | `c903238aae78cb42c9fa6dd01024821e444e135c6b0492af43274e77fa6ca60f` |
+| `code/r1_published.py` | 8,495 | `608209579f412417c1ba6e070cb8e2075c4a1a684b31645292c299c8e9af6651` |
+| `code/r1_published_lowp.py` | 18,966 | `30cbd827e25b37974ccc249ec2d447b9084e4da01772f2f878436f4c964c52b5` |
+| `code/r1_review_updates.py` | 33,618 | `07ceacba7368cd01c0798b928e2538c7e136aa06c552d1ddde2627445315f4ad` |
+| `code/r1_sacada.py` | 10,207 | `13dbc13929a076eb4a9f76b86ec55ddf245a9736df8d2d0d398fe9a553994f68` |
+| `code/r1_selfcheck.py` | 17,393 | `5d792fc90bd4a4492d2b953abdd26b08cac5af6d191f4608c29bf2144fc527d7` |
+| `code/r1_sens5.py` | 40,867 | `6c4fb4b92fe9a5de3da5209057aac72ade776fb1de142a0830d19c605f09b0b1` |
+| `code/r1_strata.py` | 8,530 | `8f20406c7f2fe03e9f35fc8d044c504baecc14b45ce75bf5636200c0309e25c3` |
+| `code/r1_twoway.py` | 26,113 | `54b28124a7b48ad6aca39afcb1807c0bcd4785d64bcb82827a21a8f3d3323d4e` |
+| `code/r1_worked_example.py` | 12,417 | `a2c472471fe165c2813de7095e5a297bc9317ab2222c7eb79633054600b599a1` |
+| `data/derived/matrix_check.csv` | 7,117 | `784d52d40601654fa8c394da398abc410a13fa6c7e928871a184ffc94a0be6e6` |
+| `data/derived/nde_margins_r1.csv` | 188,846 | `a968f963cded50c83bc17cce19f70b2dbcea3fa7ec92d26bb151e23ebfd6c7ea` |
+| `data/nde/havecracks_coltotals_m.csv` | 103,979 | `ec64624c199245be4f6836cf600fdf76185403caf3b1ee11e1adc60caf96542e` |
+| `data/nde/havecracks_datasets.csv` | 1,617 | `c0a185e863757d4f845472c3e1ffe5cc80a6e7a89bcce0cce30556935f02935d` |
+| `data/nde/havecracks_matrix.csv` | 1,080,479 | `fd015bb225a4aeea19481f1ee2d2a537245bf307385a4ed9873bf3b2d5fac575` |
+| `data/nde/havecracks_rowtotals_m.csv` | 53,288 | `6c0292a7afded9b2a2da4ab4dcaec0dd6cd579586dd82cedf19490dbce8b99f3` |
+| `data/nde/havecracks_teardown_fig7.csv` | 24,085 | `590db1873dcc9b88de7ab9bb963c4201a4b1ec1af4bb670a66e9dbea1fa696b8` |
+| `data/nde/havecracks_teardown_join.csv` | 38,009 | `be032ae3dab6ffa70397a09bd8657bc7aca6c1024cc423a6cf6b91b0b4aee534` |
+| `data/nde/spencer1996_table8.csv` | 4,884 | `22c66667b7cbee7e489971e991e1757bc0d1dcf9a3b248293979cd9fa81fc1ce` |
+| `data/published/published_lowp_counts.csv` | 9,097 | `6e5f6ceac49df2d986ef8d7a2cc122ffd00b08ccdb4a6f7ebe7703f027049aad` |
+| `data/published/published_pairs.csv` | 1,167 | `ba834d720c1d3013c57108274c18f872dc4ccc6251f59f80c96ae6181b022f05` |
+| `data/published/published_probs.csv` | 461 | `373f07f6ad1700a9397d4578bc9917161666a245d35d0754e4a66dbecc69e5e0` |

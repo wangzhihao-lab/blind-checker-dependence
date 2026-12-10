@@ -1,0 +1,1799 @@
+block,dataset,cell,stat,est,lo,hi,note
+forensic,fbi,FE/PRES,p,0.0535954,nan,nan,
+forensic,fbi,FE/PRES,rho_item_ref_twoway,0.109379,0.0598519,0.169424,twoway_r1.csv two-way (item x examiner) bootstrap
+forensic,fbi,FE/PRES,rho_item_ref_items,0.109379,0.0714393,0.1527,twoway_r1.csv item-cluster bootstrap
+forensic,fbi,FE/PRES,rho_person,0.0321016,nan,nan,169 examiners in the moment
+forensic,fbi,FE/PRES,n_items,519,nan,nan,
+forensic,fbi,FE/PRES,n_persons_design,169,nan,nan,
+forensic,fbi,FE/PRES,n_persons_moment,169,nan,nan,
+forensic,fbi,FE/PRES,T,11576,nan,nan,sum of n_i over all rows of the figure / cell
+forensic,fbi,FE/PRES,calib_mu,-3.96881,nan,nan,
+forensic,fbi,FE/PRES,calib_sigma_a,1.44137,nan,nan,
+forensic,fbi,FE/PRES,calib_sigma_b,0.887565,nan,nan,
+forensic,fbi,FE/PRES,calib_max_resid,4.44089e-16,nan,nan,
+forensic,fbi,FE/PRES,model_p,0.0535954,nan,nan,
+forensic,fbi,FE/PRES,model_rho_item,0.109379,nan,nan,
+forensic,fbi,FE/PRES,model_rho_person,0.0321016,nan,nan,
+forensic,fbi,FE/PRES,sum_w,11576,nan,nan,expected observed cells under w_ij
+forensic,fbi,FE/PRES,items_kept_mean,518.471,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+forensic,fbi,FE/PRES,pb_bern_pct,0.109379,0.0750787,0.145572,"parametric bootstrap, percentile 95%"
+forensic,fbi,FE/PRES,pb_bern_basic,0.109379,0.0731849,0.143679,"parametric bootstrap, basic 95%"
+forensic,fbi,FE/PRES,pb_bern_sd_both,0.0184984,nan,nan,"SD, items and examiners drawn"
+forensic,fbi,FE/PRES,pb_bern_sd_fixb,0.0185235,nan,nan,"SD, examiner effects held fixed"
+forensic,fbi,FE/PRES,pb_bern_sd_ratio,0.998645,nan,nan,sd_both / sd_fixb
+forensic,fbi,FE/PRES,pb_bern_mean,0.10821,nan,nan,mean of replicates (model truth = rho_item)
+forensic,fbi,FE/PRES,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,fbi,FE/PRES,pb_bern_pct_width_ratio,0.643357,nan,nan,width / two-way width
+forensic,fbi,FE/PRES,pb_realX_pct,0.109379,0.0732925,0.146946,"parametric bootstrap, percentile 95%"
+forensic,fbi,FE/PRES,pb_realX_basic,0.109379,0.0718116,0.145465,"parametric bootstrap, basic 95%"
+forensic,fbi,FE/PRES,pb_realX_sd_both,0.0189422,nan,nan,"SD, items and examiners drawn"
+forensic,fbi,FE/PRES,pb_realX_sd_fixb,0.0184057,nan,nan,"SD, examiner effects held fixed"
+forensic,fbi,FE/PRES,pb_realX_sd_ratio,1.02915,nan,nan,sd_both / sd_fixb
+forensic,fbi,FE/PRES,pb_realX_mean,0.1083,nan,nan,mean of replicates (model truth = rho_item)
+forensic,fbi,FE/PRES,pb_realX_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,fbi,FE/PRES,pb_realX_pct_width_ratio,0.672192,nan,nan,width / two-way width
+forensic,latent2025,FE/PRES,p,0.0409672,nan,nan,
+forensic,latent2025,FE/PRES,rho_item_ref_twoway,0.104153,0.00925441,0.225497,twoway_r1.csv two-way (item x examiner) bootstrap
+forensic,latent2025,FE/PRES,rho_item_ref_items,0.104153,0.0214982,0.184658,twoway_r1.csv item-cluster bootstrap
+forensic,latent2025,FE/PRES,rho_person,0.0230814,nan,nan,156 examiners in the moment
+forensic,latent2025,FE/PRES,n_items,149,nan,nan,
+forensic,latent2025,FE/PRES,n_persons_design,156,nan,nan,
+forensic,latent2025,FE/PRES,n_persons_moment,156,nan,nan,
+forensic,latent2025,FE/PRES,T,2830,nan,nan,sum of n_i over all rows of the figure / cell
+forensic,latent2025,FE/PRES,calib_mu,-4.33467,nan,nan,
+forensic,latent2025,FE/PRES,calib_sigma_a,1.49766,nan,nan,
+forensic,latent2025,FE/PRES,calib_sigma_b,0.838017,nan,nan,
+forensic,latent2025,FE/PRES,calib_max_resid,4.44089e-16,nan,nan,
+forensic,latent2025,FE/PRES,model_p,0.0409672,nan,nan,
+forensic,latent2025,FE/PRES,model_rho_item,0.104153,nan,nan,
+forensic,latent2025,FE/PRES,model_rho_person,0.0230814,nan,nan,
+forensic,latent2025,FE/PRES,sum_w,2830,nan,nan,expected observed cells under w_ij
+forensic,latent2025,FE/PRES,items_kept_mean,149,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+forensic,latent2025,FE/PRES,pb_bern_pct,0.104153,0.0408701,0.186129,"parametric bootstrap, percentile 95%"
+forensic,latent2025,FE/PRES,pb_bern_basic,0.104153,0.0221775,0.167437,"parametric bootstrap, basic 95%"
+forensic,latent2025,FE/PRES,pb_bern_sd_both,0.0376828,nan,nan,"SD, items and examiners drawn"
+forensic,latent2025,FE/PRES,pb_bern_sd_fixb,0.0370382,nan,nan,"SD, examiner effects held fixed"
+forensic,latent2025,FE/PRES,pb_bern_sd_ratio,1.0174,nan,nan,sd_both / sd_fixb
+forensic,latent2025,FE/PRES,pb_bern_mean,0.100468,nan,nan,mean of replicates (model truth = rho_item)
+forensic,latent2025,FE/PRES,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,latent2025,FE/PRES,pb_bern_pct_width_ratio,0.671741,nan,nan,width / two-way width
+forensic,latent2025,FE/PRES,pb_realX_pct,0.104153,0.0388181,0.189742,"parametric bootstrap, percentile 95%"
+forensic,latent2025,FE/PRES,pb_realX_basic,0.104153,0.0185649,0.169489,"parametric bootstrap, basic 95%"
+forensic,latent2025,FE/PRES,pb_realX_sd_both,0.0381666,nan,nan,"SD, items and examiners drawn"
+forensic,latent2025,FE/PRES,pb_realX_sd_fixb,0.0377876,nan,nan,"SD, examiner effects held fixed"
+forensic,latent2025,FE/PRES,pb_realX_sd_ratio,1.01003,nan,nan,sd_both / sd_fixb
+forensic,latent2025,FE/PRES,pb_realX_mean,0.100512,nan,nan,mean of replicates (model truth = rho_item)
+forensic,latent2025,FE/PRES,pb_realX_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,latent2025,FE/PRES,pb_realX_pct_width_ratio,0.697937,nan,nan,width / two-way width
+forensic,footwear,FE_strict/PRES,p,0.0594904,nan,nan,
+forensic,footwear,FE_strict/PRES,rho_item_ref_twoway,0.132002,0.0068417,0.293838,twoway_r1.csv two-way (item x examiner) bootstrap
+forensic,footwear,FE_strict/PRES,rho_item_ref_items,0.132002,0.017222,0.263321,twoway_r1.csv item-cluster bootstrap
+forensic,footwear,FE_strict/PRES,rho_person,0.0519382,nan,nan,84 examiners in the moment
+forensic,footwear,FE_strict/PRES,n_items,107,nan,nan,
+forensic,footwear,FE_strict/PRES,n_persons_design,84,nan,nan,
+forensic,footwear,FE_strict/PRES,n_persons_moment,84,nan,nan,
+forensic,footwear,FE_strict/PRES,T,2417,nan,nan,sum of n_i over all rows of the figure / cell
+forensic,footwear,FE_strict/PRES,calib_mu,-4.1689,nan,nan,
+forensic,footwear,FE_strict/PRES,calib_sigma_a,1.63113,nan,nan,
+forensic,footwear,FE_strict/PRES,calib_sigma_b,1.1371,nan,nan,
+forensic,footwear,FE_strict/PRES,calib_max_resid,6.93889e-18,nan,nan,
+forensic,footwear,FE_strict/PRES,model_p,0.0594904,nan,nan,
+forensic,footwear,FE_strict/PRES,model_rho_item,0.132002,nan,nan,
+forensic,footwear,FE_strict/PRES,model_rho_person,0.0519382,nan,nan,
+forensic,footwear,FE_strict/PRES,sum_w,2417,nan,nan,expected observed cells under w_ij
+forensic,footwear,FE_strict/PRES,items_kept_mean,107,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+forensic,footwear,FE_strict/PRES,pb_bern_pct,0.132002,0.0536707,0.225442,"parametric bootstrap, percentile 95%"
+forensic,footwear,FE_strict/PRES,pb_bern_basic,0.132002,0.0385615,0.210332,"parametric bootstrap, basic 95%"
+forensic,footwear,FE_strict/PRES,pb_bern_sd_both,0.0437713,nan,nan,"SD, items and examiners drawn"
+forensic,footwear,FE_strict/PRES,pb_bern_sd_fixb,0.0403257,nan,nan,"SD, examiner effects held fixed"
+forensic,footwear,FE_strict/PRES,pb_bern_sd_ratio,1.08544,nan,nan,sd_both / sd_fixb
+forensic,footwear,FE_strict/PRES,pb_bern_mean,0.125613,nan,nan,mean of replicates (model truth = rho_item)
+forensic,footwear,FE_strict/PRES,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,footwear,FE_strict/PRES,pb_bern_pct_width_ratio,0.598512,nan,nan,width / two-way width
+forensic,footwear,FE_strict/PRES,pb_realX_pct,0.132002,0.0577746,0.221443,"parametric bootstrap, percentile 95%"
+forensic,footwear,FE_strict/PRES,pb_realX_basic,0.132002,0.0425599,0.206228,"parametric bootstrap, basic 95%"
+forensic,footwear,FE_strict/PRES,pb_realX_sd_both,0.0426585,nan,nan,"SD, items and examiners drawn"
+forensic,footwear,FE_strict/PRES,pb_realX_sd_fixb,0.0420406,nan,nan,"SD, examiner effects held fixed"
+forensic,footwear,FE_strict/PRES,pb_realX_sd_ratio,1.0147,nan,nan,sd_both / sd_fixb
+forensic,footwear,FE_strict/PRES,pb_realX_mean,0.127057,nan,nan,mean of replicates (model truth = rho_item)
+forensic,footwear,FE_strict/PRES,pb_realX_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,footwear,FE_strict/PRES,pb_realX_pct_width_ratio,0.570281,nan,nan,width / two-way width
+forensic,blood,FalsePrompt_D/PRES,p,0.083662,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,rho_item_ref_twoway,0.130653,0.0735231,0.200407,twoway_r1.csv two-way (item x examiner) bootstrap
+forensic,blood,FalsePrompt_D/PRES,rho_item_ref_items,0.130653,0.0946534,0.164731,twoway_r1.csv item-cluster bootstrap
+forensic,blood,FalsePrompt_D/PRES,rho_person,0.0306605,nan,nan,74 examiners in the moment
+forensic,blood,FalsePrompt_D/PRES,n_items,235,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,n_persons_design,75,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,n_persons_moment,74,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,T,6941,nan,nan,sum of n_i over all rows of the figure / cell
+forensic,blood,FalsePrompt_D/PRES,calib_mu,-3.2423,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,calib_sigma_a,1.3661,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,calib_sigma_b,0.738841,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,calib_max_resid,5.55112e-17,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,model_p,0.083662,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,model_rho_item,0.130653,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,model_rho_person,0.0306605,nan,nan,
+forensic,blood,FalsePrompt_D/PRES,sum_w,6940.87,nan,nan,expected observed cells under w_ij
+forensic,blood,FalsePrompt_D/PRES,items_kept_mean,234.229,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+forensic,blood,FalsePrompt_D/PRES,pb_bern_pct,0.130653,0.0819375,0.184992,"parametric bootstrap, percentile 95%"
+forensic,blood,FalsePrompt_D/PRES,pb_bern_basic,0.130653,0.0763145,0.179369,"parametric bootstrap, basic 95%"
+forensic,blood,FalsePrompt_D/PRES,pb_bern_sd_both,0.025824,nan,nan,"SD, items and examiners drawn"
+forensic,blood,FalsePrompt_D/PRES,pb_bern_sd_fixb,0.0246042,nan,nan,"SD, examiner effects held fixed"
+forensic,blood,FalsePrompt_D/PRES,pb_bern_sd_ratio,1.04957,nan,nan,sd_both / sd_fixb
+forensic,blood,FalsePrompt_D/PRES,pb_bern_mean,0.127764,nan,nan,mean of replicates (model truth = rho_item)
+forensic,blood,FalsePrompt_D/PRES,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,blood,FalsePrompt_D/PRES,pb_bern_pct_width_ratio,0.812195,nan,nan,width / two-way width
+forensic,blood,FalsePrompt_D/PRES,pb_realX_pct,0.130653,0.0793525,0.179804,"parametric bootstrap, percentile 95%"
+forensic,blood,FalsePrompt_D/PRES,pb_realX_basic,0.130653,0.0815024,0.181954,"parametric bootstrap, basic 95%"
+forensic,blood,FalsePrompt_D/PRES,pb_realX_sd_both,0.0254133,nan,nan,"SD, items and examiners drawn"
+forensic,blood,FalsePrompt_D/PRES,pb_realX_sd_fixb,0.0248203,nan,nan,"SD, examiner effects held fixed"
+forensic,blood,FalsePrompt_D/PRES,pb_realX_sd_ratio,1.02389,nan,nan,sd_both / sd_fixb
+forensic,blood,FalsePrompt_D/PRES,pb_realX_mean,0.127768,nan,nan,mean of replicates (model truth = rho_item)
+forensic,blood,FalsePrompt_D/PRES,pb_realX_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,blood,FalsePrompt_D/PRES,pb_realX_pct_width_ratio,0.791681,nan,nan,width / two-way width
+forensic,blood,TruePrompt_E/PRES,p,0.146704,nan,nan,
+forensic,blood,TruePrompt_E/PRES,rho_item_ref_twoway,0.240532,0.15503,0.324581,twoway_r1.csv two-way (item x examiner) bootstrap
+forensic,blood,TruePrompt_E/PRES,rho_item_ref_items,0.240532,0.170677,0.301103,twoway_r1.csv item-cluster bootstrap
+forensic,blood,TruePrompt_E/PRES,rho_person,0.0196187,nan,nan,72 examiners in the moment
+forensic,blood,TruePrompt_E/PRES,n_items,157,nan,nan,
+forensic,blood,TruePrompt_E/PRES,n_persons_design,73,nan,nan,
+forensic,blood,TruePrompt_E/PRES,n_persons_moment,72,nan,nan,
+forensic,blood,TruePrompt_E/PRES,T,4693,nan,nan,sum of n_i over all rows of the figure / cell
+forensic,blood,TruePrompt_E/PRES,calib_mu,-2.59766,nan,nan,
+forensic,blood,TruePrompt_E/PRES,calib_sigma_a,1.67399,nan,nan,
+forensic,blood,TruePrompt_E/PRES,calib_sigma_b,0.537159,nan,nan,
+forensic,blood,TruePrompt_E/PRES,calib_max_resid,5.55112e-17,nan,nan,
+forensic,blood,TruePrompt_E/PRES,model_p,0.146704,nan,nan,
+forensic,blood,TruePrompt_E/PRES,model_rho_item,0.240532,nan,nan,
+forensic,blood,TruePrompt_E/PRES,model_rho_person,0.0196187,nan,nan,
+forensic,blood,TruePrompt_E/PRES,sum_w,4693,nan,nan,expected observed cells under w_ij
+forensic,blood,TruePrompt_E/PRES,items_kept_mean,156.637,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+forensic,blood,TruePrompt_E/PRES,pb_bern_pct,0.240532,0.16892,0.308482,"parametric bootstrap, percentile 95%"
+forensic,blood,TruePrompt_E/PRES,pb_bern_basic,0.240532,0.172581,0.312144,"parametric bootstrap, basic 95%"
+forensic,blood,TruePrompt_E/PRES,pb_bern_sd_both,0.0352538,nan,nan,"SD, items and examiners drawn"
+forensic,blood,TruePrompt_E/PRES,pb_bern_sd_fixb,0.0351172,nan,nan,"SD, examiner effects held fixed"
+forensic,blood,TruePrompt_E/PRES,pb_bern_sd_ratio,1.00389,nan,nan,sd_both / sd_fixb
+forensic,blood,TruePrompt_E/PRES,pb_bern_mean,0.237358,nan,nan,mean of replicates (model truth = rho_item)
+forensic,blood,TruePrompt_E/PRES,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,blood,TruePrompt_E/PRES,pb_bern_pct_width_ratio,0.823129,nan,nan,width / two-way width
+forensic,blood,TruePrompt_E/PRES,pb_realX_pct,0.240532,0.168346,0.305764,"parametric bootstrap, percentile 95%"
+forensic,blood,TruePrompt_E/PRES,pb_realX_basic,0.240532,0.1753,0.312717,"parametric bootstrap, basic 95%"
+forensic,blood,TruePrompt_E/PRES,pb_realX_sd_both,0.0358258,nan,nan,"SD, items and examiners drawn"
+forensic,blood,TruePrompt_E/PRES,pb_realX_sd_fixb,0.0357238,nan,nan,"SD, examiner effects held fixed"
+forensic,blood,TruePrompt_E/PRES,pb_realX_sd_ratio,1.00286,nan,nan,sd_both / sd_fixb
+forensic,blood,TruePrompt_E/PRES,pb_realX_mean,0.237365,nan,nan,mean of replicates (model truth = rho_item)
+forensic,blood,TruePrompt_E/PRES,pb_realX_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+forensic,blood,TruePrompt_E/PRES,pb_realX_pct_width_ratio,0.810478,nan,nan,width / two-way width
+nde,AET,miss,p,0.462868,nan,nan,
+nde,AET,miss,rho_item_ref_flaw_boot,0.162493,0.105227,0.220797,nde_r1.csv flaw bootstrap
+nde,AET,miss,rho_person,0.16768,nan,nan,62 examiners in the moment
+nde,AET,miss,n_items,42,nan,nan,
+nde,AET,miss,n_persons_design,62,nan,nan,
+nde,AET,miss,n_persons_moment,62,nan,nan,
+nde,AET,miss,T,2553,nan,nan,sum of n_i over all rows of the figure / cell
+nde,AET,miss,calib_mu,-0.227425,nan,nan,
+nde,AET,miss,calib_sigma_a,1.22667,nan,nan,
+nde,AET,miss,calib_sigma_b,1.24558,nan,nan,
+nde,AET,miss,calib_max_resid,1.94289e-16,nan,nan,
+nde,AET,miss,model_p,0.462868,nan,nan,
+nde,AET,miss,model_rho_item,0.162493,nan,nan,
+nde,AET,miss,model_rho_person,0.16768,nan,nan,
+nde,AET,miss,sum_w,2554.15,nan,nan,expected observed cells under w_ij
+nde,AET,miss,items_kept_mean,42,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,AET,miss,pb_bern_pct,0.162493,0.0981435,0.221402,"parametric bootstrap, percentile 95%"
+nde,AET,miss,pb_bern_basic,0.162493,0.103585,0.226843,"parametric bootstrap, basic 95%"
+nde,AET,miss,pb_bern_sd_both,0.0309474,nan,nan,"SD, items and examiners drawn"
+nde,AET,miss,pb_bern_sd_fixb,0.0300238,nan,nan,"SD, examiner effects held fixed"
+nde,AET,miss,pb_bern_sd_ratio,1.03076,nan,nan,sd_both / sd_fixb
+nde,AET,miss,pb_bern_mean,0.157395,nan,nan,mean of replicates (model truth = rho_item)
+nde,AET,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,AUT,miss,p,0.625019,nan,nan,
+nde,AUT,miss,rho_item_ref_flaw_boot,0.172964,0.0976813,0.241291,nde_r1.csv flaw bootstrap
+nde,AUT,miss,rho_person,0.208851,nan,nan,54 examiners in the moment
+nde,AUT,miss,n_items,42,nan,nan,
+nde,AUT,miss,n_persons_design,55,nan,nan,
+nde,AUT,miss,n_persons_moment,54,nan,nan,
+nde,AUT,miss,T,2254,nan,nan,sum of n_i over all rows of the figure / cell
+nde,AUT,miss,calib_mu,0.873715,nan,nan,
+nde,AUT,miss,calib_sigma_a,1.4382,nan,nan,
+nde,AUT,miss,calib_sigma_b,1.57368,nan,nan,
+nde,AUT,miss,calib_max_resid,4.44089e-16,nan,nan,
+nde,AUT,miss,model_p,0.625019,nan,nan,
+nde,AUT,miss,model_rho_item,0.172964,nan,nan,
+nde,AUT,miss,model_rho_person,0.208851,nan,nan,
+nde,AUT,miss,sum_w,2222.73,nan,nan,expected observed cells under w_ij
+nde,AUT,miss,items_kept_mean,42,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,AUT,miss,pb_bern_pct,0.172964,0.101569,0.238319,"parametric bootstrap, percentile 95%"
+nde,AUT,miss,pb_bern_basic,0.172964,0.107609,0.244359,"parametric bootstrap, basic 95%"
+nde,AUT,miss,pb_bern_sd_both,0.0352667,nan,nan,"SD, items and examiners drawn"
+nde,AUT,miss,pb_bern_sd_fixb,0.0328241,nan,nan,"SD, examiner effects held fixed"
+nde,AUT,miss,pb_bern_sd_ratio,1.07442,nan,nan,sd_both / sd_fixb
+nde,AUT,miss,pb_bern_mean,0.166454,nan,nan,mean of replicates (model truth = rho_item)
+nde,AUT,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,AUA,miss,p,0.265432,nan,nan,
+nde,AUA,miss,rho_item_ref_flaw_boot,0.0502247,-0.103683,0.199327,nde_r1.csv flaw bootstrap
+nde,AUA,miss,rho_person,0.0487469,nan,nan,4 examiners in the moment
+nde,AUA,miss,n_items,27,nan,nan,
+nde,AUA,miss,n_persons_design,4,nan,nan,
+nde,AUA,miss,n_persons_moment,4,nan,nan,
+nde,AUA,miss,T,118,nan,nan,sum of n_i over all rows of the figure / cell
+nde,AUA,miss,calib_mu,-1.14829,nan,nan,
+nde,AUA,miss,calib_sigma_a,0.558143,nan,nan,
+nde,AUA,miss,calib_sigma_b,0.550063,nan,nan,
+nde,AUA,miss,calib_max_resid,4.44089e-16,nan,nan,
+nde,AUA,miss,model_p,0.265432,nan,nan,
+nde,AUA,miss,model_rho_item,0.0502247,nan,nan,
+nde,AUA,miss,model_rho_person,0.0487469,nan,nan,
+nde,AUA,miss,sum_w,91.9068,nan,nan,expected observed cells under w_ij
+nde,AUA,miss,items_kept_mean,24.1095,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,AUA,miss,pb_bern_pct,0.0502247,-0.160496,0.228631,"parametric bootstrap, percentile 95%"
+nde,AUA,miss,pb_bern_basic,0.0502247,-0.128181,0.260945,"parametric bootstrap, basic 95%"
+nde,AUA,miss,pb_bern_sd_both,0.104287,nan,nan,"SD, items and examiners drawn"
+nde,AUA,miss,pb_bern_sd_fixb,0.108965,nan,nan,"SD, examiner effects held fixed"
+nde,AUA,miss,pb_bern_sd_ratio,0.957072,nan,nan,sd_both / sd_fixb
+nde,AUA,miss,pb_bern_mean,0.0231408,nan,nan,mean of replicates (model truth = rho_item)
+nde,AUA,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,BET,miss,p,0.309263,nan,nan,
+nde,BET,miss,rho_item_ref_flaw_boot,0.142354,0.098376,0.178054,nde_r1.csv flaw bootstrap
+nde,BET,miss,rho_person,0.177483,nan,nan,96 examiners in the moment
+nde,BET,miss,n_items,52,nan,nan,
+nde,BET,miss,n_persons_design,96,nan,nan,
+nde,BET,miss,n_persons_moment,96,nan,nan,
+nde,BET,miss,T,4311,nan,nan,sum of n_i over all rows of the figure / cell
+nde,BET,miss,calib_mu,-1.24513,nan,nan,
+nde,BET,miss,calib_sigma_a,1.21885,nan,nan,
+nde,BET,miss,calib_sigma_b,1.35331,nan,nan,
+nde,BET,miss,calib_max_resid,8.32667e-17,nan,nan,
+nde,BET,miss,model_p,0.309263,nan,nan,
+nde,BET,miss,model_rho_item,0.142354,nan,nan,
+nde,BET,miss,model_rho_person,0.177483,nan,nan,
+nde,BET,miss,sum_w,4241.24,nan,nan,expected observed cells under w_ij
+nde,BET,miss,items_kept_mean,52,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,BET,miss,pb_bern_pct,0.142354,0.0891129,0.195011,"parametric bootstrap, percentile 95%"
+nde,BET,miss,pb_bern_basic,0.142354,0.0896971,0.195596,"parametric bootstrap, basic 95%"
+nde,BET,miss,pb_bern_sd_both,0.0274367,nan,nan,"SD, items and examiners drawn"
+nde,BET,miss,pb_bern_sd_fixb,0.0265893,nan,nan,"SD, examiner effects held fixed"
+nde,BET,miss,pb_bern_sd_ratio,1.03187,nan,nan,sd_both / sd_fixb
+nde,BET,miss,pb_bern_mean,0.138514,nan,nan,mean of replicates (model truth = rho_item)
+nde,BET,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,BEO,miss,p,0.378709,nan,nan,
+nde,BEO,miss,rho_item_ref_flaw_boot,0.189159,0.0843846,0.29045,nde_r1.csv flaw bootstrap
+nde,BEO,miss,rho_person,0.0370052,nan,nan,13 examiners in the moment
+nde,BEO,miss,n_items,52,nan,nan,
+nde,BEO,miss,n_persons_design,13,nan,nan,
+nde,BEO,miss,n_persons_moment,13,nan,nan,
+nde,BEO,miss,T,439,nan,nan,sum of n_i over all rows of the figure / cell
+nde,BEO,miss,calib_mu,-0.646382,nan,nan,
+nde,BEO,miss,calib_sigma_a,1.14528,nan,nan,
+nde,BEO,miss,calib_sigma_b,0.513906,nan,nan,
+nde,BEO,miss,calib_max_resid,3.60822e-16,nan,nan,
+nde,BEO,miss,model_p,0.378709,nan,nan,
+nde,BEO,miss,model_rho_item,0.189159,nan,nan,
+nde,BEO,miss,model_rho_person,0.0370052,nan,nan,
+nde,BEO,miss,sum_w,431.556,nan,nan,expected observed cells under w_ij
+nde,BEO,miss,items_kept_mean,51.9925,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,BEO,miss,pb_bern_pct,0.189159,0.0894931,0.289574,"parametric bootstrap, percentile 95%"
+nde,BEO,miss,pb_bern_basic,0.189159,0.0887444,0.288826,"parametric bootstrap, basic 95%"
+nde,BEO,miss,pb_bern_sd_both,0.0507295,nan,nan,"SD, items and examiners drawn"
+nde,BEO,miss,pb_bern_sd_fixb,0.0495002,nan,nan,"SD, examiner effects held fixed"
+nde,BEO,miss,pb_bern_sd_ratio,1.02483,nan,nan,sd_both / sd_fixb
+nde,BEO,miss,pb_bern_mean,0.182498,nan,nan,mean of replicates (model truth = rho_item)
+nde,BEO,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,BRT,miss,p,0.643499,nan,nan,
+nde,BRT,miss,rho_item_ref_flaw_boot,0.424608,0.318822,0.514362,nde_r1.csv flaw bootstrap
+nde,BRT,miss,rho_person,0.0761651,nan,nan,60 examiners in the moment
+nde,BRT,miss,n_items,52,nan,nan,
+nde,BRT,miss,n_persons_design,60,nan,nan,
+nde,BRT,miss,n_persons_moment,60,nan,nan,
+nde,BRT,miss,T,2905,nan,nan,sum of n_i over all rows of the figure / cell
+nde,BRT,miss,calib_mu,1.29376,nan,nan,
+nde,BRT,miss,calib_sigma_a,2.7838,nan,nan,
+nde,BRT,miss,calib_sigma_b,1.24119,nan,nan,
+nde,BRT,miss,calib_max_resid,1.38778e-15,nan,nan,
+nde,BRT,miss,model_p,0.643499,nan,nan,
+nde,BRT,miss,model_rho_item,0.424608,nan,nan,
+nde,BRT,miss,model_rho_person,0.0761651,nan,nan,
+nde,BRT,miss,sum_w,2851.05,nan,nan,expected observed cells under w_ij
+nde,BRT,miss,items_kept_mean,52,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,BRT,miss,pb_bern_pct,0.424608,0.313117,0.522221,"parametric bootstrap, percentile 95%"
+nde,BRT,miss,pb_bern_basic,0.424608,0.326994,0.536099,"parametric bootstrap, basic 95%"
+nde,BRT,miss,pb_bern_sd_both,0.0543454,nan,nan,"SD, items and examiners drawn"
+nde,BRT,miss,pb_bern_sd_fixb,0.0520946,nan,nan,"SD, examiner effects held fixed"
+nde,BRT,miss,pb_bern_sd_ratio,1.04321,nan,nan,sd_both / sd_fixb
+nde,BRT,miss,pb_bern_mean,0.41931,nan,nan,mean of replicates (model truth = rho_item)
+nde,BRT,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,CUT,miss,p,0.296875,nan,nan,
+nde,CUT,miss,rho_item_ref_flaw_boot,0.0247283,-0.0079792,0.0645108,nde_r1.csv flaw bootstrap
+nde,CUT,miss,rho_person,0.286503,nan,nan,35 examiners in the moment
+nde,CUT,miss,n_items,41,nan,nan,
+nde,CUT,miss,n_persons_design,35,nan,nan,
+nde,CUT,miss,n_persons_moment,35,nan,nan,
+nde,CUT,miss,T,1079,nan,nan,sum of n_i over all rows of the figure / cell
+nde,CUT,miss,calib_mu,-1.28976,nan,nan,
+nde,CUT,miss,calib_sigma_a,0.503012,nan,nan,
+nde,CUT,miss,calib_sigma_b,1.63495,nan,nan,
+nde,CUT,miss,calib_max_resid,5.55112e-16,nan,nan,
+nde,CUT,miss,model_p,0.296875,nan,nan,
+nde,CUT,miss,model_rho_item,0.0247283,nan,nan,
+nde,CUT,miss,model_rho_person,0.286503,nan,nan,
+nde,CUT,miss,sum_w,1028.1,nan,nan,expected observed cells under w_ij
+nde,CUT,miss,items_kept_mean,41,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,CUT,miss,pb_bern_pct,0.0247283,-0.00908862,0.044057,"parametric bootstrap, percentile 95%"
+nde,CUT,miss,pb_bern_basic,0.0247283,0.00539954,0.0585451,"parametric bootstrap, basic 95%"
+nde,CUT,miss,pb_bern_sd_both,0.013377,nan,nan,"SD, items and examiners drawn"
+nde,CUT,miss,pb_bern_sd_fixb,0.012824,nan,nan,"SD, examiner effects held fixed"
+nde,CUT,miss,pb_bern_sd_ratio,1.04312,nan,nan,sd_both / sd_fixb
+nde,CUT,miss,pb_bern_mean,0.0144369,nan,nan,mean of replicates (model truth = rho_item)
+nde,CUT,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,CPT,miss,p,0.287526,nan,nan,
+nde,CPT,miss,rho_item_ref_flaw_boot,0.262144,0.167128,0.343504,nde_r1.csv flaw bootstrap
+nde,CPT,miss,rho_person,0.2083,nan,nan,67 examiners in the moment
+nde,CPT,miss,n_items,41,nan,nan,
+nde,CPT,miss,n_persons_design,68,nan,nan,
+nde,CPT,miss,n_persons_moment,67,nan,nan,
+nde,CPT,miss,T,2474,nan,nan,sum of n_i over all rows of the figure / cell
+nde,CPT,miss,calib_mu,-2.05435,nan,nan,
+nde,CPT,miss,calib_sigma_a,2.38723,nan,nan,
+nde,CPT,miss,calib_sigma_b,2.15006,nan,nan,
+nde,CPT,miss,calib_max_resid,8.32667e-17,nan,nan,
+nde,CPT,miss,model_p,0.287526,nan,nan,
+nde,CPT,miss,model_rho_item,0.262144,nan,nan,
+nde,CPT,miss,model_rho_person,0.2083,nan,nan,
+nde,CPT,miss,sum_w,2456.63,nan,nan,expected observed cells under w_ij
+nde,CPT,miss,items_kept_mean,41,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,CPT,miss,pb_bern_pct,0.262144,0.153554,0.350845,"parametric bootstrap, percentile 95%"
+nde,CPT,miss,pb_bern_basic,0.262144,0.173443,0.370733,"parametric bootstrap, basic 95%"
+nde,CPT,miss,pb_bern_sd_both,0.0509554,nan,nan,"SD, items and examiners drawn"
+nde,CPT,miss,pb_bern_sd_fixb,0.0486054,nan,nan,"SD, examiner effects held fixed"
+nde,CPT,miss,pb_bern_sd_ratio,1.04835,nan,nan,sd_both / sd_fixb
+nde,CPT,miss,pb_bern_mean,0.25114,nan,nan,mean of replicates (model truth = rho_item)
+nde,CPT,miss,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,D-UT,false_call,p,0.0914453,nan,nan,
+nde,D-UT,false_call,rho_item_ref_flaw_boot,0.00239555,-0.015363,0.0264187,nde_r1.csv flaw bootstrap
+nde,D-UT,false_call,rho_person,0.204567,nan,nan,45 examiners in the moment
+nde,D-UT,false_call,n_items,10,nan,nan,
+nde,D-UT,false_call,n_persons_design,48,nan,nan,
+nde,D-UT,false_call,n_persons_moment,45,nan,nan,
+nde,D-UT,false_call,T,468,nan,nan,sum of n_i over all rows of the figure / cell
+nde,D-UT,false_call,calib_mu,-3.20423,nan,nan,
+nde,D-UT,false_call,calib_sigma_a,0.214018,nan,nan,
+nde,D-UT,false_call,calib_sigma_b,1.62797,nan,nan,
+nde,D-UT,false_call,calib_max_resid,3.03577e-17,nan,nan,
+nde,D-UT,false_call,model_p,0.0914453,nan,nan,
+nde,D-UT,false_call,model_rho_item,0.00239555,nan,nan,
+nde,D-UT,false_call,model_rho_person,0.204567,nan,nan,
+nde,D-UT,false_call,sum_w,455.654,nan,nan,expected observed cells under w_ij
+nde,D-UT,false_call,items_kept_mean,10,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,D-UT,false_call,pb_bern_pct,0.00239555,-0.0167521,0.0169978,"parametric bootstrap, percentile 95%"
+nde,D-UT,false_call,pb_bern_basic,0.00239555,-0.0122067,0.0215432,"parametric bootstrap, basic 95%"
+nde,D-UT,false_call,pb_bern_sd_both,0.00883793,nan,nan,"SD, items and examiners drawn"
+nde,D-UT,false_call,pb_bern_sd_fixb,0.0084216,nan,nan,"SD, examiner effects held fixed"
+nde,D-UT,false_call,pb_bern_sd_ratio,1.04944,nan,nan,sd_both / sd_fixb
+nde,D-UT,false_call,pb_bern_mean,-0.00395981,nan,nan,mean of replicates (model truth = rho_item)
+nde,D-UT,false_call,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,D-EH,false_call,p,0.151145,nan,nan,
+nde,D-EH,false_call,rho_item_ref_flaw_boot,0.0250414,0.00013263,0.042069,nde_r1.csv flaw bootstrap
+nde,D-EH,false_call,rho_person,0.182318,nan,nan,71 examiners in the moment
+nde,D-EH,false_call,n_items,10,nan,nan,
+nde,D-EH,false_call,n_persons_design,72,nan,nan,
+nde,D-EH,false_call,n_persons_moment,71,nan,nan,
+nde,D-EH,false_call,T,701,nan,nan,sum of n_i over all rows of the figure / cell
+nde,D-EH,false_call,calib_mu,-2.34964,nan,nan,
+nde,D-EH,false_call,calib_sigma_a,0.556358,nan,nan,
+nde,D-EH,false_call,calib_sigma_b,1.37842,nan,nan,
+nde,D-EH,false_call,calib_max_resid,3.1225e-17,nan,nan,
+nde,D-EH,false_call,model_p,0.151145,nan,nan,
+nde,D-EH,false_call,model_rho_item,0.0250414,nan,nan,
+nde,D-EH,false_call,model_rho_person,0.182318,nan,nan,
+nde,D-EH,false_call,sum_w,707.405,nan,nan,expected observed cells under w_ij
+nde,D-EH,false_call,items_kept_mean,10,nan,nan,items with n >= 3 per replicate (Bernoulli design)
+nde,D-EH,false_call,pb_bern_pct,0.0250414,-0.00383627,0.0587956,"parametric bootstrap, percentile 95%"
+nde,D-EH,false_call,pb_bern_basic,0.0250414,-0.00871284,0.0539191,"parametric bootstrap, basic 95%"
+nde,D-EH,false_call,pb_bern_sd_both,0.0164849,nan,nan,"SD, items and examiners drawn"
+nde,D-EH,false_call,pb_bern_sd_fixb,0.0155073,nan,nan,"SD, examiner effects held fixed"
+nde,D-EH,false_call,pb_bern_sd_ratio,1.06304,nan,nan,sd_both / sd_fixb
+nde,D-EH,false_call,pb_bern_mean,0.0190057,nan,nan,mean of replicates (model truth = rho_item)
+nde,D-EH,false_call,pb_bern_nanfrac,0,nan,nan,share of undefined replicates; fixed-b 0
+nde,D-EX,false_call,p,0.211111,nan,nan,"rho_item <= 0: cannot calibrate, skipped"
+nde,D-EX,false_call,rho_item_ref_flaw_boot,-0.0507784,-0.102203,-0.00746269,"rho_item <= 0: cannot calibrate, skipped; nde_r1.csv flaw bootstrap"
+nde,D-EX,false_call,rho_person,0.251297,nan,nan,"rho_item <= 0: cannot calibrate, skipped; 9 examiners in the moment"
+nde,D-EX,false_call,n_items,10,nan,nan,"rho_item <= 0: cannot calibrate, skipped"
+nde,D-EX,false_call,n_persons_design,9,nan,nan,"rho_item <= 0: cannot calibrate, skipped"
+nde,D-EX,false_call,n_persons_moment,9,nan,nan,"rho_item <= 0: cannot calibrate, skipped"
+nde,D-EX,false_call,T,90,nan,nan,"rho_item <= 0: cannot calibrate, skipped; sum of n_i over all rows of the figure / cell"
+nde,FEH,miss,p,0.791654,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,rho_item_ref_flaw_boot,0.0276569,0.0129891,0.0413284,mixed: column totals include unconfirmed sites; examiner moment approximate; nde_r1.csv flaw bootstrap
+nde,FEH,miss,rho_person,0.125839,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; 82 examiners in the moment
+nde,FEH,miss,n_items,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,n_persons_design,82,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,n_persons_moment,82,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,T,3292,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sum of n_i over all rows of the figure / cell
+nde,FEH,miss,calib_mu,1.63827,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,calib_sigma_a,0.48166,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,calib_sigma_b,0.991338,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,calib_max_resid,1.08247e-15,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,model_p,0.791654,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,model_rho_item,0.0276569,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,model_rho_person,0.125839,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEH,miss,sum_w,2579.2,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; expected observed cells under w_ij
+nde,FEH,miss,items_kept_mean,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; items with n >= 3 per replicate (Bernoulli design)
+nde,FEH,miss,pb_bern_pct,0.0276569,0.00809131,0.0468081,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, percentile 95%"
+nde,FEH,miss,pb_bern_basic,0.0276569,0.0085057,0.0472225,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, basic 95%"
+nde,FEH,miss,pb_bern_sd_both,0.00983593,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, items and examiners drawn"
+nde,FEH,miss,pb_bern_sd_fixb,0.00977114,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, examiner effects held fixed"
+nde,FEH,miss,pb_bern_sd_ratio,1.00663,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sd_both / sd_fixb
+nde,FEH,miss,pb_bern_mean,0.0249033,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; mean of replicates (model truth = rho_item)
+nde,FEH,miss,pb_bern_nanfrac,0,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; share of undefined replicates; fixed-b 0
+nde,FEA,miss,p,0.523002,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,rho_item_ref_flaw_boot,0.204404,0.119269,0.282039,mixed: column totals include unconfirmed sites; examiner moment approximate; nde_r1.csv flaw bootstrap
+nde,FEA,miss,rho_person,0.0826505,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; 13 examiners in the moment
+nde,FEA,miss,n_items,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,n_persons_design,14,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,n_persons_moment,13,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,T,535,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sum of n_i over all rows of the figure / cell
+nde,FEA,miss,calib_mu,0.130634,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,calib_sigma_a,1.27093,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,calib_sigma_b,0.815077,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,calib_max_resid,2.22045e-16,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,model_p,0.523002,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,model_rho_item,0.204404,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,model_rho_person,0.0826505,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FEA,miss,sum_w,414.464,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; expected observed cells under w_ij
+nde,FEA,miss,items_kept_mean,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; items with n >= 3 per replicate (Bernoulli design)
+nde,FEA,miss,pb_bern_pct,0.204404,0.0931327,0.310046,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, percentile 95%"
+nde,FEA,miss,pb_bern_basic,0.204404,0.098763,0.315676,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, basic 95%"
+nde,FEA,miss,pb_bern_sd_both,0.0551005,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, items and examiners drawn"
+nde,FEA,miss,pb_bern_sd_fixb,0.0519621,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, examiner effects held fixed"
+nde,FEA,miss,pb_bern_sd_ratio,1.0604,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sd_both / sd_fixb
+nde,FEA,miss,pb_bern_mean,0.192829,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; mean of replicates (model truth = rho_item)
+nde,FEA,miss,pb_bern_nanfrac,0,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; share of undefined replicates; fixed-b 0
+nde,FUT,miss,p,0.89753,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,rho_item_ref_flaw_boot,0.190841,-0.0057175,0.334478,mixed: column totals include unconfirmed sites; examiner moment approximate; nde_r1.csv flaw bootstrap
+nde,FUT,miss,rho_person,0.048015,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; 26 examiners in the moment
+nde,FUT,miss,n_items,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,n_persons_design,26,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,n_persons_moment,26,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,T,1096,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sum of n_i over all rows of the figure / cell
+nde,FUT,miss,calib_mu,3.32356,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,calib_sigma_a,1.69539,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,calib_sigma_b,0.948821,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,calib_max_resid,2.16493e-15,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,model_p,0.89753,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,model_rho_item,0.190841,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,model_rho_person,0.048015,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate
+nde,FUT,miss,sum_w,859.285,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; expected observed cells under w_ij
+nde,FUT,miss,items_kept_mean,34,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; items with n >= 3 per replicate (Bernoulli design)
+nde,FUT,miss,pb_bern_pct,0.190841,0.0532241,0.330732,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, percentile 95%"
+nde,FUT,miss,pb_bern_basic,0.190841,0.0509501,0.328458,"mixed: column totals include unconfirmed sites; examiner moment approximate; parametric bootstrap, basic 95%"
+nde,FUT,miss,pb_bern_sd_both,0.072497,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, items and examiners drawn"
+nde,FUT,miss,pb_bern_sd_fixb,0.0730658,nan,nan,"mixed: column totals include unconfirmed sites; examiner moment approximate; SD, examiner effects held fixed"
+nde,FUT,miss,pb_bern_sd_ratio,0.992216,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; sd_both / sd_fixb
+nde,FUT,miss,pb_bern_mean,0.174854,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; mean of replicates (model truth = rho_item)
+nde,FUT,miss,pb_bern_nanfrac,0,nan,nan,mixed: column totals include unconfirmed sites; examiner moment approximate; share of undefined replicates; fixed-b 0
+coverage,fbi,FE/PRES,cover_truth,0.109379,nan,nan,model rho_item of the calibrated crossed model
+coverage,fbi,FE/PRES,cover_reps,500,nan,nan,simulated data sets; real observed-cell matrix
+coverage,fbi,FE/PRES,cover_boot,500,nan,nan,resamples per data set
+coverage,fbi,FE/PRES,cover_mean_est,0.109189,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,fbi,FE/PRES,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,fbi,FE/PRES,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,fbi,FE/PRES,cover_items_kept_mean,519,nan,nan,items with n >= 3 per simulated set
+coverage,fbi,FE/PRES,cover_items_pct95_cover,0.906,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_items_pct95_truth_below,0.016,nan,nan,item-only percentile 95%: truth below the interval
+coverage,fbi,FE/PRES,cover_items_pct95_truth_above,0.078,nan,nan,item-only percentile 95%: truth above the interval
+coverage,fbi,FE/PRES,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,fbi,FE/PRES,cover_items_pct95_mean_width,0.0671557,nan,nan,item-only percentile 95%: mean width
+coverage,fbi,FE/PRES,cover_items_pct97.5_cover,0.938,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_items_pct97.5_truth_below,0.01,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,fbi,FE/PRES,cover_items_pct97.5_truth_above,0.052,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,fbi,FE/PRES,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,fbi,FE/PRES,cover_items_pct97.5_mean_width,0.0759097,nan,nan,item-only percentile 97.5%: mean width
+coverage,fbi,FE/PRES,cover_items_pct99_cover,0.96,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_items_pct99_truth_below,0.006,nan,nan,item-only percentile 99%: truth below the interval
+coverage,fbi,FE/PRES,cover_items_pct99_truth_above,0.034,nan,nan,item-only percentile 99%: truth above the interval
+coverage,fbi,FE/PRES,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,fbi,FE/PRES,cover_items_pct99_mean_width,0.0858544,nan,nan,item-only percentile 99%: mean width
+coverage,fbi,FE/PRES,cover_items_pct99.5_cover,0.966,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_items_pct99.5_truth_below,0.002,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,fbi,FE/PRES,cover_items_pct99.5_truth_above,0.032,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,fbi,FE/PRES,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,fbi,FE/PRES,cover_items_pct99.5_mean_width,0.0916793,nan,nan,item-only percentile 99.5%: mean width
+coverage,fbi,FE/PRES,cover_items_basic95_cover,0.9,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_items_basic95_truth_below,0.018,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,fbi,FE/PRES,cover_items_basic95_truth_above,0.082,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,fbi,FE/PRES,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,fbi,FE/PRES,cover_items_basic95_mean_width,0.0671557,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,fbi,FE/PRES,cover_twoway_pct95_cover,0.982,nan,nan,item x examiner percentile 95%: coverage (undefined interval = miss)
+coverage,fbi,FE/PRES,cover_twoway_pct95_truth_below,0,nan,nan,item x examiner percentile 95%: truth below the interval
+coverage,fbi,FE/PRES,cover_twoway_pct95_truth_above,0.018,nan,nan,item x examiner percentile 95%: truth above the interval
+coverage,fbi,FE/PRES,cover_twoway_pct95_undefined,0,nan,nan,item x examiner percentile 95%: interval undefined
+coverage,fbi,FE/PRES,cover_twoway_pct95_mean_width,0.0969407,nan,nan,item x examiner percentile 95%: mean width
+coverage,latent2025,FE/PRES,cover_truth,0.104153,nan,nan,model rho_item of the calibrated crossed model
+coverage,latent2025,FE/PRES,cover_reps,500,nan,nan,simulated data sets; real observed-cell matrix
+coverage,latent2025,FE/PRES,cover_boot,500,nan,nan,resamples per data set
+coverage,latent2025,FE/PRES,cover_mean_est,0.101644,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,latent2025,FE/PRES,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,latent2025,FE/PRES,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,latent2025,FE/PRES,cover_items_kept_mean,149,nan,nan,items with n >= 3 per simulated set
+coverage,latent2025,FE/PRES,cover_items_pct95_cover,0.81,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_items_pct95_truth_below,0.006,nan,nan,item-only percentile 95%: truth below the interval
+coverage,latent2025,FE/PRES,cover_items_pct95_truth_above,0.184,nan,nan,item-only percentile 95%: truth above the interval
+coverage,latent2025,FE/PRES,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,latent2025,FE/PRES,cover_items_pct95_mean_width,0.119467,nan,nan,item-only percentile 95%: mean width
+coverage,latent2025,FE/PRES,cover_items_pct97.5_cover,0.842,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_items_pct97.5_truth_below,0,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,latent2025,FE/PRES,cover_items_pct97.5_truth_above,0.158,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,latent2025,FE/PRES,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,latent2025,FE/PRES,cover_items_pct97.5_mean_width,0.133306,nan,nan,item-only percentile 97.5%: mean width
+coverage,latent2025,FE/PRES,cover_items_pct99_cover,0.868,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,latent2025,FE/PRES,cover_items_pct99_truth_above,0.132,nan,nan,item-only percentile 99%: truth above the interval
+coverage,latent2025,FE/PRES,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,latent2025,FE/PRES,cover_items_pct99_mean_width,0.148681,nan,nan,item-only percentile 99%: mean width
+coverage,latent2025,FE/PRES,cover_items_pct99.5_cover,0.884,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,latent2025,FE/PRES,cover_items_pct99.5_truth_above,0.116,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,latent2025,FE/PRES,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,latent2025,FE/PRES,cover_items_pct99.5_mean_width,0.157552,nan,nan,item-only percentile 99.5%: mean width
+coverage,latent2025,FE/PRES,cover_items_basic95_cover,0.808,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_items_basic95_truth_below,0.02,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,latent2025,FE/PRES,cover_items_basic95_truth_above,0.172,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,latent2025,FE/PRES,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,latent2025,FE/PRES,cover_items_basic95_mean_width,0.119467,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,latent2025,FE/PRES,cover_twoway_pct95_cover,0.97,nan,nan,item x examiner percentile 95%: coverage (undefined interval = miss)
+coverage,latent2025,FE/PRES,cover_twoway_pct95_truth_below,0.002,nan,nan,item x examiner percentile 95%: truth below the interval
+coverage,latent2025,FE/PRES,cover_twoway_pct95_truth_above,0.028,nan,nan,item x examiner percentile 95%: truth above the interval
+coverage,latent2025,FE/PRES,cover_twoway_pct95_undefined,0,nan,nan,item x examiner percentile 95%: interval undefined
+coverage,latent2025,FE/PRES,cover_twoway_pct95_mean_width,0.176721,nan,nan,item x examiner percentile 95%: mean width
+coverage,footwear,FE_strict/PRES,cover_truth,0.132002,nan,nan,model rho_item of the calibrated crossed model
+coverage,footwear,FE_strict/PRES,cover_reps,500,nan,nan,simulated data sets; real observed-cell matrix
+coverage,footwear,FE_strict/PRES,cover_boot,500,nan,nan,resamples per data set
+coverage,footwear,FE_strict/PRES,cover_mean_est,0.125784,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,footwear,FE_strict/PRES,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,footwear,FE_strict/PRES,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,footwear,FE_strict/PRES,cover_items_kept_mean,107,nan,nan,items with n >= 3 per simulated set
+coverage,footwear,FE_strict/PRES,cover_items_pct95_cover,0.816,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_items_pct95_truth_below,0.006,nan,nan,item-only percentile 95%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct95_truth_above,0.178,nan,nan,item-only percentile 95%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_items_pct95_mean_width,0.13196,nan,nan,item-only percentile 95%: mean width
+coverage,footwear,FE_strict/PRES,cover_items_pct97.5_cover,0.846,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_items_pct97.5_truth_below,0.004,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct97.5_truth_above,0.15,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_items_pct97.5_mean_width,0.147519,nan,nan,item-only percentile 97.5%: mean width
+coverage,footwear,FE_strict/PRES,cover_items_pct99_cover,0.872,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct99_truth_above,0.128,nan,nan,item-only percentile 99%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_items_pct99_mean_width,0.164483,nan,nan,item-only percentile 99%: mean width
+coverage,footwear,FE_strict/PRES,cover_items_pct99.5_cover,0.882,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct99.5_truth_above,0.118,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_items_pct99.5_mean_width,0.17437,nan,nan,item-only percentile 99.5%: mean width
+coverage,footwear,FE_strict/PRES,cover_items_basic95_cover,0.812,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_items_basic95_truth_below,0.018,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_items_basic95_truth_above,0.17,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_items_basic95_mean_width,0.13196,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,footwear,FE_strict/PRES,cover_twoway_pct95_cover,0.936,nan,nan,item x examiner percentile 95%: coverage (undefined interval = miss)
+coverage,footwear,FE_strict/PRES,cover_twoway_pct95_truth_below,0,nan,nan,item x examiner percentile 95%: truth below the interval
+coverage,footwear,FE_strict/PRES,cover_twoway_pct95_truth_above,0.064,nan,nan,item x examiner percentile 95%: truth above the interval
+coverage,footwear,FE_strict/PRES,cover_twoway_pct95_undefined,0,nan,nan,item x examiner percentile 95%: interval undefined
+coverage,footwear,FE_strict/PRES,cover_twoway_pct95_mean_width,0.186335,nan,nan,item x examiner percentile 95%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_truth,0.130653,nan,nan,model rho_item of the calibrated crossed model
+coverage,blood,FalsePrompt_D/PRES,cover_reps,500,nan,nan,simulated data sets; real observed-cell matrix
+coverage,blood,FalsePrompt_D/PRES,cover_boot,500,nan,nan,resamples per data set
+coverage,blood,FalsePrompt_D/PRES,cover_mean_est,0.127045,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,blood,FalsePrompt_D/PRES,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,blood,FalsePrompt_D/PRES,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,blood,FalsePrompt_D/PRES,cover_items_kept_mean,235,nan,nan,items with n >= 3 per simulated set
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct95_cover,0.868,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct95_truth_below,0.008,nan,nan,item-only percentile 95%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct95_truth_above,0.124,nan,nan,item-only percentile 95%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct95_mean_width,0.0892899,nan,nan,item-only percentile 95%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct97.5_cover,0.906,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct97.5_truth_below,0.002,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct97.5_truth_above,0.092,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct97.5_mean_width,0.100971,nan,nan,item-only percentile 97.5%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99_cover,0.932,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99_truth_above,0.068,nan,nan,item-only percentile 99%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99_mean_width,0.113987,nan,nan,item-only percentile 99%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99.5_cover,0.948,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99.5_truth_above,0.052,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_items_pct99.5_mean_width,0.121824,nan,nan,item-only percentile 99.5%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_items_basic95_cover,0.866,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_items_basic95_truth_below,0.014,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_basic95_truth_above,0.12,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_items_basic95_mean_width,0.0892899,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,blood,FalsePrompt_D/PRES,cover_twoway_pct95_cover,0.978,nan,nan,item x examiner percentile 95%: coverage (undefined interval = miss)
+coverage,blood,FalsePrompt_D/PRES,cover_twoway_pct95_truth_below,0,nan,nan,item x examiner percentile 95%: truth below the interval
+coverage,blood,FalsePrompt_D/PRES,cover_twoway_pct95_truth_above,0.022,nan,nan,item x examiner percentile 95%: truth above the interval
+coverage,blood,FalsePrompt_D/PRES,cover_twoway_pct95_undefined,0,nan,nan,item x examiner percentile 95%: interval undefined
+coverage,blood,FalsePrompt_D/PRES,cover_twoway_pct95_mean_width,0.126998,nan,nan,item x examiner percentile 95%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_truth,0.240532,nan,nan,model rho_item of the calibrated crossed model
+coverage,blood,TruePrompt_E/PRES,cover_reps,500,nan,nan,simulated data sets; real observed-cell matrix
+coverage,blood,TruePrompt_E/PRES,cover_boot,500,nan,nan,resamples per data set
+coverage,blood,TruePrompt_E/PRES,cover_mean_est,0.237404,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,blood,TruePrompt_E/PRES,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,blood,TruePrompt_E/PRES,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,blood,TruePrompt_E/PRES,cover_items_kept_mean,157,nan,nan,items with n >= 3 per simulated set
+coverage,blood,TruePrompt_E/PRES,cover_items_pct95_cover,0.906,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_items_pct95_truth_below,0.014,nan,nan,item-only percentile 95%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct95_truth_above,0.08,nan,nan,item-only percentile 95%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_items_pct95_mean_width,0.131663,nan,nan,item-only percentile 95%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_items_pct97.5_cover,0.928,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_items_pct97.5_truth_below,0.002,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct97.5_truth_above,0.07,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_items_pct97.5_mean_width,0.149746,nan,nan,item-only percentile 97.5%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99_cover,0.968,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99_truth_below,0.002,nan,nan,item-only percentile 99%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99_truth_above,0.03,nan,nan,item-only percentile 99%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99_mean_width,0.169384,nan,nan,item-only percentile 99%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99.5_cover,0.978,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99.5_truth_below,0.002,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99.5_truth_above,0.02,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_items_pct99.5_mean_width,0.180944,nan,nan,item-only percentile 99.5%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_items_basic95_cover,0.894,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_items_basic95_truth_below,0.026,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_basic95_truth_above,0.08,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_items_basic95_mean_width,0.131663,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,blood,TruePrompt_E/PRES,cover_twoway_pct95_cover,0.976,nan,nan,item x examiner percentile 95%: coverage (undefined interval = miss)
+coverage,blood,TruePrompt_E/PRES,cover_twoway_pct95_truth_below,0.002,nan,nan,item x examiner percentile 95%: truth below the interval
+coverage,blood,TruePrompt_E/PRES,cover_twoway_pct95_truth_above,0.022,nan,nan,item x examiner percentile 95%: truth above the interval
+coverage,blood,TruePrompt_E/PRES,cover_twoway_pct95_undefined,0,nan,nan,item x examiner percentile 95%: interval undefined
+coverage,blood,TruePrompt_E/PRES,cover_twoway_pct95_mean_width,0.165216,nan,nan,item x examiner percentile 95%: mean width
+coverage,AET,miss,cover_truth,0.162493,nan,nan,model rho_item of the calibrated crossed model
+coverage,AET,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,AET,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,AET,miss,cover_mean_est,0.155014,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,AET,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,AET,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,AET,miss,cover_items_kept_mean,42,nan,nan,items with n >= 3 per simulated set
+coverage,AET,miss,cover_items_pct95_cover,0.868,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,AET,miss,cover_items_pct95_truth_below,0.016,nan,nan,item-only percentile 95%: truth below the interval
+coverage,AET,miss,cover_items_pct95_truth_above,0.116,nan,nan,item-only percentile 95%: truth above the interval
+coverage,AET,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,AET,miss,cover_items_pct95_mean_width,0.112581,nan,nan,item-only percentile 95%: mean width
+coverage,AET,miss,cover_items_pct97.5_cover,0.912,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,AET,miss,cover_items_pct97.5_truth_below,0.006,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,AET,miss,cover_items_pct97.5_truth_above,0.082,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,AET,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,AET,miss,cover_items_pct97.5_mean_width,0.12779,nan,nan,item-only percentile 97.5%: mean width
+coverage,AET,miss,cover_items_pct99_cover,0.936,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,AET,miss,cover_items_pct99_truth_below,0.002,nan,nan,item-only percentile 99%: truth below the interval
+coverage,AET,miss,cover_items_pct99_truth_above,0.062,nan,nan,item-only percentile 99%: truth above the interval
+coverage,AET,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,AET,miss,cover_items_pct99_mean_width,0.144635,nan,nan,item-only percentile 99%: mean width
+coverage,AET,miss,cover_items_pct99.5_cover,0.95,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,AET,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,AET,miss,cover_items_pct99.5_truth_above,0.05,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,AET,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,AET,miss,cover_items_pct99.5_mean_width,0.154656,nan,nan,item-only percentile 99.5%: mean width
+coverage,AET,miss,cover_items_basic95_cover,0.862,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,AET,miss,cover_items_basic95_truth_below,0.016,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,AET,miss,cover_items_basic95_truth_above,0.122,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,AET,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,AET,miss,cover_items_basic95_mean_width,0.112581,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,AUT,miss,cover_truth,0.172964,nan,nan,model rho_item of the calibrated crossed model
+coverage,AUT,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,AUT,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,AUT,miss,cover_mean_est,0.164335,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,AUT,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,AUT,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,AUT,miss,cover_items_kept_mean,42,nan,nan,items with n >= 3 per simulated set
+coverage,AUT,miss,cover_items_pct95_cover,0.862,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,AUT,miss,cover_items_pct95_truth_below,0.018,nan,nan,item-only percentile 95%: truth below the interval
+coverage,AUT,miss,cover_items_pct95_truth_above,0.12,nan,nan,item-only percentile 95%: truth above the interval
+coverage,AUT,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,AUT,miss,cover_items_pct95_mean_width,0.12123,nan,nan,item-only percentile 95%: mean width
+coverage,AUT,miss,cover_items_pct97.5_cover,0.904,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,AUT,miss,cover_items_pct97.5_truth_below,0.01,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,AUT,miss,cover_items_pct97.5_truth_above,0.086,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,AUT,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,AUT,miss,cover_items_pct97.5_mean_width,0.137267,nan,nan,item-only percentile 97.5%: mean width
+coverage,AUT,miss,cover_items_pct99_cover,0.92,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,AUT,miss,cover_items_pct99_truth_below,0.004,nan,nan,item-only percentile 99%: truth below the interval
+coverage,AUT,miss,cover_items_pct99_truth_above,0.076,nan,nan,item-only percentile 99%: truth above the interval
+coverage,AUT,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,AUT,miss,cover_items_pct99_mean_width,0.155647,nan,nan,item-only percentile 99%: mean width
+coverage,AUT,miss,cover_items_pct99.5_cover,0.938,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,AUT,miss,cover_items_pct99.5_truth_below,0.002,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,AUT,miss,cover_items_pct99.5_truth_above,0.06,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,AUT,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,AUT,miss,cover_items_pct99.5_mean_width,0.166457,nan,nan,item-only percentile 99.5%: mean width
+coverage,AUT,miss,cover_items_basic95_cover,0.862,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,AUT,miss,cover_items_basic95_truth_below,0.024,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,AUT,miss,cover_items_basic95_truth_above,0.114,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,AUT,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,AUT,miss,cover_items_basic95_mean_width,0.12123,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,AUA,miss,cover_truth,0.0502247,nan,nan,model rho_item of the calibrated crossed model
+coverage,AUA,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,AUA,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,AUA,miss,cover_mean_est,0.0306753,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,AUA,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,AUA,miss,cover_boot_undefined_mean,4e-06,nan,nan,mean share of undefined item-only resamples
+coverage,AUA,miss,cover_items_kept_mean,24.006,nan,nan,items with n >= 3 per simulated set
+coverage,AUA,miss,cover_items_pct95_cover,0.876,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,AUA,miss,cover_items_pct95_truth_below,0.012,nan,nan,item-only percentile 95%: truth below the interval
+coverage,AUA,miss,cover_items_pct95_truth_above,0.112,nan,nan,item-only percentile 95%: truth above the interval
+coverage,AUA,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,AUA,miss,cover_items_pct95_mean_width,0.36877,nan,nan,item-only percentile 95%: mean width
+coverage,AUA,miss,cover_items_pct97.5_cover,0.916,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,AUA,miss,cover_items_pct97.5_truth_below,0.002,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,AUA,miss,cover_items_pct97.5_truth_above,0.082,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,AUA,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,AUA,miss,cover_items_pct97.5_mean_width,0.416452,nan,nan,item-only percentile 97.5%: mean width
+coverage,AUA,miss,cover_items_pct99_cover,0.942,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,AUA,miss,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,AUA,miss,cover_items_pct99_truth_above,0.058,nan,nan,item-only percentile 99%: truth above the interval
+coverage,AUA,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,AUA,miss,cover_items_pct99_mean_width,0.468705,nan,nan,item-only percentile 99%: mean width
+coverage,AUA,miss,cover_items_pct99.5_cover,0.962,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,AUA,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,AUA,miss,cover_items_pct99.5_truth_above,0.038,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,AUA,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,AUA,miss,cover_items_pct99.5_mean_width,0.501496,nan,nan,item-only percentile 99.5%: mean width
+coverage,AUA,miss,cover_items_basic95_cover,0.878,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,AUA,miss,cover_items_basic95_truth_below,0.012,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,AUA,miss,cover_items_basic95_truth_above,0.11,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,AUA,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,AUA,miss,cover_items_basic95_mean_width,0.36877,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,BET,miss,cover_truth,0.142354,nan,nan,model rho_item of the calibrated crossed model
+coverage,BET,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,BET,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,BET,miss,cover_mean_est,0.137034,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,BET,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,BET,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,BET,miss,cover_items_kept_mean,52,nan,nan,items with n >= 3 per simulated set
+coverage,BET,miss,cover_items_pct95_cover,0.892,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,BET,miss,cover_items_pct95_truth_below,0.012,nan,nan,item-only percentile 95%: truth below the interval
+coverage,BET,miss,cover_items_pct95_truth_above,0.096,nan,nan,item-only percentile 95%: truth above the interval
+coverage,BET,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,BET,miss,cover_items_pct95_mean_width,0.0976794,nan,nan,item-only percentile 95%: mean width
+coverage,BET,miss,cover_items_pct97.5_cover,0.924,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,BET,miss,cover_items_pct97.5_truth_below,0.004,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,BET,miss,cover_items_pct97.5_truth_above,0.072,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,BET,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,BET,miss,cover_items_pct97.5_mean_width,0.111046,nan,nan,item-only percentile 97.5%: mean width
+coverage,BET,miss,cover_items_pct99_cover,0.944,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,BET,miss,cover_items_pct99_truth_below,0.004,nan,nan,item-only percentile 99%: truth below the interval
+coverage,BET,miss,cover_items_pct99_truth_above,0.052,nan,nan,item-only percentile 99%: truth above the interval
+coverage,BET,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,BET,miss,cover_items_pct99_mean_width,0.125968,nan,nan,item-only percentile 99%: mean width
+coverage,BET,miss,cover_items_pct99.5_cover,0.958,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,BET,miss,cover_items_pct99.5_truth_below,0.004,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,BET,miss,cover_items_pct99.5_truth_above,0.038,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,BET,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,BET,miss,cover_items_pct99.5_mean_width,0.135106,nan,nan,item-only percentile 99.5%: mean width
+coverage,BET,miss,cover_items_basic95_cover,0.888,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,BET,miss,cover_items_basic95_truth_below,0.016,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,BET,miss,cover_items_basic95_truth_above,0.096,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,BET,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,BET,miss,cover_items_basic95_mean_width,0.0976794,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,BEO,miss,cover_truth,0.189159,nan,nan,model rho_item of the calibrated crossed model
+coverage,BEO,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,BEO,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,BEO,miss,cover_mean_est,0.180161,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,BEO,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,BEO,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,BEO,miss,cover_items_kept_mean,51.996,nan,nan,items with n >= 3 per simulated set
+coverage,BEO,miss,cover_items_pct95_cover,0.904,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,BEO,miss,cover_items_pct95_truth_below,0.006,nan,nan,item-only percentile 95%: truth below the interval
+coverage,BEO,miss,cover_items_pct95_truth_above,0.09,nan,nan,item-only percentile 95%: truth above the interval
+coverage,BEO,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,BEO,miss,cover_items_pct95_mean_width,0.187177,nan,nan,item-only percentile 95%: mean width
+coverage,BEO,miss,cover_items_pct97.5_cover,0.932,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,BEO,miss,cover_items_pct97.5_truth_below,0.002,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,BEO,miss,cover_items_pct97.5_truth_above,0.066,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,BEO,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,BEO,miss,cover_items_pct97.5_mean_width,0.212804,nan,nan,item-only percentile 97.5%: mean width
+coverage,BEO,miss,cover_items_pct99_cover,0.952,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,BEO,miss,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,BEO,miss,cover_items_pct99_truth_above,0.048,nan,nan,item-only percentile 99%: truth above the interval
+coverage,BEO,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,BEO,miss,cover_items_pct99_mean_width,0.241132,nan,nan,item-only percentile 99%: mean width
+coverage,BEO,miss,cover_items_pct99.5_cover,0.956,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,BEO,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,BEO,miss,cover_items_pct99.5_truth_above,0.044,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,BEO,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,BEO,miss,cover_items_pct99.5_mean_width,0.257769,nan,nan,item-only percentile 99.5%: mean width
+coverage,BEO,miss,cover_items_basic95_cover,0.902,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,BEO,miss,cover_items_basic95_truth_below,0.008,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,BEO,miss,cover_items_basic95_truth_above,0.09,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,BEO,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,BEO,miss,cover_items_basic95_mean_width,0.187177,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,BRT,miss,cover_truth,0.424608,nan,nan,model rho_item of the calibrated crossed model
+coverage,BRT,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,BRT,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,BRT,miss,cover_mean_est,0.419334,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,BRT,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,BRT,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,BRT,miss,cover_items_kept_mean,52,nan,nan,items with n >= 3 per simulated set
+coverage,BRT,miss,cover_items_pct95_cover,0.912,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,BRT,miss,cover_items_pct95_truth_below,0.016,nan,nan,item-only percentile 95%: truth below the interval
+coverage,BRT,miss,cover_items_pct95_truth_above,0.072,nan,nan,item-only percentile 95%: truth above the interval
+coverage,BRT,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,BRT,miss,cover_items_pct95_mean_width,0.199781,nan,nan,item-only percentile 95%: mean width
+coverage,BRT,miss,cover_items_pct97.5_cover,0.944,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,BRT,miss,cover_items_pct97.5_truth_below,0.01,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,BRT,miss,cover_items_pct97.5_truth_above,0.046,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,BRT,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,BRT,miss,cover_items_pct97.5_mean_width,0.227147,nan,nan,item-only percentile 97.5%: mean width
+coverage,BRT,miss,cover_items_pct99_cover,0.972,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,BRT,miss,cover_items_pct99_truth_below,0.002,nan,nan,item-only percentile 99%: truth below the interval
+coverage,BRT,miss,cover_items_pct99_truth_above,0.026,nan,nan,item-only percentile 99%: truth above the interval
+coverage,BRT,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,BRT,miss,cover_items_pct99_mean_width,0.257768,nan,nan,item-only percentile 99%: mean width
+coverage,BRT,miss,cover_items_pct99.5_cover,0.986,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,BRT,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,BRT,miss,cover_items_pct99.5_truth_above,0.014,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,BRT,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,BRT,miss,cover_items_pct99.5_mean_width,0.276891,nan,nan,item-only percentile 99.5%: mean width
+coverage,BRT,miss,cover_items_basic95_cover,0.912,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,BRT,miss,cover_items_basic95_truth_below,0.032,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,BRT,miss,cover_items_basic95_truth_above,0.056,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,BRT,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,BRT,miss,cover_items_basic95_mean_width,0.199781,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,CUT,miss,cover_truth,0.0247283,nan,nan,model rho_item of the calibrated crossed model
+coverage,CUT,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,CUT,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,CUT,miss,cover_mean_est,0.0147557,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,CUT,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,CUT,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,CUT,miss,cover_items_kept_mean,41,nan,nan,items with n >= 3 per simulated set
+coverage,CUT,miss,cover_items_pct95_cover,0.728,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,CUT,miss,cover_items_pct95_truth_below,0,nan,nan,item-only percentile 95%: truth below the interval
+coverage,CUT,miss,cover_items_pct95_truth_above,0.272,nan,nan,item-only percentile 95%: truth above the interval
+coverage,CUT,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,CUT,miss,cover_items_pct95_mean_width,0.0457847,nan,nan,item-only percentile 95%: mean width
+coverage,CUT,miss,cover_items_pct97.5_cover,0.786,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,CUT,miss,cover_items_pct97.5_truth_below,0,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,CUT,miss,cover_items_pct97.5_truth_above,0.214,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,CUT,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,CUT,miss,cover_items_pct97.5_mean_width,0.0519067,nan,nan,item-only percentile 97.5%: mean width
+coverage,CUT,miss,cover_items_pct99_cover,0.836,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,CUT,miss,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,CUT,miss,cover_items_pct99_truth_above,0.164,nan,nan,item-only percentile 99%: truth above the interval
+coverage,CUT,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,CUT,miss,cover_items_pct99_mean_width,0.0587243,nan,nan,item-only percentile 99%: mean width
+coverage,CUT,miss,cover_items_pct99.5_cover,0.856,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,CUT,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,CUT,miss,cover_items_pct99.5_truth_above,0.144,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,CUT,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,CUT,miss,cover_items_pct99.5_mean_width,0.0630315,nan,nan,item-only percentile 99.5%: mean width
+coverage,CUT,miss,cover_items_basic95_cover,0.726,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,CUT,miss,cover_items_basic95_truth_below,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,CUT,miss,cover_items_basic95_truth_above,0.274,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,CUT,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,CUT,miss,cover_items_basic95_mean_width,0.0457847,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,CPT,miss,cover_truth,0.262144,nan,nan,model rho_item of the calibrated crossed model
+coverage,CPT,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,CPT,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,CPT,miss,cover_mean_est,0.253935,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,CPT,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,CPT,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,CPT,miss,cover_items_kept_mean,41,nan,nan,items with n >= 3 per simulated set
+coverage,CPT,miss,cover_items_pct95_cover,0.856,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,CPT,miss,cover_items_pct95_truth_below,0.012,nan,nan,item-only percentile 95%: truth below the interval
+coverage,CPT,miss,cover_items_pct95_truth_above,0.132,nan,nan,item-only percentile 95%: truth above the interval
+coverage,CPT,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,CPT,miss,cover_items_pct95_mean_width,0.176303,nan,nan,item-only percentile 95%: mean width
+coverage,CPT,miss,cover_items_pct97.5_cover,0.878,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,CPT,miss,cover_items_pct97.5_truth_below,0.008,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,CPT,miss,cover_items_pct97.5_truth_above,0.114,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,CPT,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,CPT,miss,cover_items_pct97.5_mean_width,0.199541,nan,nan,item-only percentile 97.5%: mean width
+coverage,CPT,miss,cover_items_pct99_cover,0.906,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,CPT,miss,cover_items_pct99_truth_below,0.008,nan,nan,item-only percentile 99%: truth below the interval
+coverage,CPT,miss,cover_items_pct99_truth_above,0.086,nan,nan,item-only percentile 99%: truth above the interval
+coverage,CPT,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,CPT,miss,cover_items_pct99_mean_width,0.226539,nan,nan,item-only percentile 99%: mean width
+coverage,CPT,miss,cover_items_pct99.5_cover,0.926,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,CPT,miss,cover_items_pct99.5_truth_below,0.004,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,CPT,miss,cover_items_pct99.5_truth_above,0.07,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,CPT,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,CPT,miss,cover_items_pct99.5_mean_width,0.241741,nan,nan,item-only percentile 99.5%: mean width
+coverage,CPT,miss,cover_items_basic95_cover,0.856,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,CPT,miss,cover_items_basic95_truth_below,0.024,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,CPT,miss,cover_items_basic95_truth_above,0.12,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,CPT,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,CPT,miss,cover_items_basic95_mean_width,0.176303,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,D-UT,false_call,cover_truth,0.00239555,nan,nan,model rho_item of the calibrated crossed model
+coverage,D-UT,false_call,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,D-UT,false_call,cover_boot,500,nan,nan,resamples per data set
+coverage,D-UT,false_call,cover_mean_est,-0.00420277,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,D-UT,false_call,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,D-UT,false_call,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,D-UT,false_call,cover_items_kept_mean,10,nan,nan,items with n >= 3 per simulated set
+coverage,D-UT,false_call,cover_items_pct95_cover,0.602,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,D-UT,false_call,cover_items_pct95_truth_below,0,nan,nan,item-only percentile 95%: truth below the interval
+coverage,D-UT,false_call,cover_items_pct95_truth_above,0.398,nan,nan,item-only percentile 95%: truth above the interval
+coverage,D-UT,false_call,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,D-UT,false_call,cover_items_pct95_mean_width,0.0248911,nan,nan,item-only percentile 95%: mean width
+coverage,D-UT,false_call,cover_items_pct97.5_cover,0.662,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,D-UT,false_call,cover_items_pct97.5_truth_below,0,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,D-UT,false_call,cover_items_pct97.5_truth_above,0.338,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,D-UT,false_call,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,D-UT,false_call,cover_items_pct97.5_mean_width,0.0279026,nan,nan,item-only percentile 97.5%: mean width
+coverage,D-UT,false_call,cover_items_pct99_cover,0.7,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,D-UT,false_call,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,D-UT,false_call,cover_items_pct99_truth_above,0.3,nan,nan,item-only percentile 99%: truth above the interval
+coverage,D-UT,false_call,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,D-UT,false_call,cover_items_pct99_mean_width,0.0310631,nan,nan,item-only percentile 99%: mean width
+coverage,D-UT,false_call,cover_items_pct99.5_cover,0.716,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,D-UT,false_call,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,D-UT,false_call,cover_items_pct99.5_truth_above,0.284,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,D-UT,false_call,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,D-UT,false_call,cover_items_pct99.5_mean_width,0.0329167,nan,nan,item-only percentile 99.5%: mean width
+coverage,D-UT,false_call,cover_items_basic95_cover,0.646,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,D-UT,false_call,cover_items_basic95_truth_below,0.006,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,D-UT,false_call,cover_items_basic95_truth_above,0.348,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,D-UT,false_call,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,D-UT,false_call,cover_items_basic95_mean_width,0.0248911,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,D-EH,false_call,cover_truth,0.0250414,nan,nan,model rho_item of the calibrated crossed model
+coverage,D-EH,false_call,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,D-EH,false_call,cover_boot,500,nan,nan,resamples per data set
+coverage,D-EH,false_call,cover_mean_est,0.0177195,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,D-EH,false_call,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,D-EH,false_call,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,D-EH,false_call,cover_items_kept_mean,10,nan,nan,items with n >= 3 per simulated set
+coverage,D-EH,false_call,cover_items_pct95_cover,0.644,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,D-EH,false_call,cover_items_pct95_truth_below,0,nan,nan,item-only percentile 95%: truth below the interval
+coverage,D-EH,false_call,cover_items_pct95_truth_above,0.356,nan,nan,item-only percentile 95%: truth above the interval
+coverage,D-EH,false_call,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,D-EH,false_call,cover_items_pct95_mean_width,0.0431117,nan,nan,item-only percentile 95%: mean width
+coverage,D-EH,false_call,cover_items_pct97.5_cover,0.68,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,D-EH,false_call,cover_items_pct97.5_truth_below,0,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,D-EH,false_call,cover_items_pct97.5_truth_above,0.32,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,D-EH,false_call,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,D-EH,false_call,cover_items_pct97.5_mean_width,0.0479647,nan,nan,item-only percentile 97.5%: mean width
+coverage,D-EH,false_call,cover_items_pct99_cover,0.714,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,D-EH,false_call,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,D-EH,false_call,cover_items_pct99_truth_above,0.286,nan,nan,item-only percentile 99%: truth above the interval
+coverage,D-EH,false_call,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,D-EH,false_call,cover_items_pct99_mean_width,0.0532472,nan,nan,item-only percentile 99%: mean width
+coverage,D-EH,false_call,cover_items_pct99.5_cover,0.74,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,D-EH,false_call,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,D-EH,false_call,cover_items_pct99.5_truth_above,0.26,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,D-EH,false_call,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,D-EH,false_call,cover_items_pct99.5_mean_width,0.0562258,nan,nan,item-only percentile 99.5%: mean width
+coverage,D-EH,false_call,cover_items_basic95_cover,0.666,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,D-EH,false_call,cover_items_basic95_truth_below,0.012,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,D-EH,false_call,cover_items_basic95_truth_above,0.322,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,D-EH,false_call,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,D-EH,false_call,cover_items_basic95_mean_width,0.0431117,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,FEH,miss,cover_truth,0.0276569,nan,nan,model rho_item of the calibrated crossed model
+coverage,FEH,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,FEH,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,FEH,miss,cover_mean_est,0.0245688,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,FEH,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,FEH,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,FEH,miss,cover_items_kept_mean,34,nan,nan,items with n >= 3 per simulated set
+coverage,FEH,miss,cover_items_pct95_cover,0.838,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,FEH,miss,cover_items_pct95_truth_below,0,nan,nan,item-only percentile 95%: truth below the interval
+coverage,FEH,miss,cover_items_pct95_truth_above,0.162,nan,nan,item-only percentile 95%: truth above the interval
+coverage,FEH,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,FEH,miss,cover_items_pct95_mean_width,0.0322604,nan,nan,item-only percentile 95%: mean width
+coverage,FEH,miss,cover_items_pct97.5_cover,0.872,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,FEH,miss,cover_items_pct97.5_truth_below,0,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,FEH,miss,cover_items_pct97.5_truth_above,0.128,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,FEH,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,FEH,miss,cover_items_pct97.5_mean_width,0.0365226,nan,nan,item-only percentile 97.5%: mean width
+coverage,FEH,miss,cover_items_pct99_cover,0.902,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,FEH,miss,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,FEH,miss,cover_items_pct99_truth_above,0.098,nan,nan,item-only percentile 99%: truth above the interval
+coverage,FEH,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,FEH,miss,cover_items_pct99_mean_width,0.0412013,nan,nan,item-only percentile 99%: mean width
+coverage,FEH,miss,cover_items_pct99.5_cover,0.924,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,FEH,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,FEH,miss,cover_items_pct99.5_truth_above,0.076,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,FEH,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,FEH,miss,cover_items_pct99.5_mean_width,0.0440065,nan,nan,item-only percentile 99.5%: mean width
+coverage,FEH,miss,cover_items_basic95_cover,0.83,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,FEH,miss,cover_items_basic95_truth_below,0.002,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,FEH,miss,cover_items_basic95_truth_above,0.168,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,FEH,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,FEH,miss,cover_items_basic95_mean_width,0.0322604,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,FEA,miss,cover_truth,0.204404,nan,nan,model rho_item of the calibrated crossed model
+coverage,FEA,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,FEA,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,FEA,miss,cover_mean_est,0.194283,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,FEA,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,FEA,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,FEA,miss,cover_items_kept_mean,34,nan,nan,items with n >= 3 per simulated set
+coverage,FEA,miss,cover_items_pct95_cover,0.876,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,FEA,miss,cover_items_pct95_truth_below,0.012,nan,nan,item-only percentile 95%: truth below the interval
+coverage,FEA,miss,cover_items_pct95_truth_above,0.112,nan,nan,item-only percentile 95%: truth above the interval
+coverage,FEA,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,FEA,miss,cover_items_pct95_mean_width,0.195986,nan,nan,item-only percentile 95%: mean width
+coverage,FEA,miss,cover_items_pct97.5_cover,0.9,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,FEA,miss,cover_items_pct97.5_truth_below,0.008,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,FEA,miss,cover_items_pct97.5_truth_above,0.092,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,FEA,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,FEA,miss,cover_items_pct97.5_mean_width,0.222785,nan,nan,item-only percentile 97.5%: mean width
+coverage,FEA,miss,cover_items_pct99_cover,0.922,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,FEA,miss,cover_items_pct99_truth_below,0.006,nan,nan,item-only percentile 99%: truth below the interval
+coverage,FEA,miss,cover_items_pct99_truth_above,0.072,nan,nan,item-only percentile 99%: truth above the interval
+coverage,FEA,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,FEA,miss,cover_items_pct99_mean_width,0.252254,nan,nan,item-only percentile 99%: mean width
+coverage,FEA,miss,cover_items_pct99.5_cover,0.938,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,FEA,miss,cover_items_pct99.5_truth_below,0.006,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,FEA,miss,cover_items_pct99.5_truth_above,0.056,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,FEA,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,FEA,miss,cover_items_pct99.5_mean_width,0.270088,nan,nan,item-only percentile 99.5%: mean width
+coverage,FEA,miss,cover_items_basic95_cover,0.878,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,FEA,miss,cover_items_basic95_truth_below,0.016,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,FEA,miss,cover_items_basic95_truth_above,0.106,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,FEA,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,FEA,miss,cover_items_basic95_mean_width,0.195986,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage,FUT,miss,cover_truth,0.190841,nan,nan,model rho_item of the calibrated crossed model
+coverage,FUT,miss,cover_reps,500,nan,nan,simulated data sets; Bernoulli(w_ij) cells
+coverage,FUT,miss,cover_boot,500,nan,nan,resamples per data set
+coverage,FUT,miss,cover_mean_est,0.173718,nan,nan,mean item-side moment estimate over the simulated sets
+coverage,FUT,miss,cover_est_undefined,0,nan,nan,share of simulated sets with undefined rho*
+coverage,FUT,miss,cover_boot_undefined_mean,0,nan,nan,mean share of undefined item-only resamples
+coverage,FUT,miss,cover_items_kept_mean,34,nan,nan,items with n >= 3 per simulated set
+coverage,FUT,miss,cover_items_pct95_cover,0.724,nan,nan,item-only percentile 95%: coverage (undefined interval = miss)
+coverage,FUT,miss,cover_items_pct95_truth_below,0.006,nan,nan,item-only percentile 95%: truth below the interval
+coverage,FUT,miss,cover_items_pct95_truth_above,0.27,nan,nan,item-only percentile 95%: truth above the interval
+coverage,FUT,miss,cover_items_pct95_undefined,0,nan,nan,item-only percentile 95%: interval undefined
+coverage,FUT,miss,cover_items_pct95_mean_width,0.205165,nan,nan,item-only percentile 95%: mean width
+coverage,FUT,miss,cover_items_pct97.5_cover,0.75,nan,nan,item-only percentile 97.5%: coverage (undefined interval = miss)
+coverage,FUT,miss,cover_items_pct97.5_truth_below,0.002,nan,nan,item-only percentile 97.5%: truth below the interval
+coverage,FUT,miss,cover_items_pct97.5_truth_above,0.248,nan,nan,item-only percentile 97.5%: truth above the interval
+coverage,FUT,miss,cover_items_pct97.5_undefined,0,nan,nan,item-only percentile 97.5%: interval undefined
+coverage,FUT,miss,cover_items_pct97.5_mean_width,0.22848,nan,nan,item-only percentile 97.5%: mean width
+coverage,FUT,miss,cover_items_pct99_cover,0.786,nan,nan,item-only percentile 99%: coverage (undefined interval = miss)
+coverage,FUT,miss,cover_items_pct99_truth_below,0,nan,nan,item-only percentile 99%: truth below the interval
+coverage,FUT,miss,cover_items_pct99_truth_above,0.214,nan,nan,item-only percentile 99%: truth above the interval
+coverage,FUT,miss,cover_items_pct99_undefined,0,nan,nan,item-only percentile 99%: interval undefined
+coverage,FUT,miss,cover_items_pct99_mean_width,0.252902,nan,nan,item-only percentile 99%: mean width
+coverage,FUT,miss,cover_items_pct99.5_cover,0.802,nan,nan,item-only percentile 99.5%: coverage (undefined interval = miss)
+coverage,FUT,miss,cover_items_pct99.5_truth_below,0,nan,nan,item-only percentile 99.5%: truth below the interval
+coverage,FUT,miss,cover_items_pct99.5_truth_above,0.198,nan,nan,item-only percentile 99.5%: truth above the interval
+coverage,FUT,miss,cover_items_pct99.5_undefined,0,nan,nan,item-only percentile 99.5%: interval undefined
+coverage,FUT,miss,cover_items_pct99.5_mean_width,0.267241,nan,nan,item-only percentile 99.5%: mean width
+coverage,FUT,miss,cover_items_basic95_cover,0.742,nan,nan,item-only basic (2 rho* - quantiles) 95%: coverage (undefined interval = miss)
+coverage,FUT,miss,cover_items_basic95_truth_below,0.026,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth below the interval
+coverage,FUT,miss,cover_items_basic95_truth_above,0.232,nan,nan,item-only basic (2 rho* - quantiles) 95%: truth above the interval
+coverage,FUT,miss,cover_items_basic95_undefined,0,nan,nan,item-only basic (2 rho* - quantiles) 95%: interval undefined
+coverage,FUT,miss,cover_items_basic95_mean_width,0.205165,nan,nan,item-only basic (2 rho* - quantiles) 95%: mean width
+coverage_bc,fbi,FE/PRES,bc_truth,0.109379,nan,nan,model rho_item
+coverage_bc,fbi,FE/PRES,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,fbi,FE/PRES,bc_person_min_N,3,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,fbi,FE/PRES,bc_bias_est,-0.000189577,nan,nan,mean rho* - truth
+coverage_bc,fbi,FE/PRES,bc_bias_bc,0.000208689,nan,nan,mean (rho* + b*) - truth
+coverage_bc,fbi,FE/PRES,bc_mean_b,0.000398266,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,fbi,FE/PRES,bc_mean_rho_person,0.0317522,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,fbi,FE/PRES,bc_model_rho_person,0.0321016,nan,nan,model rho_person
+coverage_bc,fbi,FE/PRES,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,fbi,FE/PRES,bc_mean_J,169,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,fbi,FE/PRES,bc_shift95_cover,0.906,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,fbi,FE/PRES,bc_shift95_truth_below,0.016,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,fbi,FE/PRES,bc_shift95_truth_above,0.078,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,fbi,FE/PRES,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,fbi,FE/PRES,bc_shift95_mean_width,0.0671557,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,fbi,FE/PRES,bc_shift97.5_cover,0.944,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,fbi,FE/PRES,bc_shift97.5_truth_below,0.01,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,fbi,FE/PRES,bc_shift97.5_truth_above,0.046,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,fbi,FE/PRES,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,fbi,FE/PRES,bc_shift97.5_mean_width,0.0759097,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,fbi,FE/PRES,bc_shift99_cover,0.962,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,fbi,FE/PRES,bc_shift99_truth_below,0.006,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,fbi,FE/PRES,bc_shift99_truth_above,0.032,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,fbi,FE/PRES,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,fbi,FE/PRES,bc_shift99_mean_width,0.0858544,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,fbi,FE/PRES,rho,0.109379,nan,nan,comparison only: the formal interval is the two-way bootstrap; forensic item-side moment estimate
+corrected,fbi,FE/PRES,rho_person,0.0321016,nan,nan,comparison only: the formal interval is the two-way bootstrap
+corrected,fbi,FE/PRES,I,519,nan,nan,comparison only: the formal interval is the two-way bootstrap; items in the moment
+corrected,fbi,FE/PRES,J,169,nan,nan,comparison only: the formal interval is the two-way bootstrap; examiners in the person term (0 = term not used)
+corrected,fbi,FE/PRES,b_item,0.000210749,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho,0)/I"
+corrected,fbi,FE/PRES,b_person,0.00018995,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho_person,0)/J"
+corrected,fbi,FE/PRES,b,0.000400699,nan,nan,comparison only: the formal interval is the two-way bootstrap; correction
+corrected,fbi,FE/PRES,pct95,0.109379,0.0710105,0.156985,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 95%, unshifted"
+corrected,fbi,FE/PRES,pct99,0.109379,0.0647858,0.175247,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 99%, unshifted"
+corrected,fbi,FE/PRES,rho_bc_shift95,0.109779,0.0714112,0.157386,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 95% shifted by b
+corrected,fbi,FE/PRES,rho_bc_shift99,0.109779,0.0651865,0.175647,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 99% shifted by b
+corrected,fbi,FE/PRES,boot_undefined,0,nan,nan,comparison only: the formal interval is the two-way bootstrap; share of undefined resamples
+coverage_bc,latent2025,FE/PRES,bc_truth,0.104153,nan,nan,model rho_item
+coverage_bc,latent2025,FE/PRES,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,latent2025,FE/PRES,bc_person_min_N,3,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,latent2025,FE/PRES,bc_bias_est,-0.00250948,nan,nan,mean rho* - truth
+coverage_bc,latent2025,FE/PRES,bc_bias_bc,-0.00169629,nan,nan,mean (rho* + b*) - truth
+coverage_bc,latent2025,FE/PRES,bc_mean_b,0.00081319,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,latent2025,FE/PRES,bc_mean_rho_person,0.0203063,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,latent2025,FE/PRES,bc_model_rho_person,0.0230814,nan,nan,model rho_person
+coverage_bc,latent2025,FE/PRES,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,latent2025,FE/PRES,bc_mean_J,156,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,latent2025,FE/PRES,bc_shift95_cover,0.82,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,latent2025,FE/PRES,bc_shift95_truth_below,0.006,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,latent2025,FE/PRES,bc_shift95_truth_above,0.174,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,latent2025,FE/PRES,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,latent2025,FE/PRES,bc_shift95_mean_width,0.119467,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,latent2025,FE/PRES,bc_shift97.5_cover,0.844,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,latent2025,FE/PRES,bc_shift97.5_truth_below,0,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,latent2025,FE/PRES,bc_shift97.5_truth_above,0.156,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,latent2025,FE/PRES,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,latent2025,FE/PRES,bc_shift97.5_mean_width,0.133306,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,latent2025,FE/PRES,bc_shift99_cover,0.87,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,latent2025,FE/PRES,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,latent2025,FE/PRES,bc_shift99_truth_above,0.13,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,latent2025,FE/PRES,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,latent2025,FE/PRES,bc_shift99_mean_width,0.148681,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,latent2025,FE/PRES,rho,0.104153,nan,nan,comparison only: the formal interval is the two-way bootstrap; forensic item-side moment estimate
+corrected,latent2025,FE/PRES,rho_person,0.0230814,nan,nan,comparison only: the formal interval is the two-way bootstrap
+corrected,latent2025,FE/PRES,I,149,nan,nan,comparison only: the formal interval is the two-way bootstrap; items in the moment
+corrected,latent2025,FE/PRES,J,156,nan,nan,comparison only: the formal interval is the two-way bootstrap; examiners in the person term (0 = term not used)
+corrected,latent2025,FE/PRES,b_item,0.000699016,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho,0)/I"
+corrected,latent2025,FE/PRES,b_person,0.000147958,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho_person,0)/J"
+corrected,latent2025,FE/PRES,b,0.000846974,nan,nan,comparison only: the formal interval is the two-way bootstrap; correction
+corrected,latent2025,FE/PRES,pct95,0.104153,0.0195992,0.181614,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 95%, unshifted"
+corrected,latent2025,FE/PRES,pct99,0.104153,0.0094611,0.2053,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 99%, unshifted"
+corrected,latent2025,FE/PRES,rho_bc_shift95,0.105,0.0204461,0.182461,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 95% shifted by b
+corrected,latent2025,FE/PRES,rho_bc_shift99,0.105,0.0103081,0.206147,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 99% shifted by b
+corrected,latent2025,FE/PRES,boot_undefined,0,nan,nan,comparison only: the formal interval is the two-way bootstrap; share of undefined resamples
+coverage_bc,footwear,FE_strict/PRES,bc_truth,0.132002,nan,nan,model rho_item
+coverage_bc,footwear,FE_strict/PRES,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,footwear,FE_strict/PRES,bc_person_min_N,3,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,footwear,FE_strict/PRES,bc_bias_est,-0.00621764,nan,nan,mean rho* - truth
+coverage_bc,footwear,FE_strict/PRES,bc_bias_bc,-0.00445014,nan,nan,mean (rho* + b*) - truth
+coverage_bc,footwear,FE_strict/PRES,bc_mean_b,0.00176751,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,footwear,FE_strict/PRES,bc_mean_rho_person,0.0497051,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,footwear,FE_strict/PRES,bc_model_rho_person,0.0519382,nan,nan,model rho_person
+coverage_bc,footwear,FE_strict/PRES,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,footwear,FE_strict/PRES,bc_mean_J,84,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,footwear,FE_strict/PRES,bc_shift95_cover,0.82,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,footwear,FE_strict/PRES,bc_shift95_truth_below,0.008,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift95_truth_above,0.172,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,footwear,FE_strict/PRES,bc_shift95_mean_width,0.13196,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,footwear,FE_strict/PRES,bc_shift97.5_cover,0.852,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,footwear,FE_strict/PRES,bc_shift97.5_truth_below,0.004,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift97.5_truth_above,0.144,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,footwear,FE_strict/PRES,bc_shift97.5_mean_width,0.147519,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,footwear,FE_strict/PRES,bc_shift99_cover,0.876,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,footwear,FE_strict/PRES,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift99_truth_above,0.124,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,footwear,FE_strict/PRES,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,footwear,FE_strict/PRES,bc_shift99_mean_width,0.164483,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,footwear,FE_strict/PRES,rho,0.132002,nan,nan,comparison only: the formal interval is the two-way bootstrap; forensic item-side moment estimate
+corrected,footwear,FE_strict/PRES,rho_person,0.0519382,nan,nan,comparison only: the formal interval is the two-way bootstrap
+corrected,footwear,FE_strict/PRES,I,107,nan,nan,comparison only: the formal interval is the two-way bootstrap; items in the moment
+corrected,footwear,FE_strict/PRES,J,84,nan,nan,comparison only: the formal interval is the two-way bootstrap; examiners in the person term (0 = term not used)
+corrected,footwear,FE_strict/PRES,b_item,0.00123366,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho,0)/I"
+corrected,footwear,FE_strict/PRES,b_person,0.000618312,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho_person,0)/J"
+corrected,footwear,FE_strict/PRES,b,0.00185197,nan,nan,comparison only: the formal interval is the two-way bootstrap; correction
+corrected,footwear,FE_strict/PRES,pct95,0.132002,0.0146999,0.266447,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 95%, unshifted"
+corrected,footwear,FE_strict/PRES,pct99,0.132002,0.00367204,0.309315,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 99%, unshifted"
+corrected,footwear,FE_strict/PRES,rho_bc_shift95,0.133853,0.0165519,0.268299,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 95% shifted by b
+corrected,footwear,FE_strict/PRES,rho_bc_shift99,0.133853,0.00552401,0.311167,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 99% shifted by b
+corrected,footwear,FE_strict/PRES,boot_undefined,0,nan,nan,comparison only: the formal interval is the two-way bootstrap; share of undefined resamples
+coverage_bc,blood,FalsePrompt_D/PRES,bc_truth,0.130653,nan,nan,model rho_item
+coverage_bc,blood,FalsePrompt_D/PRES,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_person_min_N,3,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,blood,FalsePrompt_D/PRES,bc_bias_est,-0.00360817,nan,nan,mean rho* - truth
+coverage_bc,blood,FalsePrompt_D/PRES,bc_bias_bc,-0.0026731,nan,nan,mean (rho* + b*) - truth
+coverage_bc,blood,FalsePrompt_D/PRES,bc_mean_b,0.000935071,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,blood,FalsePrompt_D/PRES,bc_mean_rho_person,0.029162,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_model_rho_person,0.0306605,nan,nan,model rho_person
+coverage_bc,blood,FalsePrompt_D/PRES,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,blood,FalsePrompt_D/PRES,bc_mean_J,74,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift95_cover,0.872,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift95_truth_below,0.008,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift95_truth_above,0.12,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift95_mean_width,0.0892899,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift97.5_cover,0.914,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift97.5_truth_below,0.004,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift97.5_truth_above,0.082,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift97.5_mean_width,0.100971,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift99_cover,0.936,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift99_truth_above,0.064,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,blood,FalsePrompt_D/PRES,bc_shift99_mean_width,0.113987,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,blood,FalsePrompt_D/PRES,rho,0.130653,nan,nan,comparison only: the formal interval is the two-way bootstrap; forensic item-side moment estimate
+corrected,blood,FalsePrompt_D/PRES,rho_person,0.0306605,nan,nan,comparison only: the formal interval is the two-way bootstrap
+corrected,blood,FalsePrompt_D/PRES,I,235,nan,nan,comparison only: the formal interval is the two-way bootstrap; items in the moment
+corrected,blood,FalsePrompt_D/PRES,J,74,nan,nan,comparison only: the formal interval is the two-way bootstrap; examiners in the person term (0 = term not used)
+corrected,blood,FalsePrompt_D/PRES,b_item,0.000555971,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho,0)/I"
+corrected,blood,FalsePrompt_D/PRES,b_person,0.000414331,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho_person,0)/J"
+corrected,blood,FalsePrompt_D/PRES,b,0.000970302,nan,nan,comparison only: the formal interval is the two-way bootstrap; correction
+corrected,blood,FalsePrompt_D/PRES,pct95,0.130653,0.0950533,0.164427,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 95%, unshifted"
+corrected,blood,FalsePrompt_D/PRES,pct99,0.130653,0.0864746,0.175638,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 99%, unshifted"
+corrected,blood,FalsePrompt_D/PRES,rho_bc_shift95,0.131624,0.0960236,0.165397,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 95% shifted by b
+corrected,blood,FalsePrompt_D/PRES,rho_bc_shift99,0.131624,0.0874449,0.176608,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 99% shifted by b
+corrected,blood,FalsePrompt_D/PRES,boot_undefined,0,nan,nan,comparison only: the formal interval is the two-way bootstrap; share of undefined resamples
+coverage_bc,blood,TruePrompt_E/PRES,bc_truth,0.240532,nan,nan,model rho_item
+coverage_bc,blood,TruePrompt_E/PRES,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,blood,TruePrompt_E/PRES,bc_person_min_N,3,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,blood,TruePrompt_E/PRES,bc_bias_est,-0.00312729,nan,nan,mean rho* - truth
+coverage_bc,blood,TruePrompt_E/PRES,bc_bias_bc,-0.00136229,nan,nan,mean (rho* + b*) - truth
+coverage_bc,blood,TruePrompt_E/PRES,bc_mean_b,0.00176501,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,blood,TruePrompt_E/PRES,bc_mean_rho_person,0.0169145,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,blood,TruePrompt_E/PRES,bc_model_rho_person,0.0196187,nan,nan,model rho_person
+coverage_bc,blood,TruePrompt_E/PRES,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,blood,TruePrompt_E/PRES,bc_mean_J,72,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift95_cover,0.906,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift95_truth_below,0.018,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift95_truth_above,0.076,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift95_mean_width,0.131663,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift97.5_cover,0.942,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift97.5_truth_below,0.004,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift97.5_truth_above,0.054,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift97.5_mean_width,0.149746,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift99_cover,0.97,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift99_truth_below,0.002,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift99_truth_above,0.028,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,blood,TruePrompt_E/PRES,bc_shift99_mean_width,0.169384,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,blood,TruePrompt_E/PRES,rho,0.240532,nan,nan,comparison only: the formal interval is the two-way bootstrap; forensic item-side moment estimate
+corrected,blood,TruePrompt_E/PRES,rho_person,0.0196187,nan,nan,comparison only: the formal interval is the two-way bootstrap
+corrected,blood,TruePrompt_E/PRES,I,157,nan,nan,comparison only: the formal interval is the two-way bootstrap; items in the moment
+corrected,blood,TruePrompt_E/PRES,J,72,nan,nan,comparison only: the formal interval is the two-way bootstrap; examiners in the person term (0 = term not used)
+corrected,blood,TruePrompt_E/PRES,b_item,0.00153205,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho,0)/I"
+corrected,blood,TruePrompt_E/PRES,b_person,0.000272482,nan,nan,"comparison only: the formal interval is the two-way bootstrap; max(rho_person,0)/J"
+corrected,blood,TruePrompt_E/PRES,b,0.00180453,nan,nan,comparison only: the formal interval is the two-way bootstrap; correction
+corrected,blood,TruePrompt_E/PRES,pct95,0.240532,0.17557,0.305056,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 95%, unshifted"
+corrected,blood,TruePrompt_E/PRES,pct99,0.240532,0.155768,0.32433,"comparison only: the formal interval is the two-way bootstrap; item-only percentile 99%, unshifted"
+corrected,blood,TruePrompt_E/PRES,rho_bc_shift95,0.242336,0.177374,0.306861,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 95% shifted by b
+corrected,blood,TruePrompt_E/PRES,rho_bc_shift99,0.242336,0.157572,0.326134,comparison only: the formal interval is the two-way bootstrap; rho + b; item-only percentile 99% shifted by b
+corrected,blood,TruePrompt_E/PRES,boot_undefined,0,nan,nan,comparison only: the formal interval is the two-way bootstrap; share of undefined resamples
+coverage_bc,AET,miss,bc_truth,0.162493,nan,nan,model rho_item
+coverage_bc,AET,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,AET,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,AET,miss,bc_bias_est,-0.00747938,nan,nan,mean rho* - truth
+coverage_bc,AET,miss,bc_bias_bc,-0.00114426,nan,nan,mean (rho* + b*) - truth
+coverage_bc,AET,miss,bc_mean_b,0.00633512,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,AET,miss,bc_mean_rho_person,0.163948,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,AET,miss,bc_model_rho_person,0.16768,nan,nan,model rho_person
+coverage_bc,AET,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,AET,miss,bc_mean_J,62,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,AET,miss,bc_shift95_cover,0.89,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AET,miss,bc_shift95_truth_below,0.02,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,AET,miss,bc_shift95_truth_above,0.09,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,AET,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,AET,miss,bc_shift95_mean_width,0.112581,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,AET,miss,bc_shift97.5_cover,0.92,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AET,miss,bc_shift97.5_truth_below,0.012,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,AET,miss,bc_shift97.5_truth_above,0.068,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,AET,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,AET,miss,bc_shift97.5_mean_width,0.12779,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,AET,miss,bc_shift99_cover,0.95,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AET,miss,bc_shift99_truth_below,0.004,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,AET,miss,bc_shift99_truth_above,0.046,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,AET,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,AET,miss,bc_shift99_mean_width,0.144635,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,AET,miss,rho,0.162493,nan,nan,nde item-side moment estimate
+corrected,AET,miss,rho_person,0.16768,nan,nan,
+corrected,AET,miss,I,42,nan,nan,items in the moment
+corrected,AET,miss,J,62,nan,nan,examiners in the person term (0 = term not used)
+corrected,AET,miss,b_item,0.00386888,nan,nan,"max(rho,0)/I"
+corrected,AET,miss,b_person,0.00270451,nan,nan,"max(rho_person,0)/J"
+corrected,AET,miss,b,0.0065734,nan,nan,correction
+corrected,AET,miss,pct95,0.162493,0.10273,0.217698,"item-only percentile 95%, unshifted"
+corrected,AET,miss,pct99,0.162493,0.0908313,0.235443,"item-only percentile 99%, unshifted"
+corrected,AET,miss,rho_bc_shift95,0.169067,0.109303,0.224271,rho + b; item-only percentile 95% shifted by b
+corrected,AET,miss,rho_bc_shift99,0.169067,0.0974047,0.242016,rho + b; item-only percentile 99% shifted by b
+corrected,AET,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,AUT,miss,bc_truth,0.172964,nan,nan,model rho_item
+coverage_bc,AUT,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,AUT,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,AUT,miss,bc_bias_est,-0.00862924,nan,nan,mean rho* - truth
+coverage_bc,AUT,miss,bc_bias_bc,-0.000925863,nan,nan,mean (rho* + b*) - truth
+coverage_bc,AUT,miss,bc_mean_b,0.00770338,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,AUT,miss,bc_mean_rho_person,0.204694,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,AUT,miss,bc_model_rho_person,0.208851,nan,nan,model rho_person
+coverage_bc,AUT,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,AUT,miss,bc_mean_J,54,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,AUT,miss,bc_shift95_cover,0.882,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUT,miss,bc_shift95_truth_below,0.028,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,AUT,miss,bc_shift95_truth_above,0.09,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,AUT,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,AUT,miss,bc_shift95_mean_width,0.12123,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,AUT,miss,bc_shift97.5_cover,0.91,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUT,miss,bc_shift97.5_truth_below,0.014,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,AUT,miss,bc_shift97.5_truth_above,0.076,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,AUT,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,AUT,miss,bc_shift97.5_mean_width,0.137267,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,AUT,miss,bc_shift99_cover,0.934,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUT,miss,bc_shift99_truth_below,0.01,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,AUT,miss,bc_shift99_truth_above,0.056,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,AUT,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,AUT,miss,bc_shift99_mean_width,0.155647,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,AUT,miss,rho,0.172964,nan,nan,nde item-side moment estimate
+corrected,AUT,miss,rho_person,0.208851,nan,nan,
+corrected,AUT,miss,I,42,nan,nan,items in the moment
+corrected,AUT,miss,J,54,nan,nan,examiners in the person term (0 = term not used)
+corrected,AUT,miss,b_item,0.0041182,nan,nan,"max(rho,0)/I"
+corrected,AUT,miss,b_person,0.00386761,nan,nan,"max(rho_person,0)/J"
+corrected,AUT,miss,b,0.00798581,nan,nan,correction
+corrected,AUT,miss,pct95,0.172964,0.0935239,0.240642,"item-only percentile 95%, unshifted"
+corrected,AUT,miss,pct99,0.172964,0.0707411,0.260898,"item-only percentile 99%, unshifted"
+corrected,AUT,miss,rho_bc_shift95,0.18095,0.10151,0.248627,rho + b; item-only percentile 95% shifted by b
+corrected,AUT,miss,rho_bc_shift99,0.18095,0.0787269,0.268884,rho + b; item-only percentile 99% shifted by b
+corrected,AUT,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,AUA,miss,bc_truth,0.0502247,nan,nan,model rho_item
+coverage_bc,AUA,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,AUA,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,AUA,miss,bc_bias_est,-0.0195495,nan,nan,mean rho* - truth
+coverage_bc,AUA,miss,bc_bias_bc,-0.00804874,nan,nan,mean (rho* + b*) - truth
+coverage_bc,AUA,miss,bc_mean_b,0.0115008,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,AUA,miss,bc_mean_rho_person,0.0276749,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,AUA,miss,bc_model_rho_person,0.0487469,nan,nan,model rho_person
+coverage_bc,AUA,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,AUA,miss,bc_mean_J,4,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,AUA,miss,bc_shift95_cover,0.894,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUA,miss,bc_shift95_truth_below,0.014,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,AUA,miss,bc_shift95_truth_above,0.092,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,AUA,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,AUA,miss,bc_shift95_mean_width,0.36877,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,AUA,miss,bc_shift97.5_cover,0.926,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUA,miss,bc_shift97.5_truth_below,0.008,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,AUA,miss,bc_shift97.5_truth_above,0.066,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,AUA,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,AUA,miss,bc_shift97.5_mean_width,0.416452,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,AUA,miss,bc_shift99_cover,0.96,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,AUA,miss,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,AUA,miss,bc_shift99_truth_above,0.04,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,AUA,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,AUA,miss,bc_shift99_mean_width,0.468705,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,AUA,miss,rho,0.0502247,nan,nan,nde item-side moment estimate
+corrected,AUA,miss,rho_person,0.0487469,nan,nan,
+corrected,AUA,miss,I,27,nan,nan,items in the moment
+corrected,AUA,miss,J,4,nan,nan,examiners in the person term (0 = term not used)
+corrected,AUA,miss,b_item,0.00186018,nan,nan,"max(rho,0)/I"
+corrected,AUA,miss,b_person,0.0121867,nan,nan,"max(rho_person,0)/J"
+corrected,AUA,miss,b,0.0140469,nan,nan,correction
+corrected,AUA,miss,pct95,0.0502247,-0.100262,0.198603,"item-only percentile 95%, unshifted"
+corrected,AUA,miss,pct99,0.0502247,-0.137137,0.246721,"item-only percentile 99%, unshifted"
+corrected,AUA,miss,rho_bc_shift95,0.0642716,-0.0862147,0.21265,rho + b; item-only percentile 95% shifted by b
+corrected,AUA,miss,rho_bc_shift99,0.0642716,-0.12309,0.260767,rho + b; item-only percentile 99% shifted by b
+corrected,AUA,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,BET,miss,bc_truth,0.142354,nan,nan,model rho_item
+coverage_bc,BET,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,BET,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,BET,miss,bc_bias_est,-0.00532037,nan,nan,mean rho* - truth
+coverage_bc,BET,miss,bc_bias_bc,-0.000873723,nan,nan,mean (rho* + b*) - truth
+coverage_bc,BET,miss,bc_mean_b,0.00444664,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,BET,miss,bc_mean_rho_person,0.172979,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,BET,miss,bc_model_rho_person,0.177483,nan,nan,model rho_person
+coverage_bc,BET,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,BET,miss,bc_mean_J,95.5,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,BET,miss,bc_shift95_cover,0.914,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BET,miss,bc_shift95_truth_below,0.014,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,BET,miss,bc_shift95_truth_above,0.072,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,BET,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,BET,miss,bc_shift95_mean_width,0.0976794,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,BET,miss,bc_shift97.5_cover,0.928,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BET,miss,bc_shift97.5_truth_below,0.01,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,BET,miss,bc_shift97.5_truth_above,0.062,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,BET,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,BET,miss,bc_shift97.5_mean_width,0.111046,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,BET,miss,bc_shift99_cover,0.95,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BET,miss,bc_shift99_truth_below,0.004,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,BET,miss,bc_shift99_truth_above,0.046,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,BET,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,BET,miss,bc_shift99_mean_width,0.125968,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,BET,miss,rho,0.142354,nan,nan,nde item-side moment estimate
+corrected,BET,miss,rho_person,0.177483,nan,nan,
+corrected,BET,miss,I,52,nan,nan,items in the moment
+corrected,BET,miss,J,96,nan,nan,examiners in the person term (0 = term not used)
+corrected,BET,miss,b_item,0.00273758,nan,nan,"max(rho,0)/I"
+corrected,BET,miss,b_person,0.00184878,nan,nan,"max(rho_person,0)/J"
+corrected,BET,miss,b,0.00458636,nan,nan,correction
+corrected,BET,miss,pct95,0.142354,0.094325,0.180092,"item-only percentile 95%, unshifted"
+corrected,BET,miss,pct99,0.142354,0.0775411,0.194023,"item-only percentile 99%, unshifted"
+corrected,BET,miss,rho_bc_shift95,0.146941,0.0989113,0.184678,rho + b; item-only percentile 95% shifted by b
+corrected,BET,miss,rho_bc_shift99,0.146941,0.0821274,0.198609,rho + b; item-only percentile 99% shifted by b
+corrected,BET,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,BEO,miss,bc_truth,0.189159,nan,nan,model rho_item
+coverage_bc,BEO,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,BEO,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,BEO,miss,bc_bias_est,-0.00899784,nan,nan,mean rho* - truth
+coverage_bc,BEO,miss,bc_bias_bc,-0.00320629,nan,nan,mean (rho* + b*) - truth
+coverage_bc,BEO,miss,bc_mean_b,0.00579155,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,BEO,miss,bc_mean_rho_person,0.0293434,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,BEO,miss,bc_model_rho_person,0.0370052,nan,nan,model rho_person
+coverage_bc,BEO,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,BEO,miss,bc_mean_J,13,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,BEO,miss,bc_shift95_cover,0.916,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BEO,miss,bc_shift95_truth_below,0.008,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,BEO,miss,bc_shift95_truth_above,0.076,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,BEO,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,BEO,miss,bc_shift95_mean_width,0.187177,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,BEO,miss,bc_shift97.5_cover,0.938,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BEO,miss,bc_shift97.5_truth_below,0.004,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,BEO,miss,bc_shift97.5_truth_above,0.058,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,BEO,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,BEO,miss,bc_shift97.5_mean_width,0.212804,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,BEO,miss,bc_shift99_cover,0.956,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BEO,miss,bc_shift99_truth_below,0.002,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,BEO,miss,bc_shift99_truth_above,0.042,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,BEO,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,BEO,miss,bc_shift99_mean_width,0.241132,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,BEO,miss,rho,0.189159,nan,nan,nde item-side moment estimate
+corrected,BEO,miss,rho_person,0.0370052,nan,nan,
+corrected,BEO,miss,I,52,nan,nan,items in the moment
+corrected,BEO,miss,J,13,nan,nan,examiners in the person term (0 = term not used)
+corrected,BEO,miss,b_item,0.00363768,nan,nan,"max(rho,0)/I"
+corrected,BEO,miss,b_person,0.00284655,nan,nan,"max(rho_person,0)/J"
+corrected,BEO,miss,b,0.00648423,nan,nan,correction
+corrected,BEO,miss,pct95,0.189159,0.0849702,0.286801,"item-only percentile 95%, unshifted"
+corrected,BEO,miss,pct99,0.189159,0.0616852,0.315441,"item-only percentile 99%, unshifted"
+corrected,BEO,miss,rho_bc_shift95,0.195644,0.0914544,0.293286,rho + b; item-only percentile 95% shifted by b
+corrected,BEO,miss,rho_bc_shift99,0.195644,0.0681694,0.321925,rho + b; item-only percentile 99% shifted by b
+corrected,BEO,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,BRT,miss,bc_truth,0.424608,nan,nan,model rho_item
+coverage_bc,BRT,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,BRT,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,BRT,miss,bc_bias_est,-0.00527415,nan,nan,mean rho* - truth
+coverage_bc,BRT,miss,bc_bias_bc,0.00391106,nan,nan,mean (rho* + b*) - truth
+coverage_bc,BRT,miss,bc_mean_b,0.00918521,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,BRT,miss,bc_mean_rho_person,0.0670914,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,BRT,miss,bc_model_rho_person,0.0761651,nan,nan,model rho_person
+coverage_bc,BRT,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,BRT,miss,bc_mean_J,59.842,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,BRT,miss,bc_shift95_cover,0.914,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BRT,miss,bc_shift95_truth_below,0.03,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,BRT,miss,bc_shift95_truth_above,0.056,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,BRT,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,BRT,miss,bc_shift95_mean_width,0.199781,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,BRT,miss,bc_shift97.5_cover,0.952,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BRT,miss,bc_shift97.5_truth_below,0.014,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,BRT,miss,bc_shift97.5_truth_above,0.034,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,BRT,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,BRT,miss,bc_shift97.5_mean_width,0.227147,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,BRT,miss,bc_shift99_cover,0.976,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,BRT,miss,bc_shift99_truth_below,0.008,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,BRT,miss,bc_shift99_truth_above,0.016,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,BRT,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,BRT,miss,bc_shift99_mean_width,0.257768,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,BRT,miss,rho,0.424608,nan,nan,nde item-side moment estimate
+corrected,BRT,miss,rho_person,0.0761651,nan,nan,
+corrected,BRT,miss,I,52,nan,nan,items in the moment
+corrected,BRT,miss,J,60,nan,nan,examiners in the person term (0 = term not used)
+corrected,BRT,miss,b_item,0.00816553,nan,nan,"max(rho,0)/I"
+corrected,BRT,miss,b_person,0.00126942,nan,nan,"max(rho_person,0)/J"
+corrected,BRT,miss,b,0.00943495,nan,nan,correction
+corrected,BRT,miss,pct95,0.424608,0.308153,0.513007,"item-only percentile 95%, unshifted"
+corrected,BRT,miss,pct99,0.424608,0.266794,0.536718,"item-only percentile 99%, unshifted"
+corrected,BRT,miss,rho_bc_shift95,0.434043,0.317588,0.522442,rho + b; item-only percentile 95% shifted by b
+corrected,BRT,miss,rho_bc_shift99,0.434043,0.276229,0.546153,rho + b; item-only percentile 99% shifted by b
+corrected,BRT,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,CUT,miss,bc_truth,0.0247283,nan,nan,model rho_item
+coverage_bc,CUT,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,CUT,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,CUT,miss,bc_bias_est,-0.00997254,nan,nan,mean rho* - truth
+coverage_bc,CUT,miss,bc_bias_bc,-0.00169482,nan,nan,mean (rho* + b*) - truth
+coverage_bc,CUT,miss,bc_mean_b,0.00827772,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,CUT,miss,bc_mean_rho_person,0.276499,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,CUT,miss,bc_model_rho_person,0.286503,nan,nan,model rho_person
+coverage_bc,CUT,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,CUT,miss,bc_mean_J,34.996,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,CUT,miss,bc_shift95_cover,0.866,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CUT,miss,bc_shift95_truth_below,0.006,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,CUT,miss,bc_shift95_truth_above,0.128,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,CUT,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,CUT,miss,bc_shift95_mean_width,0.0457847,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,CUT,miss,bc_shift97.5_cover,0.9,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CUT,miss,bc_shift97.5_truth_below,0.002,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,CUT,miss,bc_shift97.5_truth_above,0.098,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,CUT,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,CUT,miss,bc_shift97.5_mean_width,0.0519067,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,CUT,miss,bc_shift99_cover,0.93,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CUT,miss,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,CUT,miss,bc_shift99_truth_above,0.07,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,CUT,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,CUT,miss,bc_shift99_mean_width,0.0587243,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,CUT,miss,rho,0.0247283,nan,nan,nde item-side moment estimate
+corrected,CUT,miss,rho_person,0.286503,nan,nan,
+corrected,CUT,miss,I,41,nan,nan,items in the moment
+corrected,CUT,miss,J,35,nan,nan,examiners in the person term (0 = term not used)
+corrected,CUT,miss,b_item,0.000603128,nan,nan,"max(rho,0)/I"
+corrected,CUT,miss,b_person,0.0081858,nan,nan,"max(rho_person,0)/J"
+corrected,CUT,miss,b,0.00878893,nan,nan,correction
+corrected,CUT,miss,pct95,0.0247283,-0.00704013,0.065021,"item-only percentile 95%, unshifted"
+corrected,CUT,miss,pct99,0.0247283,-0.0112986,0.082241,"item-only percentile 99%, unshifted"
+corrected,CUT,miss,rho_bc_shift95,0.0335172,0.0017488,0.07381,rho + b; item-only percentile 95% shifted by b
+corrected,CUT,miss,rho_bc_shift99,0.0335172,-0.00250967,0.0910299,rho + b; item-only percentile 99% shifted by b
+corrected,CUT,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,CPT,miss,bc_truth,0.262144,nan,nan,model rho_item
+coverage_bc,CPT,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,CPT,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,CPT,miss,bc_bias_est,-0.00820868,nan,nan,mean rho* - truth
+coverage_bc,CPT,miss,bc_bias_bc,0.000982308,nan,nan,mean (rho* + b*) - truth
+coverage_bc,CPT,miss,bc_mean_b,0.00919099,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,CPT,miss,bc_mean_rho_person,0.200669,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,CPT,miss,bc_model_rho_person,0.2083,nan,nan,model rho_person
+coverage_bc,CPT,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,CPT,miss,bc_mean_J,66.968,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,CPT,miss,bc_shift95_cover,0.864,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CPT,miss,bc_shift95_truth_below,0.02,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,CPT,miss,bc_shift95_truth_above,0.116,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,CPT,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,CPT,miss,bc_shift95_mean_width,0.176303,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,CPT,miss,bc_shift97.5_cover,0.9,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CPT,miss,bc_shift97.5_truth_below,0.01,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,CPT,miss,bc_shift97.5_truth_above,0.09,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,CPT,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,CPT,miss,bc_shift97.5_mean_width,0.199541,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,CPT,miss,bc_shift99_cover,0.926,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,CPT,miss,bc_shift99_truth_below,0.008,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,CPT,miss,bc_shift99_truth_above,0.066,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,CPT,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,CPT,miss,bc_shift99_mean_width,0.226539,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,CPT,miss,rho,0.262144,nan,nan,nde item-side moment estimate
+corrected,CPT,miss,rho_person,0.2083,nan,nan,
+corrected,CPT,miss,I,41,nan,nan,items in the moment
+corrected,CPT,miss,J,67,nan,nan,examiners in the person term (0 = term not used)
+corrected,CPT,miss,b_item,0.00639375,nan,nan,"max(rho,0)/I"
+corrected,CPT,miss,b_person,0.00310895,nan,nan,"max(rho_person,0)/J"
+corrected,CPT,miss,b,0.0095027,nan,nan,correction
+corrected,CPT,miss,pct95,0.262144,0.163363,0.34319,"item-only percentile 95%, unshifted"
+corrected,CPT,miss,pct99,0.262144,0.14109,0.374149,"item-only percentile 99%, unshifted"
+corrected,CPT,miss,rho_bc_shift95,0.271646,0.172866,0.352693,rho + b; item-only percentile 95% shifted by b
+corrected,CPT,miss,rho_bc_shift99,0.271646,0.150593,0.383651,rho + b; item-only percentile 99% shifted by b
+corrected,CPT,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,D-UT,false_call,bc_truth,0.00239555,nan,nan,model rho_item
+coverage_bc,D-UT,false_call,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,D-UT,false_call,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,D-UT,false_call,bc_bias_est,-0.00659832,nan,nan,mean rho* - truth
+coverage_bc,D-UT,false_call,bc_bias_bc,-0.00217116,nan,nan,mean (rho* + b*) - truth
+coverage_bc,D-UT,false_call,bc_mean_b,0.00442716,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,D-UT,false_call,bc_mean_rho_person,0.196026,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,D-UT,false_call,bc_model_rho_person,0.204567,nan,nan,model rho_person
+coverage_bc,D-UT,false_call,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,D-UT,false_call,bc_mean_J,46.104,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,D-UT,false_call,bc_shift95_cover,0.75,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-UT,false_call,bc_shift95_truth_below,0.002,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,D-UT,false_call,bc_shift95_truth_above,0.248,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,D-UT,false_call,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,D-UT,false_call,bc_shift95_mean_width,0.0248911,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,D-UT,false_call,bc_shift97.5_cover,0.794,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-UT,false_call,bc_shift97.5_truth_below,0.002,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,D-UT,false_call,bc_shift97.5_truth_above,0.204,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,D-UT,false_call,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,D-UT,false_call,bc_shift97.5_mean_width,0.0279026,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,D-UT,false_call,bc_shift99_cover,0.828,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-UT,false_call,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,D-UT,false_call,bc_shift99_truth_above,0.172,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,D-UT,false_call,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,D-UT,false_call,bc_shift99_mean_width,0.0310631,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,D-UT,false_call,rho,0.00239555,nan,nan,nde item-side moment estimate
+corrected,D-UT,false_call,rho_person,0.204567,nan,nan,
+corrected,D-UT,false_call,I,10,nan,nan,items in the moment
+corrected,D-UT,false_call,J,45,nan,nan,examiners in the person term (0 = term not used)
+corrected,D-UT,false_call,b_item,0.000239555,nan,nan,"max(rho,0)/I"
+corrected,D-UT,false_call,b_person,0.00454593,nan,nan,"max(rho_person,0)/J"
+corrected,D-UT,false_call,b,0.00478548,nan,nan,correction
+corrected,D-UT,false_call,pct95,0.00239555,-0.0155719,0.0279861,"item-only percentile 95%, unshifted"
+corrected,D-UT,false_call,pct99,0.00239555,-0.0177483,0.0379622,"item-only percentile 99%, unshifted"
+corrected,D-UT,false_call,rho_bc_shift95,0.00718103,-0.0107865,0.0327716,rho + b; item-only percentile 95% shifted by b
+corrected,D-UT,false_call,rho_bc_shift99,0.00718103,-0.0129628,0.0427477,rho + b; item-only percentile 99% shifted by b
+corrected,D-UT,false_call,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,D-EH,false_call,bc_truth,0.0250414,nan,nan,model rho_item
+coverage_bc,D-EH,false_call,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,D-EH,false_call,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,D-EH,false_call,bc_bias_est,-0.00732189,nan,nan,mean rho* - truth
+coverage_bc,D-EH,false_call,bc_bias_bc,-0.0030619,nan,nan,mean (rho* + b*) - truth
+coverage_bc,D-EH,false_call,bc_mean_b,0.00425998,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,D-EH,false_call,bc_mean_rho_person,0.17499,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,D-EH,false_call,bc_model_rho_person,0.182318,nan,nan,model rho_person
+coverage_bc,D-EH,false_call,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,D-EH,false_call,bc_mean_J,71.29,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,D-EH,false_call,bc_shift95_cover,0.696,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-EH,false_call,bc_shift95_truth_below,0.002,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,D-EH,false_call,bc_shift95_truth_above,0.302,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,D-EH,false_call,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,D-EH,false_call,bc_shift95_mean_width,0.0431117,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,D-EH,false_call,bc_shift97.5_cover,0.732,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-EH,false_call,bc_shift97.5_truth_below,0,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,D-EH,false_call,bc_shift97.5_truth_above,0.268,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,D-EH,false_call,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,D-EH,false_call,bc_shift97.5_mean_width,0.0479647,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,D-EH,false_call,bc_shift99_cover,0.762,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,D-EH,false_call,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,D-EH,false_call,bc_shift99_truth_above,0.238,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,D-EH,false_call,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,D-EH,false_call,bc_shift99_mean_width,0.0532472,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,D-EH,false_call,rho,0.0250414,nan,nan,nde item-side moment estimate
+corrected,D-EH,false_call,rho_person,0.182318,nan,nan,
+corrected,D-EH,false_call,I,10,nan,nan,items in the moment
+corrected,D-EH,false_call,J,71,nan,nan,examiners in the person term (0 = term not used)
+corrected,D-EH,false_call,b_item,0.00250414,nan,nan,"max(rho,0)/I"
+corrected,D-EH,false_call,b_person,0.00256785,nan,nan,"max(rho_person,0)/J"
+corrected,D-EH,false_call,b,0.00507199,nan,nan,correction
+corrected,D-EH,false_call,pct95,0.0250414,-0.000101434,0.0424341,"item-only percentile 95%, unshifted"
+corrected,D-EH,false_call,pct99,0.0250414,-0.00592397,0.047228,"item-only percentile 99%, unshifted"
+corrected,D-EH,false_call,rho_bc_shift95,0.0301134,0.00497056,0.0475061,rho + b; item-only percentile 95% shifted by b
+corrected,D-EH,false_call,rho_bc_shift99,0.0301134,-0.000851977,0.0523,rho + b; item-only percentile 99% shifted by b
+corrected,D-EH,false_call,boot_undefined,0,nan,nan,share of undefined resamples
+corrected,D-EX,false_call,rho,-0.0507784,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; nde item-side moment estimate
+corrected,D-EX,false_call,rho_person,0.251297,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279
+corrected,D-EX,false_call,I,10,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; items in the moment
+corrected,D-EX,false_call,J,0,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; examiners in the person term (0 = term not used)
+corrected,D-EX,false_call,b_item,0,nan,nan,"item term only; rho_person 0.2513 over 9 examiners would add 0.0279; max(rho,0)/I"
+corrected,D-EX,false_call,b_person,0,nan,nan,"item term only; rho_person 0.2513 over 9 examiners would add 0.0279; max(rho_person,0)/J"
+corrected,D-EX,false_call,b,0,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; correction
+corrected,D-EX,false_call,pct95,-0.0507784,-0.105769,-0.00694444,"item term only; rho_person 0.2513 over 9 examiners would add 0.0279; item-only percentile 95%, unshifted"
+corrected,D-EX,false_call,pct99,-0.0507784,-0.111122,0.00735294,"item term only; rho_person 0.2513 over 9 examiners would add 0.0279; item-only percentile 99%, unshifted"
+corrected,D-EX,false_call,rho_bc_shift95,-0.0507784,-0.105769,-0.00694444,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; rho + b; item-only percentile 95% shifted by b
+corrected,D-EX,false_call,rho_bc_shift99,-0.0507784,-0.111122,0.00735294,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; rho + b; item-only percentile 99% shifted by b
+corrected,D-EX,false_call,boot_undefined,0,nan,nan,item term only; rho_person 0.2513 over 9 examiners would add 0.0279; share of undefined resamples
+coverage_bc,FEH,miss,bc_truth,0.0276569,nan,nan,model rho_item
+coverage_bc,FEH,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,FEH,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,FEH,miss,bc_bias_est,-0.00308807,nan,nan,mean rho* - truth
+coverage_bc,FEH,miss,bc_bias_bc,-0.000834561,nan,nan,mean (rho* + b*) - truth
+coverage_bc,FEH,miss,bc_mean_b,0.00225351,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,FEH,miss,bc_mean_rho_person,0.125092,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,FEH,miss,bc_model_rho_person,0.125839,nan,nan,model rho_person
+coverage_bc,FEH,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,FEH,miss,bc_mean_J,81.716,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,FEH,miss,bc_shift95_cover,0.876,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEH,miss,bc_shift95_truth_below,0.006,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,FEH,miss,bc_shift95_truth_above,0.118,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,FEH,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,FEH,miss,bc_shift95_mean_width,0.0322604,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,FEH,miss,bc_shift97.5_cover,0.902,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEH,miss,bc_shift97.5_truth_below,0,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,FEH,miss,bc_shift97.5_truth_above,0.098,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,FEH,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,FEH,miss,bc_shift97.5_mean_width,0.0365226,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,FEH,miss,bc_shift99_cover,0.932,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEH,miss,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,FEH,miss,bc_shift99_truth_above,0.068,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,FEH,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,FEH,miss,bc_shift99_mean_width,0.0412013,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,FEH,miss,rho,0.0276569,nan,nan,nde item-side moment estimate
+corrected,FEH,miss,rho_person,0.125839,nan,nan,
+corrected,FEH,miss,I,34,nan,nan,items in the moment
+corrected,FEH,miss,J,82,nan,nan,examiners in the person term (0 = term not used)
+corrected,FEH,miss,b_item,0.000813438,nan,nan,"max(rho,0)/I"
+corrected,FEH,miss,b_person,0.00153462,nan,nan,"max(rho_person,0)/J"
+corrected,FEH,miss,b,0.00234806,nan,nan,correction
+corrected,FEH,miss,pct95,0.0276569,0.011791,0.0417422,"item-only percentile 95%, unshifted"
+corrected,FEH,miss,pct99,0.0276569,0.00922714,0.0475169,"item-only percentile 99%, unshifted"
+corrected,FEH,miss,rho_bc_shift95,0.0300049,0.014139,0.0440902,rho + b; item-only percentile 95% shifted by b
+corrected,FEH,miss,rho_bc_shift99,0.0300049,0.0115752,0.0498649,rho + b; item-only percentile 99% shifted by b
+corrected,FEH,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,FEA,miss,bc_truth,0.204404,nan,nan,model rho_item
+coverage_bc,FEA,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,FEA,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,FEA,miss,bc_bias_est,-0.0101218,nan,nan,mean rho* - truth
+coverage_bc,FEA,miss,bc_bias_bc,0.000815167,nan,nan,mean (rho* + b*) - truth
+coverage_bc,FEA,miss,bc_mean_b,0.010937,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,FEA,miss,bc_mean_rho_person,0.0678266,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,FEA,miss,bc_model_rho_person,0.0826505,nan,nan,model rho_person
+coverage_bc,FEA,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,FEA,miss,bc_mean_J,13,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,FEA,miss,bc_shift95_cover,0.888,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEA,miss,bc_shift95_truth_below,0.018,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,FEA,miss,bc_shift95_truth_above,0.094,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,FEA,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,FEA,miss,bc_shift95_mean_width,0.195986,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,FEA,miss,bc_shift97.5_cover,0.922,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEA,miss,bc_shift97.5_truth_below,0.01,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,FEA,miss,bc_shift97.5_truth_above,0.068,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,FEA,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,FEA,miss,bc_shift97.5_mean_width,0.222785,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,FEA,miss,bc_shift99_cover,0.938,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FEA,miss,bc_shift99_truth_below,0.008,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,FEA,miss,bc_shift99_truth_above,0.054,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,FEA,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,FEA,miss,bc_shift99_mean_width,0.252254,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,FEA,miss,rho,0.204404,nan,nan,nde item-side moment estimate
+corrected,FEA,miss,rho_person,0.0826505,nan,nan,
+corrected,FEA,miss,I,34,nan,nan,items in the moment
+corrected,FEA,miss,J,13,nan,nan,examiners in the person term (0 = term not used)
+corrected,FEA,miss,b_item,0.00601189,nan,nan,"max(rho,0)/I"
+corrected,FEA,miss,b_person,0.00635773,nan,nan,"max(rho_person,0)/J"
+corrected,FEA,miss,b,0.0123696,nan,nan,correction
+corrected,FEA,miss,pct95,0.204404,0.119185,0.285802,"item-only percentile 95%, unshifted"
+corrected,FEA,miss,pct99,0.204404,0.104396,0.308705,"item-only percentile 99%, unshifted"
+corrected,FEA,miss,rho_bc_shift95,0.216774,0.131554,0.298172,rho + b; item-only percentile 95% shifted by b
+corrected,FEA,miss,rho_bc_shift99,0.216774,0.116765,0.321074,rho + b; item-only percentile 99% shifted by b
+corrected,FEA,miss,boot_undefined,0,nan,nan,share of undefined resamples
+coverage_bc,FUT,miss,bc_truth,0.190841,nan,nan,model rho_item
+coverage_bc,FUT,miss,bc_reps,500,nan,nan,simulated data sets (same as block coverage)
+coverage_bc,FUT,miss,bc_person_min_N,5,nan,nan,examiners with simulated N >= this enter rho*_person
+coverage_bc,FUT,miss,bc_bias_est,-0.0171235,nan,nan,mean rho* - truth
+coverage_bc,FUT,miss,bc_bias_bc,-0.0105257,nan,nan,mean (rho* + b*) - truth
+coverage_bc,FUT,miss,bc_mean_b,0.00659775,nan,nan,"mean b* = max(rho*,0)/I* + max(rho*_person,0)/J*"
+coverage_bc,FUT,miss,bc_mean_rho_person,0.0386881,nan,nan,mean rho*_person (simulated column totals)
+coverage_bc,FUT,miss,bc_model_rho_person,0.048015,nan,nan,model rho_person
+coverage_bc,FUT,miss,bc_rho_person_undefined,0,nan,nan,share of sets with undefined rho*_person
+coverage_bc,FUT,miss,bc_mean_J,26,nan,nan,mean J* (examiners in the simulated person moment)
+coverage_bc,FUT,miss,bc_shift95_cover,0.734,nan,nan,item-only percentile 95% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FUT,miss,bc_shift95_truth_below,0.01,nan,nan,item-only percentile 95% shifted up by b*: truth below the interval
+coverage_bc,FUT,miss,bc_shift95_truth_above,0.256,nan,nan,item-only percentile 95% shifted up by b*: truth above the interval
+coverage_bc,FUT,miss,bc_shift95_undefined,0,nan,nan,item-only percentile 95% shifted up by b*: interval undefined
+coverage_bc,FUT,miss,bc_shift95_mean_width,0.205165,nan,nan,item-only percentile 95% shifted up by b*: mean width
+coverage_bc,FUT,miss,bc_shift97.5_cover,0.774,nan,nan,item-only percentile 97.5% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FUT,miss,bc_shift97.5_truth_below,0.006,nan,nan,item-only percentile 97.5% shifted up by b*: truth below the interval
+coverage_bc,FUT,miss,bc_shift97.5_truth_above,0.22,nan,nan,item-only percentile 97.5% shifted up by b*: truth above the interval
+coverage_bc,FUT,miss,bc_shift97.5_undefined,0,nan,nan,item-only percentile 97.5% shifted up by b*: interval undefined
+coverage_bc,FUT,miss,bc_shift97.5_mean_width,0.22848,nan,nan,item-only percentile 97.5% shifted up by b*: mean width
+coverage_bc,FUT,miss,bc_shift99_cover,0.806,nan,nan,item-only percentile 99% shifted up by b*: coverage (undefined interval = miss)
+coverage_bc,FUT,miss,bc_shift99_truth_below,0,nan,nan,item-only percentile 99% shifted up by b*: truth below the interval
+coverage_bc,FUT,miss,bc_shift99_truth_above,0.194,nan,nan,item-only percentile 99% shifted up by b*: truth above the interval
+coverage_bc,FUT,miss,bc_shift99_undefined,0,nan,nan,item-only percentile 99% shifted up by b*: interval undefined
+coverage_bc,FUT,miss,bc_shift99_mean_width,0.252902,nan,nan,item-only percentile 99% shifted up by b*: mean width
+corrected,FUT,miss,rho,0.190841,nan,nan,nde item-side moment estimate
+corrected,FUT,miss,rho_person,0.048015,nan,nan,
+corrected,FUT,miss,I,34,nan,nan,items in the moment
+corrected,FUT,miss,J,26,nan,nan,examiners in the person term (0 = term not used)
+corrected,FUT,miss,b_item,0.00561297,nan,nan,"max(rho,0)/I"
+corrected,FUT,miss,b_person,0.00184673,nan,nan,"max(rho_person,0)/J"
+corrected,FUT,miss,b,0.0074597,nan,nan,correction
+corrected,FUT,miss,pct95,0.190841,-0.00508385,0.335346,"item-only percentile 95%, unshifted"
+corrected,FUT,miss,pct99,0.190841,-0.0157539,0.374373,"item-only percentile 99%, unshifted"
+corrected,FUT,miss,rho_bc_shift95,0.198301,0.00237585,0.342806,rho + b; item-only percentile 95% shifted by b
+corrected,FUT,miss,rho_bc_shift99,0.198301,-0.00829424,0.381833,rho + b; item-only percentile 99% shifted by b
+corrected,FUT,miss,boot_undefined,0,nan,nan,share of undefined resamples
+corrected,EEH,miss,rho,0.0818415,nan,nan,"sample E: no examiner-side moment, item term only; nde item-side moment estimate"
+corrected,EEH,miss,rho_person,nan,nan,nan,"sample E: no examiner-side moment, item term only"
+corrected,EEH,miss,I,7,nan,nan,"sample E: no examiner-side moment, item term only; items in the moment"
+corrected,EEH,miss,J,0,nan,nan,"sample E: no examiner-side moment, item term only; examiners in the person term (0 = term not used)"
+corrected,EEH,miss,b_item,0.0116916,nan,nan,"sample E: no examiner-side moment, item term only; max(rho,0)/I"
+corrected,EEH,miss,b_person,0,nan,nan,"sample E: no examiner-side moment, item term only; max(rho_person,0)/J"
+corrected,EEH,miss,b,0.0116916,nan,nan,"sample E: no examiner-side moment, item term only; correction"
+corrected,EEH,miss,pct95,0.0818415,0.0121742,0.13776,"sample E: no examiner-side moment, item term only; item-only percentile 95%, unshifted"
+corrected,EEH,miss,pct99,0.0818415,0.00210362,0.159135,"sample E: no examiner-side moment, item term only; item-only percentile 99%, unshifted"
+corrected,EEH,miss,rho_bc_shift95,0.0935331,0.0238658,0.149452,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 95% shifted by b"
+corrected,EEH,miss,rho_bc_shift99,0.0935331,0.0137953,0.170827,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 99% shifted by b"
+corrected,EEH,miss,boot_undefined,0,nan,nan,"sample E: no examiner-side moment, item term only; share of undefined resamples"
+corrected,EEA,miss,rho,0.0390323,nan,nan,"sample E: no examiner-side moment, item term only; nde item-side moment estimate"
+corrected,EEA,miss,rho_person,nan,nan,nan,"sample E: no examiner-side moment, item term only"
+corrected,EEA,miss,I,7,nan,nan,"sample E: no examiner-side moment, item term only; items in the moment"
+corrected,EEA,miss,J,0,nan,nan,"sample E: no examiner-side moment, item term only; examiners in the person term (0 = term not used)"
+corrected,EEA,miss,b_item,0.00557604,nan,nan,"sample E: no examiner-side moment, item term only; max(rho,0)/I"
+corrected,EEA,miss,b_person,0,nan,nan,"sample E: no examiner-side moment, item term only; max(rho_person,0)/J"
+corrected,EEA,miss,b,0.00557604,nan,nan,"sample E: no examiner-side moment, item term only; correction"
+corrected,EEA,miss,pct95,0.0390323,-0.0382156,0.099071,"sample E: no examiner-side moment, item term only; item-only percentile 95%, unshifted"
+corrected,EEA,miss,pct99,0.0390323,-0.0426031,0.124993,"sample E: no examiner-side moment, item term only; item-only percentile 99%, unshifted"
+corrected,EEA,miss,rho_bc_shift95,0.0446083,-0.0326395,0.104647,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 95% shifted by b"
+corrected,EEA,miss,rho_bc_shift99,0.0446083,-0.0370271,0.130569,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 99% shifted by b"
+corrected,EEA,miss,boot_undefined,0,nan,nan,"sample E: no examiner-side moment, item term only; share of undefined resamples"
+corrected,EEH,false_call,rho,0.0369604,nan,nan,"sample E: no examiner-side moment, item term only; nde item-side moment estimate"
+corrected,EEH,false_call,rho_person,nan,nan,nan,"sample E: no examiner-side moment, item term only"
+corrected,EEH,false_call,I,20,nan,nan,"sample E: no examiner-side moment, item term only; items in the moment"
+corrected,EEH,false_call,J,0,nan,nan,"sample E: no examiner-side moment, item term only; examiners in the person term (0 = term not used)"
+corrected,EEH,false_call,b_item,0.00184802,nan,nan,"sample E: no examiner-side moment, item term only; max(rho,0)/I"
+corrected,EEH,false_call,b_person,0,nan,nan,"sample E: no examiner-side moment, item term only; max(rho_person,0)/J"
+corrected,EEH,false_call,b,0.00184802,nan,nan,"sample E: no examiner-side moment, item term only; correction"
+corrected,EEH,false_call,pct95,0.0369604,0.00269715,0.0786567,"sample E: no examiner-side moment, item term only; item-only percentile 95%, unshifted"
+corrected,EEH,false_call,pct99,0.0369604,-6.10112e-05,0.0921759,"sample E: no examiner-side moment, item term only; item-only percentile 99%, unshifted"
+corrected,EEH,false_call,rho_bc_shift95,0.0388084,0.00454517,0.0805047,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 95% shifted by b"
+corrected,EEH,false_call,rho_bc_shift99,0.0388084,0.00178701,0.0940239,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 99% shifted by b"
+corrected,EEH,false_call,boot_undefined,0,nan,nan,"sample E: no examiner-side moment, item term only; share of undefined resamples"
+corrected,EEA,false_call,rho,0.123471,nan,nan,"sample E: no examiner-side moment, item term only; nde item-side moment estimate"
+corrected,EEA,false_call,rho_person,nan,nan,nan,"sample E: no examiner-side moment, item term only"
+corrected,EEA,false_call,I,20,nan,nan,"sample E: no examiner-side moment, item term only; items in the moment"
+corrected,EEA,false_call,J,0,nan,nan,"sample E: no examiner-side moment, item term only; examiners in the person term (0 = term not used)"
+corrected,EEA,false_call,b_item,0.00617353,nan,nan,"sample E: no examiner-side moment, item term only; max(rho,0)/I"
+corrected,EEA,false_call,b_person,0,nan,nan,"sample E: no examiner-side moment, item term only; max(rho_person,0)/J"
+corrected,EEA,false_call,b,0.00617353,nan,nan,"sample E: no examiner-side moment, item term only; correction"
+corrected,EEA,false_call,pct95,0.123471,0.0340788,0.218883,"sample E: no examiner-side moment, item term only; item-only percentile 95%, unshifted"
+corrected,EEA,false_call,pct99,0.123471,0.016913,0.266077,"sample E: no examiner-side moment, item term only; item-only percentile 99%, unshifted"
+corrected,EEA,false_call,rho_bc_shift95,0.129644,0.0402523,0.225056,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 95% shifted by b"
+corrected,EEA,false_call,rho_bc_shift99,0.129644,0.0230865,0.27225,"sample E: no examiner-side moment, item term only; rho + b; item-only percentile 99% shifted by b"
+corrected,EEA,false_call,boot_undefined,0,nan,nan,"sample E: no examiner-side moment, item term only; share of undefined resamples"

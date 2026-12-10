@@ -1,0 +1,2 @@
+source,table,page,domain,error_mode,pairing,p,c,n_note,note
+Cooper 2022,Fig. 2 and text,605,breast screening,recall (positive call),different (second reader blinded to the first),0.0473,0.698,"about 382,490 women in centres with a blinded second reader","c = model probability that reader 2 recalls given reader 1 recalled (first screen, mean age); p = second-reader recall rate before arbitration in blinded centres; probabilities, not counts, so no interval"

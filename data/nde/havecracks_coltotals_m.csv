@@ -1,0 +1,778 @@
+figure,dataset,sample,method,operation,pdf_page,col,tech_id,tech_id_alt,base,F,k,N,pct_printed,st_id,st_F,st_pct,st_N,st_k,k_p1,k_p2,N_p1,N_p2,pct_p1,pct_p2,F_p1,F_p2,note,k_printed,N_printed
+5-1,AET,A,eddy current surface scan,manual,58,1,0201,,02,3,38,43,88.4,agreed,agreed,agreed,agreed,agreed,38,38,43,43,88.4,88.4,3,3,,38,43
+5-1,AET,A,eddy current surface scan,manual,58,2,0202,,02,2,26,43,60.5,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,43,,,2,2,,26,43
+5-1,AET,A,eddy current surface scan,manual,58,3,0204,,02,10,37,43,86.0,agreed,agreed,agreed,agreed,agreed,37,37,43,43,86.0,86.0,10,10,,37,43
+5-1,AET,A,eddy current surface scan,manual,58,4,0207,,02,1,26,43,60.5,agreed,agreed,agreed,agreed,agreed,26,26,43,43,60.5,60.5,1,1,,26,43
+5-1,AET,A,eddy current surface scan,manual,58,5,0208,,02,,17,43,39.5,agreed,blank,agreed,agreed,agreed,17,17,43,43,39.5,39.5,,,,17,43
+5-1,AET,A,eddy current surface scan,manual,58,6,03E1,,03,28,11,43,25.6,agreed,agreed,agreed,agreed,agreed,11,11,43,43,25.6,25.6,28,28,,11,43
+5-1,AET,A,eddy current surface scan,manual,58,7,03E2,,03,35,14,31,,agreed,agreed,blank,agreed,agreed_nopct,14,14,31,31,,,35,35,,14,31
+5-1,AET,A,eddy current surface scan,manual,58,8,03E3,,03,7,26,43,60.5,agreed,agreed,agreed,agreed,by_pct,26,24,43,43,60.5,60.5,7,7,,26,43
+5-1,AET,A,eddy current surface scan,manual,58,9,03E4,,03,4,27,43,62.8,agreed,agreed,agreed,agreed,agreed,27,27,43,43,62.8,62.8,4,4,,27,43
+5-1,AET,A,eddy current surface scan,manual,58,10,03E5,,03,0,22,43,51.2,agreed,agreed,agreed,agreed,agreed,22,22,43,43,51.2,51.2,0,0,,22,43
+5-1,AET,A,eddy current surface scan,manual,58,11,03E7,,03,36,15,43,34.9,agreed,agreed,agreed,agreed,agreed,15,15,43,43,34.9,34.9,36,36,,15,43
+5-1,AET,A,eddy current surface scan,manual,58,12,03E9,,03,5,19,43,44.2,agreed,agreed,agreed,agreed,agreed,19,19,43,43,44.2,44.2,5,5,,19,43
+5-1,AET,A,eddy current surface scan,manual,58,13,03E10,,03,6,29,43,67.4,agreed,agreed,agreed,agreed,agreed,29,29,43,43,67.4,67.4,6,6,,29,43
+5-1,AET,A,eddy current surface scan,manual,58,14,03E11,,03,1,26,43,60.5,agreed,agreed,adjudicated,adjudicated,adjudicated,24,24,43,43,60.5,60.5,1,1,,26,43
+5-1,AET,A,eddy current surface scan,manual,58,15,03E13,,03,54,23,43,53.5,agreed,agreed,agreed,agreed,by_pct,23,28,43,43,53.5,53.5,54,54,,23,43
+5-1,AET,A,eddy current surface scan,manual,58,16,03E15,,03,3,26,43,60.5,agreed,agreed,agreed,agreed,by_pct,26,24,43,43,60.5,60.5,3,3,,26,43
+5-1,AET,A,eddy current surface scan,manual,59,1,03E16,,03,3,25,43,58.1,agreed,agreed,agreed,agreed,agreed,25,25,43,43,58.1,58.1,3,3,,25,43
+5-1,AET,A,eddy current surface scan,manual,59,2,03E17,,03,91,14,43,32.6,agreed,agreed,adjudicated,adjudicated,adjudicated,14,14,,,,,91,91,,14,43
+5-1,AET,A,eddy current surface scan,manual,59,3,03E18,,03,46,36,43,83.7,agreed,agreed,adjudicated,adjudicated,adjudicated,37,34,43,43,85.7,83.7,46,46,,36,43
+5-1,AET,A,eddy current surface scan,manual,59,4,03E20,,03,5,19,43,44.2,agreed,agreed,agreed,agreed,agreed,19,19,43,43,44.2,44.2,5,5,,19,43
+5-1,AET,A,eddy current surface scan,manual,59,5,0401,,04,147,39,43,88.4,agreed,agreed,agreed,agreed,agreed,38,38,43,43,88.4,88.4,147,147,,38,43
+5-1,AET,A,eddy current surface scan,manual,59,6,0402,,04,13,19,43,44.2,agreed,agreed,agreed,agreed,agreed,19,19,43,43,44.2,44.2,13,13,,19,43
+5-1,AET,A,eddy current surface scan,manual,59,7,0403,,04,2,21,43,48.8,agreed,agreed,agreed,agreed,agreed,21,21,43,43,48.8,48.8,2,2,,21,43
+5-1,AET,A,eddy current surface scan,manual,59,8,0501,,05,2,34,43,79.1,agreed,agreed,adjudicated,adjudicated,adjudicated,,34,43,43,77.1,77.1,2,2,,34,43
+5-1,AET,A,eddy current surface scan,manual,59,9,0505,,05,23,26,43,60.5,agreed,agreed,agreed,agreed,by_pct,26,24,43,43,60.5,60.5,23,23,,26,43
+5-1,AET,A,eddy current surface scan,manual,59,10,0509,,05,38,34,43,79.1,agreed,agreed,adjudicated,adjudicated,adjudicated,33,35,43,43,77.1,77.1,38,38,,34,43
+5-1,AET,A,eddy current surface scan,manual,59,11,0605,,06,18,19,43,44.2,agreed,agreed,agreed,agreed,by_pct,19,,43,43,44.2,44.2,18,18,,19,43
+5-1,AET,A,eddy current surface scan,manual,59,12,0606,,06,12,27,43,62.8,agreed,agreed,agreed,agreed,by_pct,37,27,43,43,62.8,62.8,12,12,,27,43
+5-1,AET,A,eddy current surface scan,manual,60,1,0701,,07,22,13,43,30.2,agreed,agreed,agreed,agreed,by_pct,13,12,43,43,30.2,30.2,22,22,,13,43
+5-1,AET,A,eddy current surface scan,manual,60,2,0702,,07,4,24,43,55.8,agreed,agreed,single,single_ok,by_pct,,24,,43,,55.8,4,4,,24,43
+5-1,AET,A,eddy current surface scan,manual,60,3,0703,,07,3,11,43,25.6,agreed,agreed,agreed,agreed,agreed,11,11,43,43,25.6,25.6,3,3,,11,43
+5-1,AET,A,eddy current surface scan,manual,60,4,0801,,08,6,28,43,65.1,agreed,agreed,agreed,agreed,agreed,28,28,43,43,65.1,65.1,6,6,,28,43
+5-1,AET,A,eddy current surface scan,manual,60,5,0803,,08,5,13,43,30.2,agreed,agreed,agreed,agreed,agreed,13,13,43,43,30.2,30.2,5,5,,13,43
+5-1,AET,A,eddy current surface scan,manual,60,6,0806,,08,4,18,43,41.9,agreed,agreed,agreed,agreed,agreed,18,18,43,43,41.9,41.9,4,4,,18,43
+5-1,AET,A,eddy current surface scan,manual,60,7,0901,,09,4,8,43,18.6,agreed,agreed,agreed,agreed,agreed,8,8,43,43,18.6,18.6,4,4,,8,43
+5-1,AET,A,eddy current surface scan,manual,60,8,0903,,09,1,4,43,9.3,agreed,agreed,agreed,agreed,agreed,4,4,43,43,9.3,9.3,1,1,,4,43
+5-1,AET,A,eddy current surface scan,manual,60,9,0909,,09,3,25,43,58.1,agreed,agreed,agreed,agreed,agreed,25,25,43,43,58.1,58.1,3,3,,25,43
+5-1,AET,A,eddy current surface scan,manual,60,10,0911,0911|09011,09,99,22,43,51.2,id_minor,agreed,agreed,agreed,by_pct,22,23,43,43,51.2,51.2,99,99,,22,43
+5-1,AET,A,eddy current surface scan,manual,60,11,1113,,11,8,38,43,88.4,agreed,agreed,adjudicated,adjudicated,adjudicated,38,38,43,43,88.2,88.4,8,8,,38,43
+5-1,AET,A,eddy current surface scan,manual,60,12,1118,,11,38,31,43,72.1,agreed,agreed,agreed,agreed,agreed,31,31,43,43,72.1,72.1,38,38,,31,43
+5-1,AET,A,eddy current surface scan,manual,60,13,1121,,11,16,33,43,76.7,agreed,agreed,agreed,agreed,agreed,33,33,43,43,76.7,76.7,16,16,,33,43
+5-1,AET,A,eddy current surface scan,manual,61,1,1208,,12,5,25,43,58.1,agreed,agreed,agreed,agreed,agreed,25,25,43,43,58.1,58.1,5,5,,25,43
+5-1,AET,A,eddy current surface scan,manual,61,2,1310,,13,15,17,42,40.5,agreed,agreed,agreed,agreed,agreed,17,17,42,42,40.5,40.5,15,15,,17,42
+5-1,AET,A,eddy current surface scan,manual,61,3,1313,,13,2,12,42,28.6,agreed,agreed,agreed,agreed,agreed,12,12,42,42,28.6,28.6,2,2,,12,42
+5-1,AET,A,eddy current surface scan,manual,61,4,1316,,13,40,23,42,54.8,agreed,agreed,agreed,agreed,agreed,23,23,42,42,54.8,54.8,40,40,,23,42
+5-1,AET,A,eddy current surface scan,manual,61,5,1326,,13,0,2,42,4.8,agreed,agreed,adjudicated,adjudicated,adjudicated,5,5,42,42,4.8,4.8,0,0,,2,42
+5-1,AET,A,eddy current surface scan,manual,61,6,1331,,13,7,36,42,85.7,agreed,agreed,single,agreed,by_pct,36,,42,42,85.7,,7,7,,36,42
+5-1,AET,A,eddy current surface scan,manual,61,7,16E5,,16,3,27,42,64.3,agreed,agreed,agreed,agreed,by_pct,27,,42,42,64.3,64.3,3,3,,27,42
+5-1,AET,A,eddy current surface scan,manual,61,8,16E7,,16,13,34,42,81.0,agreed,agreed,agreed,agreed,by_pct,34,,42,42,81.0,81.0,13,13,,34,42
+5-1,AET,A,eddy current surface scan,manual,61,9,16E9,,16,5,32,42,76.2,agreed,agreed,agreed,agreed,by_pct,32,,42,42,76.2,76.2,5,5,,32,42
+5-1,AET,A,eddy current surface scan,manual,61,10,16E10,,16,2,25,33,75.8,agreed,agreed,adjudicated,adjudicated,adjudicated,33,,43,43,,,2,2,,25,33
+5-1,AET,A,eddy current surface scan,manual,61,11,1704,,17,0,22,42,52.4,agreed,agreed,agreed,agreed,agreed,22,22,42,42,52.4,52.4,0,0,,22,42
+5-1,AET,A,eddy current surface scan,manual,61,12,1807,,18,79,1,42,2.4,agreed,agreed,agreed,agreed,agreed,1,1,42,42,2.4,2.4,79,79,,1,42
+5-1,AET,A,eddy current surface scan,manual,61,13,1810,,18,0,6,42,14.3,agreed,agreed,agreed,agreed,agreed,6,6,42,42,14.3,14.3,0,0,,6,42
+5-1,AET,A,eddy current surface scan,manual,62,1,1811,,18,8,14,42,33.3,agreed,agreed,agreed,agreed,agreed,14,14,42,42,33.3,33.3,8,8,,14,42
+5-1,AET,A,eddy current surface scan,manual,62,2,1813,,18,36,9,29,31.0,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,,,36,36,,9,29
+5-1,AET,A,eddy current surface scan,manual,62,3,1819,,18,24,30,42,71.4,agreed,agreed,agreed,agreed,by_pct,30,,42,42,71.4,71.4,24,24,,30,42
+5-1,AET,A,eddy current surface scan,manual,62,4,1820,,18,1,16,42,38.1,agreed,agreed,single,agreed,from_pct,,,42,42,,38.1,1,1,,16,42
+5-1,AET,A,eddy current surface scan,manual,62,5,2008,,20,88,22,42,52.4,agreed,agreed,agreed,agreed,by_pct,22,,42,42,52.4,52.4,88,88,,22,42
+5-1,AET,A,eddy current surface scan,manual,62,6,2011,,20,2,8,42,19.0,agreed,agreed,agreed,agreed,agreed,8,8,42,42,19.0,19.0,2,2,,8,42
+5-1,AET,A,eddy current surface scan,manual,62,7,2013,,20,52,20,33,60.6,agreed,agreed,adjudicated,adjudicated,adjudicated,24,28,35,33,68.6,60.6,52,52,,20,33
+5-1,AET,A,eddy current surface scan,manual,62,8,2202,,22,6,26,42,61.9,agreed,agreed,agreed,agreed,agreed,26,26,42,42,61.9,61.9,6,6,,26,42
+5-2,AUT,A,ultrasonic shear wave,manual,63,1,0202,,02,0,0,43,0,agreed,agreed,agreed,agreed,by_pct,0,9,43,43,0,0,0,0,,0,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,2,0204,,02,2,25,43,58.1,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,43,,,2,2,,25,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,3,0206,,02,2,13,43,30.2,agreed,agreed,agreed,agreed,agreed,13,13,43,43,30.2,30.2,2,2,,13,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,4,0208,,02,0,5,43,11.6,agreed,agreed,agreed,agreed,agreed,5,5,43,43,11.6,11.6,0,0,,5,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,5,0209,,02,0,14,43,32.6,agreed,agreed,agreed,agreed,agreed,14,14,43,43,32.6,32.6,0,0,,14,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,6,03U1,,03,99,26,43,60.5,agreed,agreed,single,agreed,by_pct,26,,43,43,60.5,,99,99,,26,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,7,03U2,,03,11,7,43,16.3,agreed,agreed,agreed,agreed,agreed,7,7,43,43,16.3,16.3,11,11,,7,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,8,03U3,,03,5,10,43,23.3,agreed,agreed,adjudicated,adjudicated,adjudicated,10,12,43,43,23.3,27.9,5,5,,10,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,9,0402,,04,5,9,43,20.9,agreed,agreed,agreed,agreed,agreed,9,9,43,43,20.9,20.9,5,5,,9,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,10,0407,,04,8,29,43,67.4,agreed,agreed,agreed,agreed,by_pct,29,,43,43,67.4,67.4,8,8,,29,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,11,0501,,05,1,2,43,4.7,agreed,agreed,adjudicated,adjudicated,adjudicated,20,,43,43,46.7,,1,1,,2,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,12,0502,,05,2,13,43,30.2,agreed,agreed,agreed,agreed,agreed,13,13,43,43,30.2,30.2,2,2,,13,43
+5-2,AUT,A,ultrasonic shear wave,manual,63,13,0606,,06,14,27,43,62.8,agreed,agreed,agreed,agreed,agreed,27,27,43,43,62.8,62.8,14,14,,27,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,1,0901,,09,7,3,43,7.0,agreed,agreed,agreed,agreed,agreed,3,3,43,43,7.0,7.0,7,7,,3,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,2,0906,,09,9,0,43,0,agreed,agreed,agreed,agreed,agreed,0,0,43,43,0,0,9,9,,0,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,3,0909,,09,5,12,43,27.9,agreed,agreed,agreed,agreed,agreed,12,12,43,43,27.9,27.9,5,5,,12,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,4,0910,,09,14,3,43,7.0,agreed,agreed,agreed,agreed,agreed,3,3,43,43,7.0,7.0,14,14,,3,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,5,0912,,09,3,21,43,48.8,agreed,agreed,agreed,agreed,agreed,21,21,43,43,48.8,48.8,3,3,,21,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,6,1010,,10,1,23,43,53.5,agreed,agreed,agreed,agreed,agreed,23,23,43,43,53.5,53.5,1,1,,23,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,7,1015,,10,3,4,43,9.3,agreed,agreed,agreed,agreed,agreed,4,4,43,43,9.3,9.3,3,3,,4,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,8,1017,,10,1,23,43,53.5,agreed,agreed,agreed,agreed,agreed,23,23,43,43,53.5,53.5,1,1,,23,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,9,1022,,10,1,7,43,14.0,agreed,agreed,agreed,agreed,agreed,6,6,43,43,14.0,14.0,1,1,,6,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,10,1102,,11,15,35,43,79.1,agreed,agreed,agreed,agreed,agreed,34,34,43,43,79.1,79.1,15,15,,34,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,11,1107,,11,14,36,43,81.4,agreed,agreed,agreed,agreed,agreed,35,35,43,43,81.4,81.4,14,14,,35,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,12,1113,,11,17,15,23,60.9,agreed,agreed,agreed,agreed,agreed,14,14,23,23,60.9,60.9,17,17,,14,23
+5-2,AUT,A,ultrasonic shear wave,manual,64,13,1115,,11,19,33,43,76.7,agreed,agreed,agreed,agreed,agreed,33,33,43,43,76.7,76.7,19,19,,33,43
+5-2,AUT,A,ultrasonic shear wave,manual,64,14,1118,,11,0,17,43,39.5,agreed,agreed,agreed,agreed,agreed,17,17,43,43,39.5,39.5,0,0,,17,43
+5-2,AUT,A,ultrasonic shear wave,manual,65,1,1202,,12,1,7,43,16.3,agreed,agreed,agreed,agreed,agreed,7,7,43,43,16.3,16.3,1,1,,7,43
+5-2,AUT,A,ultrasonic shear wave,manual,65,2,1301,,13,1,8,42,19.0,agreed,agreed,adjudicated,adjudicated,adjudicated,8,6,42,42,19.0,14.0,1,1,,8,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,3,1307,,13,37,16,42,38.1,agreed,agreed,agreed,agreed,agreed,16,16,42,42,38.1,38.1,37,37,,16,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,4,1311,,13,11,13,42,31.0,agreed,agreed,agreed,agreed,agreed,13,13,42,42,31.0,31.0,11,11,,13,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,5,1312,,13,1,18,42,42.9,agreed,agreed,agreed,agreed,agreed,18,18,42,42,42.9,42.9,1,1,,18,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,6,1320,,13,10,20,43,47.6,agreed,agreed,agreed,by_pct,agreed,20,20,43,42,47.6,47.6,10,10,,20,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,7,1322,,13,3,22,42,52.4,agreed,agreed,agreed,agreed,agreed,22,22,42,42,52.4,52.4,3,3,,22,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,8,1401,,14,70,16,42,38.1,agreed,agreed,agreed,agreed,agreed,16,16,42,42,38.1,38.1,70,70,,16,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,9,1501,,15,5,7,42,16.7,agreed,agreed,agreed,agreed,agreed,7,7,42,42,16.7,16.7,5,5,,7,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,10,1503,,15,8,3,42,7.1,agreed,agreed,agreed,agreed,agreed,3,3,42,42,7.1,7.1,8,8,,3,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,11,16U1,,16,279,25,42,59.5,agreed,agreed,agreed,agreed,agreed,25,25,42,42,59.5,59.5,279,279,,25,42
+5-2,AUT,A,ultrasonic shear wave,manual,65,12,16U2,,16,3,0,0,0,agreed,agreed,adjudicated,adjudicated,adjudicated,0,,0,,0,0,3,3,,0,0
+5-2,AUT,A,ultrasonic shear wave,manual,66,1,16U4,,16,2,9,42,21.4,agreed,adjudicated,adjudicated,adjudicated,adjudicated,9,9,42,42,21.4,21.4,8,2,,9,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,2,16U5,,16,37,18,42,42.9,agreed,adjudicated,adjudicated,adjudicated,adjudicated,18,18,,,,,37,31,,18,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,3,16E24,,16,0,12,42,28.6,agreed,agreed,agreed,agreed,agreed,12,12,42,42,28.6,28.6,0,0,,12,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,4,1701,,17,58,17,42,40.5,agreed,agreed,adjudicated,adjudicated,adjudicated,7,17,42,42,16.5,40.5,58,58,,17,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,5,1802,,18,4,14,22,63.6,agreed,agreed,agreed,agreed,agreed,14,14,22,22,63.6,63.6,4,4,,14,22
+5-2,AUT,A,ultrasonic shear wave,manual,66,6,1808,,18,14,24,42,57.1,agreed,agreed,agreed,agreed,agreed,24,24,42,42,57.1,57.1,14,14,,24,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,7,1815,,18,302,19,42,45.2,agreed,agreed,agreed,agreed,agreed,19,19,42,42,45.2,45.2,302,302,,19,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,8,1816,,18,86,13,42,31.0,agreed,agreed,agreed,agreed,agreed,13,13,42,42,31.0,31.0,86,86,,13,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,9,1818,,18,6,33,42,78.6,agreed,agreed,adjudicated,adjudicated,adjudicated,33,,42,,78.6,70.6,6,6,,33,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,10,1822,,18,22,18,42,42.9,agreed,agreed,agreed,agreed,by_pct,18,,42,42,42.9,42.9,22,22,,18,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,11,2001,,20,13,23,42,54.8,agreed,agreed,agreed,agreed,by_pct,23,,42,42,54.8,54.8,13,13,,23,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,12,2004,,20,68,17,42,40.5,agreed,agreed,agreed,agreed,agreed,17,17,42,42,40.5,40.5,68,68,,17,42
+5-2,AUT,A,ultrasonic shear wave,manual,66,13,2007,,20,10,2,42,4.8,agreed,agreed,adjudicated,adjudicated,adjudicated,3,3,42,42,4.8,4.8,10,10,,2,42
+5-2,AUT,A,ultrasonic shear wave,manual,67,1,2101,,21,25,9,42,21.4,agreed,agreed,agreed,agreed,agreed,9,9,42,42,21.4,21.4,25,25,,9,42
+5-2,AUT,A,ultrasonic shear wave,manual,67,2,2106,,21,5,16,42,,agreed,agreed,blank,agreed,agreed_nopct,16,16,42,42,,,5,5,,16,42
+5-2,AUT,A,ultrasonic shear wave,manual,67,3,2207,,22,5,40,42,95.2,agreed,agreed,agreed,agreed,agreed,40,40,42,42,95.2,95.2,5,5,,40,42
+5-3,AUA,A,ultrasonic shear wave,semi-automatic,68,1,13XX,,13,47,27,38,71.1,agreed,agreed,agreed,agreed,agreed,27,27,38,38,71.1,71.1,47,47,,27,38
+5-3,AUA,A,ultrasonic shear wave,semi-automatic,68,2,1327,1327|1527,13,24,27,34,79.4,adjudicated,agreed,adjudicated,adjudicated,adjudicated,27,27,,,79.4,,24,24,,27,34
+5-3,AUA,A,ultrasonic shear wave,semi-automatic,68,3,1623,,16,17,11,22,50.0,agreed,agreed,agreed,agreed,agreed,11,11,22,22,50.0,50.0,17,17,,11,22
+5-3,AUA,A,ultrasonic shear wave,semi-automatic,68,4,1801,,18,21,21,25,84.0,agreed,agreed,agreed,agreed,agreed,21,21,25,25,84.0,84.0,21,21,,21,25
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,1,0201,,02,5,45,52,87,agreed,agreed,agreed,single_ok,by_pct,45,,52,,87,87,5,5,,45,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,2,0202,,02,15,6,20,30,agreed,agreed,agreed,single_ok,by_pct,9,,30,,30,30,15,15,,9,30
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,3,0203,020?|0203,02,4,27,32,84,id_minor,agreed,agreed,single_ok,by_pct,27,,32,,84,84,4,4,,27,32
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,4,0206,,02,2,9,18,50,agreed,agreed,agreed,imputed,from_pct,35,,70,,50,50,2,2,,26,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,5,0208,,02,3,13,32,41,agreed,agreed,agreed,single_ok,by_pct,13,,32,,41,41,3,3,,13,32
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,6,0209,,02,2,22,32,69,agreed,agreed,agreed,single_ok,by_pct,22,,32,,69,69,2,2,,22,32
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,7,03E1,,03,15,0,24,0,agreed,agreed,agreed,single_ok,by_pct,0,,24,,0,0,15,15,,0,24
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,8,03E2,,03,71,27,30,90,agreed,agreed,agreed,single_ok,by_pct,27,,30,,90,90,71,71,,27,30
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,9,03E3,,03,7,36,52,69,agreed,agreed,agreed,single_ok,by_pct,36,,52,,69,69,7,7,,36,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,10,03E4,,03,9,37,52,71,agreed,agreed,agreed,single_ok,by_pct,37,,52,,71,71,9,9,,37,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,11,03E5,,03,8,24,52,46,agreed,agreed,agreed,single_ok,by_pct,24,,52,,46,46,8,8,,24,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,12,03E6,,03,86,14,52,8,agreed,agreed,agreed,single_ok,by_pct,4,,52,,8,8,86,86,,4,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,13,03E7,,03,99,14,52,27,agreed,agreed,agreed,single_ok,by_pct,14,,52,,27,27,99,99,,14,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,14,03E8,,03,4,42,52,81,agreed,agreed,agreed,single_ok,by_pct,42,,52,,81,81,4,4,,42,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,15,03E9,,03,21,39,52,75,agreed,agreed,agreed,single_ok,by_pct,39,,52,,75,75,21,21,,39,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,16,03E10,,03,33,30,36,83,agreed,agreed,agreed,single_ok,by_pct,30,,36,,83,83,33,33,,30,36
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,17,03E11,,03,29,44,52,85,agreed,agreed,agreed,single_ok,by_pct,44,,52,,85,85,29,29,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,18,03E12,,03,12,41,52,79,agreed,agreed,agreed,single_ok,by_pct,41,,52,,79,79,12,12,,41,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,19,03E13,,03,99,44,52,85,agreed,agreed,agreed,single_ok,by_pct,44,,52,,85,85,99,99,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,69,20,03E14,,03,17,36,52,69,agreed,agreed,agreed,single_ok,by_pct,36,,52,,69,69,17,17,,36,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,1,03E15,,03,6,48,52,92,agreed,agreed,agreed,agreed,agreed,48,48,52,52,92,92,6,6,,48,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,2,03E16,,03,29,47,52,90,agreed,agreed,agreed,agreed,agreed,47,47,52,52,90,90,29,29,,47,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,3,03E17,,03,99,34,52,65,agreed,agreed,agreed,agreed,by_pct,34,,52,52,65,65,99,99,,34,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,4,03E18,,03,72,43,52,83,agreed,agreed,agreed,agreed,by_pct,43,,52,52,83,83,72,72,,43,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,5,03E19,,03,35,42,52,81,agreed,agreed,agreed,agreed,by_pct,42,,52,52,81,81,35,35,,42,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,6,03E24,03E24|03E20,03,50,35,52,67,id_minor,agreed,agreed,agreed,by_pct,35,,52,52,67,67,50,50,,35,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,7,0401,,04,96,16,16,100,agreed,agreed,agreed,agreed,agreed,16,16,16,16,100,100,96,96,,16,16
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,8,0402,,04,11,39,52,75,agreed,agreed,agreed,single_ok,by_pct,39,,52,,75,75,11,11,,39,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,9,0403,,04,6,44,52,85,agreed,agreed,agreed,agreed,by_pct,44,,52,52,85,85,6,6,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,10,0405,,04,2,23,52,44,agreed,agreed,agreed,agreed,by_pct,23,,52,52,44,44,2,2,,23,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,11,0408,,04,1,35,52,67,agreed,agreed,agreed,agreed,by_pct,35,,52,52,67,67,1,1,,35,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,12,0503,,05,30,45,52,87,agreed,agreed,agreed,agreed,agreed,45,45,52,52,87,87,30,30,,45,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,13,0504,,05,15,44,52,85,agreed,agreed,agreed,agreed,by_pct,44,,52,52,85,85,15,15,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,14,0506,,05,29,25,52,48,agreed,agreed,agreed,agreed,by_pct,25,,52,52,48,48,29,29,,25,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,15,05010,,05,1,41,52,79,agreed,agreed,agreed,agreed,by_pct,41,,52,52,79,79,1,1,,41,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,16,0702,,07,36,33,52,63,agreed,agreed,agreed,agreed,by_pct,33,,52,52,63,63,36,36,,33,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,17,0703,,07,9,28,52,54,agreed,agreed,agreed,agreed,by_pct,28,,52,52,54,54,9,9,,28,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,70,18,0705,,07,3,48,52,92,agreed,agreed,agreed,agreed,by_pct,48,,52,52,92,92,3,3,,48,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,1,0801,,08,7,4,6,67,agreed,agreed,agreed,agreed,agreed,4,4,6,6,67,67,7,7,,4,6
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,2,0805,0805|0803,08,0,31,52,60,id_minor,agreed,agreed,agreed,agreed,31,31,52,52,60,60,0,0,,31,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,3,0806,,08,43,26,52,50,agreed,agreed,agreed,agreed,agreed,26,26,52,52,50,50,43,43,,26,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,4,0807,,08,8,39,52,75,agreed,agreed,agreed,agreed,agreed,39,39,52,52,75,75,8,8,,39,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,5,0901,,09,55,33,52,63,agreed,agreed,agreed,agreed,agreed,33,33,52,52,63,63,55,55,,33,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,6,0903,,09,2,34,52,65,agreed,agreed,agreed,agreed,agreed,34,34,52,52,65,65,2,2,,34,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,7,0905,,09,9,43,52,83,agreed,agreed,agreed,agreed,agreed,43,43,52,52,83,83,9,9,,43,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,8,0907,,09,0,11,23,48,agreed,agreed,agreed,agreed,agreed,11,11,23,23,48,48,0,0,,11,23
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,9,0908,0908|0909,09,13,20,52,38,id_minor,agreed,agreed,agreed,agreed,20,20,52,52,38,38,13,13,,20,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,10,0912,,09,2,45,52,87,agreed,agreed,agreed,agreed,agreed,45,45,52,52,87,87,2,2,,45,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,11,0913,,09,99,24,50,48,agreed,agreed,agreed,agreed,agreed,24,24,50,50,48,48,99,99,,24,50
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,12,1006,,10,2,44,52,85,agreed,agreed,agreed,agreed,agreed,44,44,52,52,85,85,2,2,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,13,1009,,10,1,34,52,65,agreed,agreed,agreed,agreed,agreed,34,34,52,52,65,65,1,1,,34,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,14,1013,,10,1,27,52,52,agreed,agreed,agreed,agreed,agreed,27,27,52,52,52,52,1,1,,27,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,15,1016,,10,0,26,52,50,agreed,agreed,agreed,agreed,agreed,26,26,52,52,50,50,0,0,,26,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,71,16,1036,,10,26,40,52,77,agreed,agreed,agreed,agreed,agreed,40,40,52,52,77,77,26,26,,40,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,1,1113,,11,8,51,52,98,agreed,agreed,agreed,single_ok,by_pct,51,,52,,98,98,8,8,,51,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,2,1118,,11,35,45,52,87,agreed,agreed,agreed,imputed,from_pct,,,,,87,87,35,35,,45,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,3,1121,,11,23,44,52,85,agreed,agreed,adjudicated,adjudicated,adjudicated,44,,52,,85,65,23,23,,44,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,4,1201,,12,1,6,9,67,agreed,agreed,agreed,single_ok,by_pct,4,,6,,67,67,1,1,,4,6
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,5,1203,,12,29,2,15,13,agreed,agreed,agreed,agreed,agreed,2,2,15,15,13,13,29,29,,2,15
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,6,1204,,12,2,37,46,80,agreed,agreed,agreed,single_ok,by_pct,12,,15,,80,80,2,2,,12,15
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,7,1205,,12,15,35,46,76,agreed,agreed,agreed,single_ok,by_pct,35,,46,,76,76,15,15,,35,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,8,1301,,13,6,32,46,70,agreed,agreed,agreed,single_ok,by_pct,31,,44,,70,70,6,6,,31,44
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,9,1302,,13,5,36,46,78,agreed,agreed,agreed,single_ok,from_pct,,,46,,78,78,5,5,,36,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,10,1311,,13,99,35,46,76,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,76,76,99,99,,35,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,11,1312,,13,10,24,34,71,agreed,agreed,agreed,imputed,from_pct,,,,,71,71,10,10,,37,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,12,1315,,13,3,41,46,89,agreed,agreed,adjudicated,adjudicated,adjudicated,41,,46,,89,59,3,3,,41,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,13,1322,,13,2,21,46,46,agreed,agreed,agreed,single_ok,by_pct,21,,46,,46,46,2,2,,21,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,14,1307,,13,5,36,46,78,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,78,78,5,5,,36,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,15,1314,,13,5,36,46,78,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,78,78,5,5,,36,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,16,1325,,13,7,19,46,41,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,41,41,7,7,,19,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,17,1402,,14,2,35,46,76,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,,76,76,2,2,,35,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,72,18,1403,,14,2,44,46,96,agreed,agreed,agreed,imputed,from_pct,,,,,96,96,2,2,,50,52
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,1,1503,,15,0,30,37,81,agreed,agreed,agreed,agreed,agreed,30,30,37,37,81,81,0,0,,30,37
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,2,16E1,,16,6,32,44,73,agreed,agreed,agreed,single_ok,from_pct,33,,44,,73,73,6,6,,32,44
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,3,16E21,,16,5,40,46,87,agreed,agreed,agreed,single_ok,from_pct,,,46,,87,87,5,5,,40,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,4,16E4,,16,2,36,46,78,agreed,agreed,agreed,single_ok,by_pct,36,,46,,78,78,2,2,,36,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,5,16E6,,16,3,44,46,96,agreed,agreed,agreed,single_ok,by_pct,44,,46,,96,96,3,3,,44,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,6,16P1E,,16,8,39,46,85,agreed,agreed,agreed,single_ok,by_pct,39,,46,,85,85,8,8,,39,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,7,1701,,17,30,24,46,52,agreed,agreed,agreed,single_ok,by_pct,24,,46,,52,52,30,30,,24,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,8,1804,,18,20,39,46,85,agreed,agreed,agreed,single_ok,from_pct,,,46,,85,85,20,20,,39,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,9,1805,,18,164,41,46,89,agreed,adjudicated,adjudicated,adjudicated,adjudicated,,,46,,59,89,16,164,,41,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,10,1806,,18,37,24,46,52,agreed,agreed,agreed,single_ok,by_pct,24,,46,,52,52,37,37,,24,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,11,1807,1807|1809,18,50,24,46,52,id_minor,agreed,agreed,single_ok,by_pct,24,,46,,52,52,50,50,,24,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,12,1810,,18,6,22,46,48,agreed,agreed,agreed,agreed,agreed,22,22,46,46,48,48,6,6,,22,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,13,1811,,18,6,24,46,52,agreed,agreed,agreed,single_ok,from_pct,,,46,,52,52,6,6,,24,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,14,1813,,18,40,33,46,72,agreed,agreed,agreed,imputed,from_pct,,,,,72,72,40,40,,33,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,15,2003,2003|2002,20,18,35,46,76,id_minor,agreed,agreed,agreed,agreed,35,35,46,46,76,76,18,18,,35,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,16,2004,,20,44,37,46,80,agreed,agreed,agreed,agreed,agreed,37,37,46,46,80,80,44,44,,37,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,73,17,2005,,20,122,8,46,17,agreed,agreed,agreed,agreed,agreed,8,8,46,46,17,17,122,122,,8,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,1,2011,,20,62,25,46,63,agreed,agreed,agreed,agreed,agreed,29,29,46,46,63,63,62,62,,29,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,2,2014,,20,24,36,46,78,agreed,agreed,agreed,agreed,agreed,36,36,46,46,78,78,24,24,,36,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,3,2102,2102|210?,21,59,46,46,100,id_minor,agreed,agreed,agreed,agreed,46,46,46,46,100,100,59,59,,46,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,4,2103,,21,9,17,25,68,agreed,agreed,agreed,agreed,agreed,17,17,25,25,68,68,9,9,,17,25
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,5,2204,,22,17,21,46,46,agreed,agreed,agreed,agreed,agreed,21,21,46,46,46,46,17,17,,21,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,6,2205,,22,2,41,46,89,agreed,agreed,agreed,agreed,agreed,41,41,46,46,89,89,2,2,,41,46
+5-4,BET,B,eddy current surface scan (specimens below),manual,74,7,2207,,22,4,14,15,93,agreed,agreed,agreed,agreed,agreed,14,14,15,15,93,93,4,4,,14,15
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,1,0202,,02,5,14,32,44,agreed,agreed,agreed,agreed,agreed,14,14,32,32,44,44,5,5,,14,32
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,2,0205,,02,3,11,20,55,agreed,agreed,agreed,agreed,agreed,11,11,20,20,55,55,3,3,,11,20
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,3,0206,,02,1,19,31,61,agreed,agreed,agreed,agreed,agreed,19,19,31,31,61,61,1,1,,19,31
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,4,0208,,02,20,10,21,50,agreed,agreed,agreed,agreed,agreed,10,10,20,20,50,50,20,20,,10,20
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,5,0209,,02,4,15,21,75,agreed,agreed,agreed,by_pct,agreed,15,15,20,30,75,75,4,4,,15,20
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,6,03E6,,03,33,21,52,40,agreed,agreed,agreed,agreed,agreed,21,21,52,52,40,40,33,33,,21,52
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,7,03E8,,03,0,39,52,75,agreed,agreed,agreed,agreed,agreed,39,39,52,52,75,75,0,0,,39,52
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,8,03E12,,03,4,35,41,88,agreed,agreed,agreed,agreed,agreed,35,35,40,40,88,88,4,4,,35,40
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,9,03E14,,03,26,39,52,75,agreed,agreed,agreed,agreed,by_pct,39,31,52,52,75,75,26,26,,39,52
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,10,0402,,04,0,10,18,56,agreed,agreed,agreed,agreed,agreed,10,10,18,18,56,56,0,0,,10,18
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,11,0403,,04,0,15,25,60,agreed,agreed,agreed,agreed,agreed,15,15,25,25,60,60,0,0,,15,25
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,12,0401,,04,0,15,25,60,agreed,agreed,agreed,agreed,agreed,15,15,25,25,60,60,0,0,,15,25
+5-5,BEO,B,eddy current surface scan (specimens overhead),manual,75,13,0702,0702|6702,07,0,32,52,62,adjudicated,agreed,adjudicated,adjudicated,adjudicated,32,,52,52,62,62,0,0,,32,52
+5-6,BRT,B,radiographic,manual,76,1,0203,,02,5,21,52,40,agreed,agreed,agreed,agreed,agreed,21,21,52,52,40,40,5,5,,21,52
+5-6,BRT,B,radiographic,manual,76,2,0206,,02,0,22,51,43,agreed,agreed,agreed,single_ok,agreed,22,22,51,57,43,43,0,0,,22,51
+5-6,BRT,B,radiographic,manual,76,3,0209,,02,0,20,45,44,agreed,agreed,agreed,agreed,agreed,20,20,45,45,44,44,0,0,,20,45
+5-6,BRT,B,radiographic,manual,76,4,03R1,,03,20,20,52,38,agreed,agreed,agreed,agreed,by_pct,20,,52,52,38,38,20,20,,20,52
+5-6,BRT,B,radiographic,manual,76,5,03R3,,03,35,28,51,54,agreed,adjudicated,adjudicated,adjudicated,adjudicated,,,52,,54,54,35,25,,28,51
+5-6,BRT,B,radiographic,manual,76,6,03R5,,03,29,18,52,35,agreed,agreed,agreed,single_ok,by_pct,18,,52,,35,35,29,29,,18,52
+5-6,BRT,B,radiographic,manual,76,7,03R7,,03,39,29,52,52,agreed,agreed,agreed,single_ok,from_pct,16,,52,,52,52,39,39,,27,52
+5-6,BRT,B,radiographic,manual,76,8,03R9,,03,98,9,49,18,agreed,agreed,agreed,agreed,from_pct,,,49,49,18,18,98,98,,9,49
+5-6,BRT,B,radiographic,manual,76,9,03R11,,03,9,13,51,25,agreed,agreed,agreed,single_ok,from_pct,10,,51,57,25,25,9,9,,13,51
+5-6,BRT,B,radiographic,manual,76,10,03R13,,03,63,16,52,31,agreed,agreed,agreed,by_rows,by_pct,16,,51,52,31,31,63,63,,16,52
+5-6,BRT,B,radiographic,manual,76,11,03R15,,03,3,7,52,13,agreed,agreed,agreed,agreed,agreed,7,7,52,52,13,13,3,3,,7,52
+5-6,BRT,B,radiographic,manual,76,12,0407,,04,7,20,51,39,agreed,agreed,agreed,agreed,from_pct,,,51,51,39,39,7,7,,20,51
+5-6,BRT,B,radiographic,manual,76,13,0405,,04,1,21,52,42,agreed,agreed,agreed,single_ok,from_pct,,,52,,42,42,1,1,,22,52
+5-6,BRT,B,radiographic,manual,76,14,0501,,05,25,18,48,38,agreed,agreed,adjudicated,adjudicated,adjudicated,,,40,40,36,36,25,25,,18,48
+5-6,BRT,B,radiographic,manual,76,15,0502,,05,32,8,52,15,agreed,agreed,agreed,imputed,from_pct,,,,,15,15,32,32,,8,52
+5-6,BRT,B,radiographic,manual,76,16,0506,0506|0504,05,20,23,51,45,id_minor,agreed,agreed,agreed,from_pct,,,51,51,45,45,20,20,,23,51
+5-6,BRT,B,radiographic,manual,76,17,0507,,05,15,20,51,39,agreed,agreed,agreed,agreed,from_pct,23,,51,51,39,39,15,15,,20,51
+5-6,BRT,B,radiographic,manual,76,18,0508,,05,9,12,52,23,agreed,agreed,agreed,agreed,by_pct,12,,52,52,23,23,9,9,,12,52
+5-6,BRT,B,radiographic,manual,77,1,0601,,06,47,24,52,46,agreed,agreed,agreed,agreed,by_pct,24,,52,52,46,46,47,47,,24,52
+5-6,BRT,B,radiographic,manual,77,2,0606,,06,6,14,50,28,agreed,agreed,agreed,agreed,agreed,14,14,50,50,28,28,6,6,,14,50
+5-6,BRT,B,radiographic,manual,77,3,0803,,08,36,19,44,43,agreed,agreed,agreed,agreed,by_pct,19,,44,44,43,43,36,36,,19,44
+5-6,BRT,B,radiographic,manual,77,4,0806,,08,24,19,52,37,agreed,agreed,agreed,agreed,by_pct,19,,52,52,37,37,24,24,,19,52
+5-6,BRT,B,radiographic,manual,77,5,0807,,08,20,18,52,35,agreed,agreed,agreed,agreed,by_pct,18,,52,52,35,35,20,20,,18,52
+5-6,BRT,B,radiographic,manual,77,6,1001,,10,36,21,52,40,agreed,agreed,agreed,agreed,by_pct,21,,52,52,40,40,36,36,,21,52
+5-6,BRT,B,radiographic,manual,77,7,1003,,10,7,12,52,23,agreed,agreed,agreed,agreed,by_pct,12,,52,52,23,23,7,7,,12,52
+5-6,BRT,B,radiographic,manual,77,8,1014,1014|1004,10,10,25,52,48,id_minor,agreed,agreed,agreed,by_pct,25,,52,52,48,48,10,10,,25,52
+5-6,BRT,B,radiographic,manual,77,9,1011,,10,14,26,52,50,agreed,agreed,agreed,agreed,by_pct,26,,52,52,50,50,14,14,,26,52
+5-6,BRT,B,radiographic,manual,77,10,1025,,10,0,22,52,42,agreed,agreed,agreed,single_ok,by_pct,22,,52,,42,42,0,0,,22,52
+5-6,BRT,B,radiographic,manual,77,11,1021,,10,3,14,52,42,agreed,agreed,agreed,single_ok,by_pct,22,,52,,42,42,3,3,,22,52
+5-6,BRT,B,radiographic,manual,77,12,1026,,10,0,12,52,23,agreed,agreed,agreed,single_ok,by_pct,12,,52,,23,23,0,0,,12,52
+5-6,BRT,B,radiographic,manual,77,13,1028,,10,12,11,52,21,agreed,agreed,agreed,single_ok,by_pct,11,,52,,21,21,12,12,,11,52
+5-6,BRT,B,radiographic,manual,77,14,1104,,11,0,15,52,29,agreed,agreed,agreed,agreed,by_pct,15,,52,52,29,29,0,0,,15,52
+5-6,BRT,B,radiographic,manual,77,15,1109,,11,1,13,52,25,agreed,agreed,agreed,agreed,by_pct,13,,51,51,25,25,1,1,,13,51
+5-6,BRT,B,radiographic,manual,77,16,1111,,11,2,31,52,60,agreed,agreed,agreed,single_ok,by_pct,31,,52,,60,60,2,2,,31,52
+5-6,BRT,B,radiographic,manual,77,17,1119,,11,0,34,51,65,agreed,agreed,agreed,agreed,from_pct,14,,52,52,65,65,0,0,,34,52
+5-6,BRT,B,radiographic,manual,77,18,1124,,11,0,26,52,50,agreed,agreed,agreed,agreed,from_pct,36,,52,52,50,50,0,0,,26,52
+5-6,BRT,B,radiographic,manual,78,1,1204,,12,7,25,52,48,agreed,agreed,agreed,agreed,agreed,25,25,52,52,48,48,7,7,,25,52
+5-6,BRT,B,radiographic,manual,78,2,1302,,13,9,19,46,41,agreed,agreed,agreed,agreed,agreed,19,19,46,46,41,41,9,9,,19,46
+5-6,BRT,B,radiographic,manual,78,3,1305,,13,3,13,46,28,agreed,agreed,agreed,agreed,agreed,13,13,46,46,28,28,3,3,,13,46
+5-6,BRT,B,radiographic,manual,78,4,1325,,13,23,25,46,54,agreed,agreed,agreed,agreed,agreed,25,25,46,46,54,54,23,23,,25,46
+5-6,BRT,B,radiographic,manual,78,5,1312,,13,16,8,46,17,agreed,agreed,agreed,agreed,agreed,8,8,46,46,17,17,16,16,,8,46
+5-6,BRT,B,radiographic,manual,78,6,1315,,13,15,27,46,59,agreed,agreed,agreed,agreed,agreed,27,27,46,46,59,59,15,15,,27,46
+5-6,BRT,B,radiographic,manual,78,7,1316,,13,37,24,46,52,agreed,agreed,agreed,agreed,agreed,24,24,46,46,52,52,37,37,,24,46
+5-6,BRT,B,radiographic,manual,78,8,1317,,13,16,12,46,26,agreed,agreed,agreed,agreed,by_pct,13,12,46,46,26,26,16,16,,12,46
+5-6,BRT,B,radiographic,manual,78,9,1328,,13,1,13,46,28,agreed,agreed,agreed,agreed,by_pct,12,13,46,46,28,28,1,1,,13,46
+5-6,BRT,B,radiographic,manual,78,10,1389,1389|1359,13,13,25,46,54,id_minor,agreed,agreed,agreed,agreed,25,25,46,46,54,54,13,13,,25,46
+5-6,BRT,B,radiographic,manual,78,11,1327,,13,9,22,46,48,agreed,agreed,agreed,agreed,agreed,22,22,46,46,48,48,9,9,,22,46
+5-6,BRT,B,radiographic,manual,78,12,1403,,14,27,33,46,72,agreed,agreed,agreed,agreed,agreed,33,33,46,46,72,72,27,27,,33,46
+5-6,BRT,B,radiographic,manual,78,13,1501,,15,0,1,7,14,agreed,agreed,agreed,agreed,agreed,1,1,7,7,14,14,0,0,,1,7
+5-6,BRT,B,radiographic,manual,78,14,16R1,,16,2,21,46,46,agreed,agreed,agreed,agreed,agreed,21,21,46,46,46,46,2,2,,21,46
+5-6,BRT,B,radiographic,manual,78,15,16R3,,16,8,21,46,46,agreed,agreed,agreed,agreed,agreed,21,21,46,46,46,46,8,8,,21,46
+5-6,BRT,B,radiographic,manual,78,16,16R6,,16,17,22,46,48,agreed,agreed,agreed,agreed,agreed,22,22,46,46,48,48,17,17,,22,46
+5-6,BRT,B,radiographic,manual,78,17,16R8,,16,3,21,46,46,agreed,agreed,agreed,agreed,agreed,21,21,46,46,46,46,3,3,,21,46
+5-6,BRT,B,radiographic,manual,79,1,17R0,,17,,32,46,70,agreed,blank,agreed,agreed,agreed,32,32,46,46,70,70,,,,32,46
+5-6,BRT,B,radiographic,manual,79,2,18R1,,18,16,3,46,7,agreed,agreed,agreed,agreed,agreed,3,3,46,46,7,7,16,16,,3,46
+5-6,BRT,B,radiographic,manual,79,3,18R3,,18,13,10,46,22,agreed,agreed,agreed,agreed,agreed,10,10,46,46,22,22,13,13,,10,46
+5-6,BRT,B,radiographic,manual,79,4,18R6,,18,20,4,46,9,agreed,agreed,agreed,agreed,agreed,4,4,46,46,9,9,20,20,,4,46
+5-6,BRT,B,radiographic,manual,79,5,2004,,20,28,12,46,26,agreed,agreed,agreed,agreed,agreed,12,12,46,46,26,26,28,28,,12,46
+5-6,BRT,B,radiographic,manual,79,6,2008,,20,4,5,46,11,agreed,agreed,agreed,agreed,agreed,5,5,46,46,11,11,4,4,,5,46
+5-6,BRT,B,radiographic,manual,79,7,2014,,20,6,15,46,30,agreed,agreed,agreed,agreed,agreed,14,14,46,46,30,30,6,6,,14,46
+5-7,CUT,C,ultrasonic shear wave,manual,80,1,0201,,02,0,20,20,100,agreed,agreed,agreed,agreed,from_pct,,28,30,30,100,100,0,0,,30,30
+5-7,CUT,C,ultrasonic shear wave,manual,80,2,0202,,02,16,9,12,75,agreed,agreed,agreed,agreed,agreed,9,9,12,12,75,75,16,16,,9,12
+5-7,CUT,C,ultrasonic shear wave,manual,80,3,0204,,02,2,33,34,97,agreed,agreed,agreed,agreed,agreed,33,33,34,34,97,97,2,2,,33,34
+5-7,CUT,C,ultrasonic shear wave,manual,80,4,0205,,02,14,21,39,54,agreed,agreed,agreed,agreed,agreed,21,21,39,39,54,54,14,14,,21,39
+5-7,CUT,C,ultrasonic shear wave,manual,80,5,0208,,02,2,24,39,62,agreed,agreed,agreed,agreed,agreed,24,24,39,39,62,62,2,2,,24,39
+5-7,CUT,C,ultrasonic shear wave,manual,80,6,0341,0341|03U1,03,129,18,41,44,id_minor,agreed,agreed,agreed,agreed,18,18,41,41,44,44,129,129,,18,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,7,0342,0342|03U2,03,7,24,41,59,id_minor,agreed,agreed,agreed,agreed,24,24,41,41,59,59,7,7,,24,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,8,0343,0343|03U3,03,94,33,41,80,id_minor,agreed,agreed,single_ok,by_pct,33,32,41,44,80,80,94,94,,33,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,9,0403,,04,7,9,19,47,agreed,agreed,agreed,agreed,agreed,9,9,19,19,47,47,7,7,,9,19
+5-7,CUT,C,ultrasonic shear wave,manual,80,10,0406,,04,4,18,20,90,agreed,agreed,agreed,agreed,agreed,18,18,20,20,90,90,4,4,,18,20
+5-7,CUT,C,ultrasonic shear wave,manual,80,11,0502,,05,19,30,41,73,agreed,agreed,agreed,agreed,agreed,30,30,41,41,73,73,19,19,,30,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,12,0504,,05,12,22,41,54,agreed,agreed,agreed,agreed,agreed,22,22,41,41,54,54,12,12,,22,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,13,0605,,06,10,0,41,0,agreed,agreed,agreed,agreed,agreed,0,0,41,41,0,0,10,10,,0,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,14,0901,,09,6,39,41,95,agreed,agreed,agreed,agreed,agreed,39,39,41,41,95,95,6,6,,39,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,15,0903,,09,3,13,24,54,agreed,agreed,agreed,agreed,agreed,13,13,24,24,54,54,3,3,,13,24
+5-7,CUT,C,ultrasonic shear wave,manual,80,16,0910,,09,24,12,41,29,agreed,agreed,agreed,agreed,agreed,12,12,41,41,29,29,24,24,,12,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,17,0911,,09,62,5,24,21,agreed,agreed,agreed,agreed,agreed,5,5,24,24,21,21,62,62,,5,24
+5-7,CUT,C,ultrasonic shear wave,manual,80,18,1017,,10,12,35,41,85,agreed,agreed,agreed,agreed,agreed,35,35,41,41,85,85,12,12,,35,41
+5-7,CUT,C,ultrasonic shear wave,manual,80,19,1034,1034|1039,10,5,36,41,88,id_minor,agreed,agreed,agreed,agreed,36,36,41,41,88,88,5,5,,36,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,1,1107,,11,4,38,41,93,agreed,agreed,agreed,agreed,by_pct,38,30,41,41,93,93,4,4,,38,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,2,1113,,11,4,40,41,98,agreed,agreed,adjudicated,adjudicated,adjudicated,,,41,41,90,78,4,4,,40,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,3,1115,,11,10,36,41,88,agreed,agreed,agreed,agreed,agreed,36,36,41,41,88,88,10,10,,36,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,4,1203,,12,185,20,23,87,agreed,adjudicated,adjudicated,adjudicated,adjudicated,20,20,23,23,87,87,185,125,,20,23
+5-7,CUT,C,ultrasonic shear wave,manual,81,5,1303,,13,1,18,21,85.7,agreed,agreed,agreed,agreed,agreed,18,18,21,21,85.7,85.7,1,1,,18,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,6,1305,,13,9,18,21,85.7,agreed,agreed,adjudicated,adjudicated,adjudicated,18,18,21,21,85.7,85.,9,9,,18,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,7,1310,,13,1,19,21,90.5,agreed,agreed,single,agreed,agreed,19,19,21,21,90.5,,1,1,,19,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,8,1312,,13,0,19,21,91,agreed,agreed,adjudicated,adjudicated,adjudicated,19,19,21,21,91,91,0,0,,19,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,9,1314,,13,1,38,41,93,agreed,agreed,agreed,agreed,agreed,38,38,41,41,93,93,1,1,,38,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,10,1323,,13,0,18,20,90,agreed,agreed,adjudicated,adjudicated,adjudicated,18,18,20,34,90,60,0,0,,18,20
+5-7,CUT,C,ultrasonic shear wave,manual,81,11,1332,,13,2,11,21,52,agreed,agreed,agreed,agreed,agreed,11,11,21,21,52,52,2,2,,11,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,12,16E24,16E24|16E2U,16,0,15,21,71,id_minor,agreed,agreed,agreed,agreed,15,15,21,21,71,71,0,0,,15,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,13,1701,,17,14,20,21,95,agreed,agreed,agreed,agreed,agreed,20,20,21,21,95,95,14,14,,20,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,14,1801,,18,16,16,41,39,agreed,agreed,agreed,agreed,agreed,16,16,41,41,39,39,16,16,,16,41
+5-7,CUT,C,ultrasonic shear wave,manual,81,15,1802,,18,46,19,21,91,agreed,agreed,adjudicated,adjudicated,adjudicated,19,19,21,21,91,91,46,46,,19,21
+5-7,CUT,C,ultrasonic shear wave,manual,81,16,1808,,18,0,21,21,100,agreed,agreed,agreed,agreed,agreed,21,21,21,21,100,100,0,0,,21,21
+5-8,CPT,C,penetrant,manual,82,1,0202,,02,2,19,22,86,agreed,agreed,agreed,agreed,agreed,19,19,22,22,86,86,2,2,,19,22
+5-8,CPT,C,penetrant,manual,82,2,0203,,02,0,34,38,89,agreed,agreed,agreed,agreed,agreed,34,34,38,38,89,89,0,0,,34,38
+5-8,CPT,C,penetrant,manual,82,3,0206,,02,0,37,39,95,agreed,agreed,agreed,agreed,agreed,37,37,39,39,95,95,0,0,,37,39
+5-8,CPT,C,penetrant,manual,82,4,0209,,02,0,28,40,70,agreed,agreed,agreed,agreed,agreed,28,28,40,40,70,70,0,0,,28,40
+5-8,CPT,C,penetrant,manual,82,5,03P1,,03,6,8,8,100,agreed,agreed,agreed,agreed,agreed,8,8,8,8,100,100,6,6,,8,8
+5-8,CPT,C,penetrant,manual,82,6,03P2,,03,0,35,41,85,agreed,agreed,agreed,agreed,agreed,35,35,41,41,85,85,0,0,,35,41
+5-8,CPT,C,penetrant,manual,82,7,03P3,,03,6,28,41,68,agreed,agreed,agreed,agreed,agreed,28,28,41,41,68,68,6,6,,28,41
+5-8,CPT,C,penetrant,manual,82,8,03P4,,03,6,1,6,17,agreed,agreed,agreed,agreed,agreed,1,1,6,6,17,17,6,6,,1,6
+5-8,CPT,C,penetrant,manual,82,9,03P5,,03,41,25,41,61,agreed,agreed,agreed,agreed,agreed,25,25,41,41,61,61,41,41,,25,41
+5-8,CPT,C,penetrant,manual,82,10,03P6,,03,16,24,28,86,agreed,agreed,agreed,agreed,agreed,24,24,28,28,86,86,16,16,,24,28
+5-8,CPT,C,penetrant,manual,82,11,03P7,,03,48,13,39,33,agreed,agreed,agreed,agreed,agreed,13,13,39,39,33,33,48,48,,13,39
+5-8,CPT,C,penetrant,manual,82,12,03P8,,03,43,32,41,78,agreed,adjudicated,adjudicated,adjudicated,adjudicated,33,33,41,41,78,78,43,42,,32,41
+5-8,CPT,C,penetrant,manual,82,13,03P9,,03,0,23,41,56,agreed,agreed,agreed,agreed,agreed,23,23,41,41,56,56,0,0,,23,41
+5-8,CPT,C,penetrant,manual,82,14,0401,,04,1,34,41,83,agreed,agreed,agreed,agreed,agreed,34,34,41,41,83,83,1,1,,34,41
+5-8,CPT,C,penetrant,manual,82,15,0402,,04,15,10,20,50,agreed,agreed,agreed,agreed,agreed,10,10,20,20,50,50,15,15,,10,20
+5-8,CPT,C,penetrant,manual,82,16,0405,,04,0,29,41,71,agreed,adjudicated,adjudicated,adjudicated,adjudicated,29,39,41,41,71,71,0,2,,29,41
+5-8,CPT,C,penetrant,manual,82,17,0407,,04,0,36,41,88,agreed,agreed,agreed,agreed,agreed,36,36,41,41,88,88,0,0,,36,41
+5-8,CPT,C,penetrant,manual,82,18,0502,,05,9,31,41,76,agreed,agreed,agreed,agreed,agreed,31,31,41,41,76,76,9,9,,31,41
+5-8,CPT,C,penetrant,manual,82,19,0504,,05,2,39,41,95,agreed,agreed,agreed,agreed,agreed,39,39,41,41,95,95,2,2,,39,41
+5-8,CPT,C,penetrant,manual,82,20,0506,,05,5,21,41,51,agreed,agreed,agreed,agreed,agreed,21,21,41,41,51,51,5,5,,21,41
+5-8,CPT,C,penetrant,manual,82,21,0507,,05,5,21,41,51,agreed,agreed,agreed,single_ok,agreed,21,21,41,44,51,51,5,5,,21,41
+5-8,CPT,C,penetrant,manual,83,1,0601,,06,1,8,8,100,agreed,agreed,agreed,agreed,agreed,8,8,8,8,100,100,1,1,,8,8
+5-8,CPT,C,penetrant,manual,83,2,0602,,06,0,14,16,88,agreed,agreed,agreed,agreed,agreed,14,14,16,16,88,88,0,0,,14,16
+5-8,CPT,C,penetrant,manual,83,3,0605,,06,0,0,4,0,agreed,agreed,agreed,agreed,agreed,0,0,4,4,0,0,0,0,,0,4
+5-8,CPT,C,penetrant,manual,83,4,0606,,06,13,30,39,77,agreed,agreed,agreed,agreed,agreed,30,30,39,39,77,77,13,13,,30,39
+5-8,CPT,C,penetrant,manual,83,5,0701,,07,0,8,41,20,agreed,agreed,agreed,agreed,agreed,8,8,41,41,20,20,0,0,,8,41
+5-8,CPT,C,penetrant,manual,83,6,0702,,07,0,13,41,32,agreed,agreed,agreed,agreed,agreed,13,13,41,41,32,32,0,0,,13,41
+5-8,CPT,C,penetrant,manual,83,7,0703,,07,5,21,41,51,agreed,agreed,agreed,agreed,agreed,21,21,41,41,51,51,5,5,,21,41
+5-8,CPT,C,penetrant,manual,83,8,0705,,07,0,37,41,90,agreed,agreed,agreed,agreed,agreed,37,37,41,41,90,90,0,0,,37,41
+5-8,CPT,C,penetrant,manual,83,9,0801,,08,2,16,20,80,agreed,agreed,agreed,agreed,agreed,16,16,20,20,80,80,2,2,,16,20
+5-8,CPT,C,penetrant,manual,83,10,0803,,08,2,16,16,100,agreed,agreed,agreed,agreed,agreed,16,16,16,16,100,100,2,2,,16,16
+5-8,CPT,C,penetrant,manual,83,11,0806,,08,0,30,41,73,agreed,agreed,agreed,agreed,agreed,30,30,41,41,73,73,0,0,,30,41
+5-8,CPT,C,penetrant,manual,83,12,0807,,08,2,33,41,80,agreed,agreed,agreed,agreed,by_pct,33,34,41,41,80,80,2,2,,33,41
+5-8,CPT,C,penetrant,manual,83,13,0901,,09,2,22,41,54,agreed,agreed,agreed,agreed,agreed,22,22,41,41,54,54,2,2,,22,41
+5-8,CPT,C,penetrant,manual,83,14,0903,,09,0,1,41,2,agreed,agreed,agreed,agreed,agreed,1,1,41,41,2,2,0,0,,1,41
+5-8,CPT,C,penetrant,manual,83,15,0906,,09,0,16,41,39,agreed,agreed,agreed,agreed,agreed,16,16,41,41,39,39,0,0,,16,41
+5-8,CPT,C,penetrant,manual,83,16,0912,,09,0,32,41,78,agreed,agreed,agreed,agreed,agreed,32,32,41,41,78,78,0,0,,32,41
+5-8,CPT,C,penetrant,manual,83,17,1014,,10,3,21,41,51,agreed,agreed,agreed,agreed,agreed,21,21,41,41,51,51,3,3,,21,41
+5-8,CPT,C,penetrant,manual,84,1,1101,,11,0,30,41,73,agreed,agreed,agreed,agreed,agreed,30,30,41,41,73,73,0,0,,30,41
+5-8,CPT,C,penetrant,manual,84,2,1102,,11,0,39,41,95,agreed,agreed,agreed,agreed,agreed,39,39,41,41,95,95,0,0,,39,41
+5-8,CPT,C,penetrant,manual,84,3,1105,,11,2,34,41,83,agreed,agreed,agreed,agreed,agreed,34,34,41,41,83,83,2,2,,34,41
+5-8,CPT,C,penetrant,manual,84,4,1106,,11,0,8,10,80,agreed,agreed,agreed,agreed,agreed,8,8,10,10,80,80,0,0,,8,10
+5-8,CPT,C,penetrant,manual,84,5,1108,,11,0,33,41,80,agreed,agreed,agreed,agreed,agreed,33,33,41,41,80,80,0,0,,33,41
+5-8,CPT,C,penetrant,manual,84,6,1111,,11,0,41,41,100,agreed,agreed,agreed,agreed,agreed,41,41,41,41,100,100,0,0,,41,41
+5-8,CPT,C,penetrant,manual,84,7,1113,,11,3,38,41,93,agreed,agreed,agreed,agreed,agreed,38,38,41,41,93,93,3,3,,38,41
+5-8,CPT,C,penetrant,manual,84,8,1114,,11,99,25,41,61,agreed,agreed,agreed,single_ok,agreed,25,25,41,44,61,61,99,99,,25,41
+5-8,CPT,C,penetrant,manual,84,9,1116,,11,1,38,41,93,agreed,agreed,adjudicated,adjudicated,adjudicated,38,39,41,41,93,98,1,1,,38,41
+5-8,CPT,C,penetrant,manual,84,10,1126,,11,7,30,41,73,agreed,agreed,agreed,single_ok,by_pct,30,28,41,44,73,73,7,7,,30,41
+5-8,CPT,C,penetrant,manual,84,11,1127,,11,5,20,41,49,agreed,agreed,agreed,agreed,agreed,20,20,41,41,49,49,5,5,,20,41
+5-8,CPT,C,penetrant,manual,84,12,1318,,13,2,24,41,59,agreed,agreed,agreed,agreed,agreed,24,24,41,41,59,59,2,2,,24,41
+5-8,CPT,C,penetrant,manual,84,13,1423,,14,6,28,41,68,agreed,agreed,agreed,agreed,agreed,28,28,41,41,68,68,6,6,,28,41
+5-8,CPT,C,penetrant,manual,84,14,16P1E,,16,1,28,41,68,agreed,agreed,agreed,agreed,agreed,28,28,41,41,68,68,1,1,,28,41
+5-8,CPT,C,penetrant,manual,84,15,16P2,,16,0,36,41,88,agreed,agreed,agreed,agreed,agreed,36,36,41,41,88,88,0,0,,36,41
+5-8,CPT,C,penetrant,manual,84,16,16P3,,16,5,29,41,71,agreed,agreed,agreed,agreed,agreed,29,29,41,41,71,71,5,5,,29,41
+5-8,CPT,C,penetrant,manual,84,17,16P4,,16,0,30,41,73,agreed,agreed,agreed,single_ok,agreed,30,30,41,44,73,73,0,0,,30,41
+5-8,CPT,C,penetrant,manual,84,18,16P5,,16,1,38,41,93,agreed,agreed,agreed,single_ok,agreed,38,38,41,44,93,93,1,1,,38,41
+5-8,CPT,C,penetrant,manual,84,19,16P6,,16,1,36,41,88,agreed,agreed,agreed,agreed,agreed,36,36,41,41,88,88,1,1,,36,41
+5-8,CPT,C,penetrant,manual,84,20,16P7,,16,0,37,41,90,agreed,agreed,agreed,single_ok,agreed,37,37,41,44,90,90,0,0,,37,41
+5-8,CPT,C,penetrant,manual,84,21,16P8,,16,1,34,41,83,agreed,agreed,adjudicated,adjudicated,adjudicated,34,39,41,41,83,93,1,1,,34,41
+5-8,CPT,C,penetrant,manual,85,1,1808,,18,2,37,37,100,agreed,agreed,agreed,agreed,agreed,37,37,37,37,100,100,2,2,,37,37
+5-8,CPT,C,penetrant,manual,85,2,1814,,18,0,30,41,73,agreed,agreed,agreed,agreed,agreed,30,30,41,41,73,73,0,0,,30,41
+5-8,CPT,C,penetrant,manual,85,3,1817,,18,16,22,41,54,agreed,agreed,agreed,agreed,by_pct,22,33,41,41,54,54,16,16,,22,41
+5-8,CPT,C,penetrant,manual,85,4,1821,,18,35,29,41,71,agreed,agreed,agreed,agreed,agreed,29,29,41,41,71,71,35,35,,29,41
+5-8,CPT,C,penetrant,manual,85,5,1823,,18,1,36,41,88,agreed,agreed,agreed,agreed,agreed,36,36,41,41,88,88,1,1,,36,41
+5-8,CPT,C,penetrant,manual,85,6,2001,,20,0,39,41,95,agreed,agreed,agreed,agreed,agreed,39,39,41,41,95,95,0,0,,39,41
+5-8,CPT,C,penetrant,manual,85,7,2004/2,2004/2|2009/2,20,6,30,39,73,id_minor,agreed,adjudicated,adjudicated,adjudicated,30,30,39,39,73,73,6,6,,30,39
+5-8,CPT,C,penetrant,manual,85,8,2008/2,,20,1,15,41,37,agreed,agreed,agreed,agreed,agreed,15,15,41,41,37,37,1,1,,15,41
+5-8,CPT,C,penetrant,manual,85,9,2206,,22,0,32,41,78,agreed,agreed,agreed,agreed,agreed,32,32,41,41,78,78,0,0,,32,41
+5-9,D-UT,D,ultrasonic shear wave,manual,86,1,0202,,02,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,2,0204,,02,20,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,20,20,,2,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,3,0205,,02,20,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,20,20,,3,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,4,0206,,02,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,5,0208,,02,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,6,0209,,02,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,7,03U1,03U1|0341,03,17,3,10,30,id_minor,agreed,agreed,agreed,agreed,3,3,10,10,30,30,17,17,,3,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,8,03U2,03U2|0342,03,15,3,10,30,id_minor,agreed,agreed,agreed,agreed,3,3,10,10,30,30,15,15,,3,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,9,03U3,03U3|0343,03,0,0,10,0,id_minor,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,10,0402,,04,34,4,10,40,agreed,agreed,agreed,agreed,agreed,4,4,10,10,40,40,34,34,,4,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,11,0405,,04,2,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,2,2,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,12,0501,,05,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,13,0503,0503|0502,05,0,0,10,0,id_minor,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,14,0505,,05,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,15,0605,,06,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,16,0705,,07,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,17,0901,,09,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,18,0908,,09,25,2,10,20,agreed,agreed,adjudicated,adjudicated,adjudicated,2,2,10,10,22,20,25,25,,2,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,19,0909,,09,35,5,10,50,agreed,agreed,agreed,agreed,agreed,5,5,10,10,50,50,35,35,,5,10
+5-9,D-UT,D,ultrasonic shear wave,manual,86,20,0915,,09,0,0,4,0,agreed,agreed,agreed,agreed,agreed,0,0,4,4,0,0,0,0,,0,4
+5-9,D-UT,D,ultrasonic shear wave,manual,87,1,1006,,10,3,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,3,3,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,2,1012,,10,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,3,1017,,10,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,4,1034,,10,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,5,1106,1106|1102,11,0,0,10,0,id_minor,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,6,1107,,11,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,7,1118,,11,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,8,1207,,12,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,9,1302,,13,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,10,1303,,13,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,11,1310,,13,4,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,4,4,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,12,1311,,13,2,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,2,2,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,13,1313,,13,2,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,2,2,,2,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,14,1318,,13,5,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,5,5,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,15,1319,,13,30,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,30,30,,3,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,16,1322,,13,1,1,4,25,agreed,agreed,agreed,agreed,agreed,1,1,4,4,25,25,1,1,,1,4
+5-9,D-UT,D,ultrasonic shear wave,manual,87,17,1323,,13,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,18,1325,,13,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,19,1308,,13,45,6,10,60,agreed,agreed,agreed,agreed,agreed,6,6,10,10,60,60,45,45,,6,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,20,1403,,14,9,3,4,75,agreed,agreed,agreed,agreed,agreed,3,3,4,4,75,75,9,9,,3,4
+5-9,D-UT,D,ultrasonic shear wave,manual,87,21,16E2U,,16,11,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,11,11,,2,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,22,16U2,,16,8,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,8,8,,1,10
+5-9,D-UT,D,ultrasonic shear wave,manual,87,23,16U4,,16,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,88,1,16U5,,16,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,88,2,16E5U,16E5U|16E2U,16,0,0,10,0,id_minor,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-9,D-UT,D,ultrasonic shear wave,manual,88,3,16E1,,16,,,,,agreed,empty,empty,empty,empty,,,,,,,,,,,
+5-9,D-UT,D,ultrasonic shear wave,manual,88,4,1802,,18,2,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,2,2,,1,10
+5-9,D-UT,D,ultrasonic shear wave,manual,88,5,1816,,18,65,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,65,65,,2,10
+5-9,D-UT,D,ultrasonic shear wave,manual,88,6,1818,,18,5,0,10,0,agreed,agreed,agreed,agreed,by_pct,3,0,10,10,0,0,5,5,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,1,0202,,02,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,2,0206,,02,7,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,7,7,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,3,0208,,02,8,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,8,8,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,4,03E1,,03,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,5,03E2,,03,6,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,6,6,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,6,03E3,,03,2,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,2,2,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,7,03E4,,03,14,5,10,50,agreed,agreed,agreed,agreed,agreed,5,5,10,10,50,50,14,14,,5,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,8,03E5,,03,10,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,10,10,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,9,03E6,,03,18,4,10,40,agreed,agreed,agreed,agreed,agreed,4,4,10,10,40,40,18,18,,4,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,10,03E7,,03,12,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,12,12,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,11,03E8,,03,5,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,5,5,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,12,03E9,,03,3,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,3,3,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,13,03E10,,03,12,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,12,12,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,14,03E11,,03,0,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,0,0,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,15,03E12,,03,13,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,13,13,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,16,03E13,,03,15,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,15,15,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,17,03E14,,03,6,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,6,6,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,18,03E15,,03,35,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,35,35,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,19,03E16,,03,12,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,12,12,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,20,03E17,,03,15,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,15,15,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,21,03E18,,03,54,6,10,60,agreed,agreed,agreed,agreed,agreed,6,6,10,10,60,60,54,54,,6,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,22,03E19,,03,16,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,16,16,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,23,03E20,,03,149,10,10,100,agreed,agreed,agreed,agreed,agreed,10,10,10,10,100,100,149,149,,10,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,24,0402,,04,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,89,25,0108,0108|0408,01,0,0,10,0,adjudicated,agreed,adjudicated,adjudicated,adjudicated,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,1,0501,,05,1,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,1,1,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,2,0502,,05,2,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,2,2,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,3,0505,,05,1,0,10,0,agreed,agreed,adjudicated,adjudicated,adjudicated,2,2,10,10,0,0,1,1,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,4,0507,,05,4,0,4,0,agreed,agreed,agreed,agreed,agreed,0,0,4,4,0,0,4,4,,0,4
+5-10,D-EH,D,eddy current bolt hole,manual,90,5,0604,,06,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,6,0605,,06,0,0,10,0,agreed,agreed,agreed,agreed,by_pct,0,,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,7,0702,0702|0703,07,4,0,10,0,id_minor,agreed,agreed,agreed,agreed,0,0,10,10,0,0,4,4,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,8,0703,,07,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,9,0705,,07,13,4,10,40,agreed,agreed,agreed,agreed,agreed,4,4,10,10,40,40,13,13,,4,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,10,0803,,08,8,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,8,8,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,11,0805,,08,16,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,16,16,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,12,0806,,08,12,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,12,12,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,13,0902,,09,4,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,4,4,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,14,0905,,09,0,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,0,0,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,15,0909,,09,5,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,5,5,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,16,1031,,10,7,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,7,7,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,17,1037,,10,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,18,1103,,11,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,19,1113,,11,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,20,1118,,11,1,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,1,1,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,21,1121,,11,3,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,3,3,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,90,22,1203,,12,1,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,1,1,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,1,1304,,13,7,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,7,7,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,2,1310,,13,11,5,10,50,agreed,agreed,agreed,agreed,agreed,5,5,10,10,50,50,11,11,,5,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,3,1311,,13,18,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,18,18,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,4,1324,,13,21,5,10,50,agreed,agreed,agreed,agreed,agreed,5,5,10,10,50,50,21,21,,5,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,5,1326,,13,14,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,14,14,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,6,1330,,13,23,4,10,40,agreed,agreed,agreed,agreed,agreed,4,4,10,10,40,40,23,23,,4,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,7,1317,,13,8,2,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,8,8,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,8,1403,,14,1,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,1,1,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,9,1503,,15,7,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,7,7,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,10,16E1,,16,38,5,10,50,agreed,agreed,agreed,agreed,agreed,5,5,10,10,50,50,38,38,,5,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,11,16E3,,16,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,12,16E4,,16,1,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,1,1,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,13,16E5,,16,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,14,16E9,,16,12,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,12,12,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,15,16E10,,16,12,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,12,12,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,16,16P1E,,16,1,0,7,0,agreed,agreed,agreed,agreed,agreed,0,0,7,7,0,0,1,1,,0,7
+5-10,D-EH,D,eddy current bolt hole,manual,91,17,1701,,17,7,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,7,7,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,18,1805,,18,23,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,23,23,,3,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,19,1806,,18,4,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,4,4,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,20,1807,,18,1,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,1,1,,1,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,21,1810,,18,2,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,2,2,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,22,1811,,18,4,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,4,4,,2,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,23,1819,,18,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,91,24,1820,,18,2,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,2,2,,0,10
+5-10,D-EH,D,eddy current bolt hole,manual,92,1,2001,2001|0001,20,3,0,10,0,adjudicated,agreed,adjudicated,adjudicated,adjudicated,0,0,10,10,0,0,3,3,,0,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,1,1102,,11,2,2,10,20,agreed,agreed,agreed,agreed,agreed,2,2,10,10,20,20,2,2,,2,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,2,1115,,11,0,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,0,0,,0,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,3,1301,,13,9,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,9,9,,1,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,4,1319,,13,14,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,14,14,,3,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,5,1403,,14,1,0,10,0,agreed,agreed,agreed,agreed,agreed,0,0,10,10,0,0,1,1,,0,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,6,1502,,15,3,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,3,3,,1,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,7,16P1U,,16,13,3,10,30,agreed,agreed,agreed,agreed,agreed,3,3,10,10,30,30,13,13,,3,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,8,16E3,,16,0,1,10,10,agreed,agreed,agreed,agreed,agreed,1,1,10,10,10,10,0,0,,1,10
+5-11,D-EX,D,eddy current bolt hole,unspecified,93,9,1811,,18,34,8,10,80,agreed,agreed,agreed,agreed,agreed,8,8,10,10,80,80,34,34,,8,10
+5-12,EEH,E,eddy current bolt hole,manual,94,1,0201,,02,1,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,1,1,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,94,2,0202,,02,10,2,27,7,agreed,agreed,adjudicated,adjudicated,adjudicated,3,3,27,27,7,7,10,10,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,94,3,0207,,02,2,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,2,2,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,94,4,0208,,02,12,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,12,12,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,94,5,0209,,02,1,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,1,1,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,94,6,03E1,,03,5,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,5,5,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,94,7,03E2,,03,19,14,27,52,agreed,agreed,agreed,agreed,agreed,14,14,27,27,52,52,19,19,,14,27
+5-12,EEH,E,eddy current bolt hole,manual,94,8,03E3,,03,3,8,17,47,agreed,agreed,agreed,by_pct,from_pct,,,27,17,47,47,3,3,,8,17
+5-12,EEH,E,eddy current bolt hole,manual,94,9,03E4,,03,18,8,11,73,agreed,agreed,agreed,single_ok,from_pct,,,,11,73,73,18,18,,8,11
+5-12,EEH,E,eddy current bolt hole,manual,94,10,03E5,,03,13,5,27,19,agreed,agreed,agreed,agreed,from_pct,,,27,27,19,19,13,13,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,94,11,03E6,,03,43,12,27,44,agreed,agreed,agreed,agreed,by_pct,12,,27,27,44,44,43,43,,12,27
+5-12,EEH,E,eddy current bolt hole,manual,94,12,03E7,,03,13,9,27,33,agreed,agreed,agreed,agreed,from_pct,,,27,27,33,33,13,13,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,94,13,03EY,03EY|03E8,03,22,4,27,15,id_minor,agreed,agreed,agreed,from_pct,,,27,27,15,15,22,22,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,94,14,03E9,,03,40,17,27,63,agreed,agreed,agreed,agreed,by_pct,17,,27,27,63,63,40,40,,17,27
+5-12,EEH,E,eddy current bolt hole,manual,94,15,03E10,,03,17,11,27,41,agreed,agreed,agreed,agreed,by_pct,11,,27,27,41,41,17,17,,11,27
+5-12,EEH,E,eddy current bolt hole,manual,94,16,03E11,,03,4,4,27,15,agreed,agreed,agreed,agreed,by_pct,4,,27,27,15,15,4,4,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,94,17,03E12,,03,31,13,27,48,agreed,agreed,agreed,agreed,from_pct,,,27,27,48,48,31,31,,13,27
+5-12,EEH,E,eddy current bolt hole,manual,94,18,03E13,,03,23,9,27,33,agreed,agreed,agreed,agreed,from_pct,,,27,27,33,33,23,23,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,94,19,03E14,,03,10,11,27,41,agreed,agreed,agreed,agreed,agreed,11,11,27,27,41,41,10,10,,11,27
+5-12,EEH,E,eddy current bolt hole,manual,94,20,03E15,,03,3,5,11,45,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,27,45,45,3,3,,5,11
+5-12,EEH,E,eddy current bolt hole,manual,94,21,03E16,,03,17,1,27,4,agreed,agreed,agreed,agreed,agreed,1,1,27,27,4,4,17,17,,1,27
+5-12,EEH,E,eddy current bolt hole,manual,94,22,03E17,,03,33,8,15,53,agreed,agreed,adjudicated,adjudicated,adjudicated,,,,27,53,53,33,33,,8,15
+5-12,EEH,E,eddy current bolt hole,manual,94,23,03E18,,03,59,20,27,74,agreed,agreed,agreed,agreed,from_pct,,,27,27,74,74,59,59,,20,27
+5-12,EEH,E,eddy current bolt hole,manual,94,24,03E19,,03,12,2,27,7,agreed,agreed,agreed,agreed,agreed,2,2,27,27,7,7,12,12,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,94,25,03E20,,03,43,27,27,100,agreed,adjudicated,adjudicated,adjudicated,adjudicated,27,27,27,27,100,100,93,43,,27,27
+5-12,EEH,E,eddy current bolt hole,manual,94,26,0401,,04,18,12,19,63,agreed,agreed,agreed,single_ok,agreed,12,12,19,,63,63,18,18,,12,19
+5-12,EEH,E,eddy current bolt hole,manual,94,27,0402,,04,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,94,28,0408,,04,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,95,1,0501,,05,1,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,1,1,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,95,2,0502,,05,4,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,4,4,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,95,3,0506,,05,19,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,19,19,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,95,4,0507,,05,20,7,27,26,agreed,agreed,agreed,agreed,agreed,7,7,27,27,26,26,20,20,,7,27
+5-12,EEH,E,eddy current bolt hole,manual,95,5,0604,,06,3,2,16,13,agreed,agreed,agreed,agreed,agreed,2,2,16,16,13,13,3,3,,2,16
+5-12,EEH,E,eddy current bolt hole,manual,95,6,0605,,06,0,2,11,18,agreed,agreed,agreed,agreed,agreed,2,2,11,11,18,18,0,0,,2,11
+5-12,EEH,E,eddy current bolt hole,manual,95,7,0701,,07,21,8,27,30,agreed,agreed,agreed,agreed,agreed,8,8,27,27,30,30,21,21,,8,27
+5-12,EEH,E,eddy current bolt hole,manual,95,8,0702,,07,3,5,27,19,agreed,agreed,agreed,agreed,agreed,5,5,27,27,19,19,3,3,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,95,9,0703,,07,2,2,27,7,agreed,agreed,agreed,agreed,by_pct,3,2,27,27,7,7,2,2,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,95,10,0803,,08,7,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,7,7,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,95,11,0804,0804|0809,08,8,1,27,4,id_minor,agreed,agreed,agreed,agreed,1,1,27,27,4,4,8,8,,1,27
+5-12,EEH,E,eddy current bolt hole,manual,95,12,0902,,09,0,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,0,0,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,95,13,0906,,09,3,2,27,7,agreed,agreed,agreed,agreed,agreed,2,2,27,27,7,7,3,3,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,95,14,0909,,09,3,2,27,7,agreed,agreed,agreed,agreed,agreed,2,2,27,27,7,7,3,3,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,95,15,0910,,09,9,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,9,9,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,95,16,0915,,09,8,1,27,4,agreed,agreed,agreed,agreed,agreed,1,1,27,27,4,4,8,8,,1,27
+5-12,EEH,E,eddy current bolt hole,manual,95,17,1002,,10,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,95,18,1013,,10,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,95,19,1103,,11,2,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,2,2,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,95,20,1113,,11,3,12,27,44,agreed,adjudicated,adjudicated,adjudicated,adjudicated,13,12,27,27,44,44,5,3,,12,27
+5-12,EEH,E,eddy current bolt hole,manual,95,21,1117,,11,2,13,27,48,agreed,agreed,agreed,agreed,agreed,13,13,27,27,48,48,2,2,,13,27
+5-12,EEH,E,eddy current bolt hole,manual,95,22,1118,,11,2,12,27,44,agreed,agreed,agreed,agreed,agreed,12,12,27,27,44,44,2,2,,12,27
+5-12,EEH,E,eddy current bolt hole,manual,95,23,1121,,11,3,14,27,52,agreed,agreed,agreed,agreed,agreed,14,14,27,27,52,52,3,3,,14,27
+5-12,EEH,E,eddy current bolt hole,manual,96,1,1201,,12,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,96,2,1207,,12,1,6,11,55,agreed,agreed,agreed,agreed,agreed,6,6,11,11,55,55,1,1,,6,11
+5-12,EEH,E,eddy current bolt hole,manual,96,3,1208,,12,3,11,27,41,agreed,agreed,agreed,agreed,agreed,11,11,27,27,41,41,3,3,,11,27
+5-12,EEH,E,eddy current bolt hole,manual,96,4,1301,,13,9,10,27,37,agreed,agreed,agreed,agreed,agreed,10,10,27,27,37,37,9,9,,10,27
+5-12,EEH,E,eddy current bolt hole,manual,96,5,1303,,13,5,1,27,4,agreed,agreed,agreed,agreed,agreed,1,1,27,27,4,4,5,5,,1,27
+5-12,EEH,E,eddy current bolt hole,manual,96,6,1304,,13,4,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,4,4,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,96,7,1308,,13,28,6,27,22,agreed,agreed,agreed,imputed,agreed,6,6,29,29,22,22,28,28,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,8,1311,,13,17,11,24,46,agreed,agreed,agreed,agreed,agreed,11,11,24,24,46,46,17,17,,11,24
+5-12,EEH,E,eddy current bolt hole,manual,96,9,1312,,13,3,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,3,3,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,10,1313,,13,28,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,28,28,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,11,1318,,13,16,7,27,26,agreed,agreed,agreed,agreed,agreed,7,7,27,27,26,26,16,16,,7,27
+5-12,EEH,E,eddy current bolt hole,manual,96,12,1320,,13,12,4,25,16,agreed,agreed,agreed,agreed,agreed,4,4,25,25,16,16,12,12,,4,25
+5-12,EEH,E,eddy current bolt hole,manual,96,13,1321,,13,2,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,2,2,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,96,14,1317,,13,14,5,27,19,agreed,agreed,agreed,agreed,agreed,5,5,27,27,19,19,14,14,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,96,15,1323,,13,11,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,11,11,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,16,1401,,14,16,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,16,16,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,17,1402,,14,13,7,27,26,agreed,agreed,agreed,single_ok,agreed,7,7,27,,26,26,13,13,,7,27
+5-12,EEH,E,eddy current bolt hole,manual,96,18,1501,,15,6,6,27,22,agreed,agreed,adjudicated,adjudicated,adjudicated,6,6,21,,22,22,6,6,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,96,19,16E1,,16,71,19,27,70,agreed,agreed,agreed,agreed,agreed,19,19,27,27,70,70,71,71,,19,27
+5-12,EEH,E,eddy current bolt hole,manual,96,20,16E3,,16,1,8,23,35,agreed,agreed,agreed,agreed,agreed,8,8,23,23,35,35,1,1,,8,23
+5-12,EEH,E,eddy current bolt hole,manual,96,21,16E4,,16,18,15,27,56,agreed,agreed,agreed,agreed,agreed,15,15,27,27,56,56,18,18,,15,27
+5-12,EEH,E,eddy current bolt hole,manual,96,22,16E5,,16,1,5,27,19,agreed,agreed,adjudicated,adjudicated,adjudicated,5,5,21,,19,19,1,1,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,96,23,16E6,,16,0,3,11,27,agreed,agreed,agreed,agreed,agreed,3,3,11,11,27,27,0,0,,3,11
+5-12,EEH,E,eddy current bolt hole,manual,96,24,16E7,,16,33,15,17,89,agreed,agreed,adjudicated,adjudicated,adjudicated,15,15,17,17,89,89,33,33,,15,17
+5-12,EEH,E,eddy current bolt hole,manual,96,25,16E8U,16E8U|16E8,16,13,12,19,63,id_minor,agreed,adjudicated,adjudicated,adjudicated,13,13,19,19,63,63,13,13,,12,19
+5-12,EEH,E,eddy current bolt hole,manual,96,26,16E9,,16,3,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,3,3,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,96,27,16E10,,16,3,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,3,3,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,96,28,16P1E,,16,2,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,2,2,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,97,1,1702,,17,26,16,27,59,agreed,agreed,agreed,agreed,agreed,16,16,27,27,59,59,26,26,,16,27
+5-12,EEH,E,eddy current bolt hole,manual,97,2,1803,,18,1,5,27,19,agreed,agreed,agreed,agreed,agreed,5,5,27,27,19,19,1,1,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,97,3,1804,,18,4,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,4,4,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,97,4,1805,,18,76,18,27,67,agreed,agreed,agreed,agreed,agreed,18,18,27,27,67,67,76,76,,18,27
+5-12,EEH,E,eddy current bolt hole,manual,97,5,1806,,18,40,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,40,40,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,97,6,1807,,18,29,7,27,26,agreed,agreed,agreed,agreed,agreed,7,7,27,27,26,26,29,29,,7,27
+5-12,EEH,E,eddy current bolt hole,manual,97,7,1810,,18,8,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,8,8,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,97,8,1811,,18,5,5,27,19,agreed,agreed,agreed,agreed,from_pct,,,27,27,19,19,5,5,,5,27
+5-12,EEH,E,eddy current bolt hole,manual,97,9,1812,,18,1,0,4,0,agreed,agreed,agreed,agreed,agreed,0,0,4,4,0,0,1,1,,0,4
+5-12,EEH,E,eddy current bolt hole,manual,97,10,1813,,18,11,12,27,44,agreed,agreed,adjudicated,adjudicated,adjudicated,13,13,27,27,44,44,11,11,,12,27
+5-12,EEH,E,eddy current bolt hole,manual,97,11,1819,,18,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,97,12,1826,1826|1820,18,4,2,27,7,id_minor,agreed,agreed,agreed,agreed,2,2,27,27,7,7,4,4,,2,27
+5-12,EEH,E,eddy current bolt hole,manual,97,13,1834,,18,38,14,23,61,agreed,agreed,agreed,agreed,agreed,14,14,23,23,61,61,38,38,,14,23
+5-12,EEH,E,eddy current bolt hole,manual,97,14,1901,,19,18,7,10,70,agreed,agreed,agreed,agreed,agreed,7,7,10,10,70,70,18,18,,7,10
+5-12,EEH,E,eddy current bolt hole,manual,97,15,1904,,19,31,6,23,26,agreed,agreed,agreed,by_pct,agreed,6,6,25,23,26,26,31,31,,6,23
+5-12,EEH,E,eddy current bolt hole,manual,97,16,2001,,20,2,12,27,44,agreed,agreed,agreed,agreed,by_pct,13,12,27,27,44,44,2,2,,12,27
+5-12,EEH,E,eddy current bolt hole,manual,97,17,2002,,20,20,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,20,20,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,97,18,2003,,20,4,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,4,4,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,97,19,2005,,20,64,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,64,64,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,97,20,2008,,20,8,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,8,8,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,97,21,2009,,20,9,1,27,4,agreed,agreed,agreed,agreed,agreed,1,1,27,27,4,4,9,9,,1,27
+5-12,EEH,E,eddy current bolt hole,manual,97,22,2011,,20,0,0,27,0,agreed,agreed,agreed,agreed,by_pct,9,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,97,23,2012,,20,52,14,27,52,agreed,agreed,agreed,agreed,by_pct,15,14,27,27,52,52,52,52,,14,27
+5-12,EEH,E,eddy current bolt hole,manual,97,24,2014,,20,6,4,27,15,agreed,agreed,agreed,agreed,agreed,4,4,27,27,15,15,6,6,,4,27
+5-12,EEH,E,eddy current bolt hole,manual,97,25,2014,,20,2,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,2,2,,9,27
+5-12,EEH,E,eddy current bolt hole,manual,97,26,2015,,20,3,3,27,11,agreed,agreed,agreed,agreed,agreed,3,3,27,27,11,11,3,3,,3,27
+5-12,EEH,E,eddy current bolt hole,manual,97,27,2103,,21,11,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,11,11,,6,27
+5-12,EEH,E,eddy current bolt hole,manual,98,1,2104,,21,0,0,27,0,agreed,agreed,agreed,agreed,agreed,0,0,27,27,0,0,0,0,,0,27
+5-12,EEH,E,eddy current bolt hole,manual,98,2,2203,,22,58,15,27,56,agreed,agreed,agreed,agreed,agreed,15,15,27,27,56,56,58,58,,15,27
+5-12,EEH,E,eddy current bolt hole,manual,98,3,2204,,22,27,7,27,26,agreed,agreed,agreed,agreed,agreed,7,7,27,27,26,26,27,27,,7,27
+5-12,EEH,E,eddy current bolt hole,manual,98,4,2206,220?|2206,22,52,17,27,63,id_minor,agreed,agreed,agreed,agreed,17,17,27,27,63,63,52,52,,17,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,1,1102,,11,3,12,27,44,agreed,agreed,agreed,agreed,agreed,12,12,27,27,44,44,3,3,,12,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,2,1113,,11,1,10,11,91,agreed,agreed,agreed,agreed,agreed,10,10,11,11,91,91,1,1,,10,11
+5-13,EEA,E,eddy current bolt hole,automatic,99,3,1115,,11,1,7,27,30,agreed,agreed,agreed,agreed,agreed,8,8,27,27,30,30,1,1,,8,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,4,1304,1304|1301B,13,2,12,26,46,id_minor,agreed,agreed,agreed,agreed,12,12,26,26,46,46,2,2,,12,26
+5-13,EEA,E,eddy current bolt hole,automatic,99,5,1314,,13,13,15,23,65,agreed,agreed,agreed,agreed,agreed,15,15,23,23,65,65,13,13,,15,23
+5-13,EEA,E,eddy current bolt hole,automatic,99,6,1401,,14,23,13,27,48,agreed,agreed,agreed,agreed,agreed,13,13,27,27,48,48,23,23,,13,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,7,1402,,14,28,14,18,78,agreed,agreed,agreed,agreed,agreed,14,14,18,18,78,78,28,28,,14,18
+5-13,EEA,E,eddy current bolt hole,automatic,99,8,1501,,15,17,10,27,37,agreed,agreed,agreed,agreed,agreed,10,10,27,27,37,37,17,17,,10,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,9,16E1,,16,48,21,27,78,agreed,agreed,agreed,agreed,agreed,21,21,27,27,78,78,48,48,,21,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,10,16E24,,16,3,5,11,45,agreed,agreed,agreed,agreed,agreed,5,5,11,11,45,45,3,3,,5,11
+5-13,EEA,E,eddy current bolt hole,automatic,99,11,16E3,,16,7,8,27,30,agreed,agreed,agreed,agreed,agreed,8,8,27,27,30,30,7,7,,8,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,12,16E4,,16,22,15,27,56,agreed,agreed,agreed,agreed,agreed,15,15,27,27,56,56,22,22,,15,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,13,16P1,16P1|16P?,16,9,6,26,23,id_minor,agreed,adjudicated,adjudicated,adjudicated,6,6,24,24,23,23,9,9,,6,26
+5-13,EEA,E,eddy current bolt hole,automatic,99,14,1703,,17,66,23,27,85,agreed,agreed,agreed,agreed,agreed,23,23,27,27,85,85,66,66,,23,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,15,1803,,18,4,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,4,4,,9,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,16,1811,,18,51,21,27,78,agreed,agreed,agreed,agreed,agreed,21,21,27,27,78,78,51,51,,21,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,17,1820,,18,14,9,27,33,agreed,agreed,agreed,agreed,agreed,9,9,27,27,33,33,14,14,,9,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,18,2002,,20,24,6,27,22,agreed,agreed,agreed,agreed,agreed,6,6,27,27,22,22,24,24,,6,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,19,2009,2009|2007,20,0,1,27,4,id_minor,agreed,agreed,agreed,agreed,1,1,27,27,4,4,0,0,,1,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,20,2012,20?12|2012,20,57,17,27,63,id_minor,agreed,agreed,agreed,agreed,17,17,27,27,63,63,57,57,,17,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,21,21G5,21G5|2105,21,5,12,27,44,id_minor,agreed,agreed,agreed,agreed,12,12,27,27,44,44,5,5,,12,27
+5-13,EEA,E,eddy current bolt hole,automatic,99,22,2213,2213|2203,22,50,21,27,78,id_minor,agreed,agreed,agreed,agreed,21,21,27,27,78,78,50,50,,21,27
+5-14,FEH,F,eddy current bolt hole,manual,100,1,0202,,02,0,0,43,0,agreed,agreed,agreed,single_ok,agreed,0,0,43,,0,0,0,0,,0,43
+5-14,FEH,F,eddy current bolt hole,manual,100,2,0204,0204|0203,02,3,6,39,15,id_minor,agreed,agreed,single_ok,agreed,6,6,39,,15,15,3,3,,6,39
+5-14,FEH,F,eddy current bolt hole,manual,100,3,0205,0205|020?,02,4,7,41,17,id_minor,agreed,agreed,single_ok,agreed,7,7,41,,17,17,4,4,,7,41
+5-14,FEH,F,eddy current bolt hole,manual,100,4,03E1,,03,12,3,43,7,agreed,agreed,agreed,imputed,by_pct,3,,46,,7,7,12,12,,3,43
+5-14,FEH,F,eddy current bolt hole,manual,100,5,03E2,,03,2,8,28,29,agreed,agreed,agreed,imputed,from_pct,8,,,,29,29,2,2,,5,17
+5-14,FEH,F,eddy current bolt hole,manual,100,6,03E3,,03,8,5,41,12,agreed,agreed,agreed,single_ok,agreed,5,5,41,,12,12,8,8,,5,41
+5-14,FEH,F,eddy current bolt hole,manual,100,7,03E4,,03,1,1,17,6,agreed,agreed,agreed,agreed,agreed,1,1,17,17,6,6,1,1,,1,17
+5-14,FEH,F,eddy current bolt hole,manual,100,8,03E5,,03,18,7,43,15,agreed,agreed,adjudicated,adjudicated,adjudicated,7,7,45,,15,15,18,18,,7,43
+5-14,FEH,F,eddy current bolt hole,manual,100,9,03E6,,03,46,13,43,30,agreed,agreed,agreed,imputed,from_pct,,,45,,30,30,46,46,,13,43
+5-14,FEH,F,eddy current bolt hole,manual,100,10,03E7,,03,23,4,43,9,agreed,agreed,agreed,single_ok,agreed,4,4,43,,9,9,23,23,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,100,11,03E8,,03,87,19,43,44,agreed,agreed,agreed,single_ok,from_pct,11,,43,,44,44,87,87,,19,43
+5-14,FEH,F,eddy current bolt hole,manual,100,12,03E9,,03,7,7,43,16,agreed,agreed,agreed,single_ok,agreed,7,7,43,,16,16,7,7,,7,43
+5-14,FEH,F,eddy current bolt hole,manual,100,13,03E10,,03,12,8,43,19,agreed,agreed,agreed,single_ok,by_pct,8,,43,,19,19,12,12,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,100,14,03E11,,03,3,7,43,16,agreed,agreed,agreed,single_ok,agreed,7,7,43,,16,16,3,3,,7,43
+5-14,FEH,F,eddy current bolt hole,manual,100,15,03E12,,03,6,7,43,16,agreed,agreed,agreed,single_ok,agreed,7,7,43,,16,16,6,6,,7,43
+5-14,FEH,F,eddy current bolt hole,manual,100,16,03E13,,03,19,7,43,16,agreed,agreed,agreed,imputed,agreed,7,7,45,,16,16,19,19,,7,43
+5-14,FEH,F,eddy current bolt hole,manual,100,17,03E14,,03,9,8,43,19,agreed,agreed,agreed,single_ok,agreed,8,8,43,,19,19,9,9,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,100,18,03E15,,03,4,4,43,9,agreed,agreed,agreed,agreed,agreed,4,4,43,43,9,9,4,4,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,100,19,03E16,,03,8,5,43,11,agreed,agreed,adjudicated,adjudicated,adjudicated,5,7,45,45,11,17,8,8,,5,43
+5-14,FEH,F,eddy current bolt hole,manual,100,20,03E17,,03,59,16,40,40,agreed,agreed,agreed,single_ok,by_pct,16,14,40,,40,40,59,59,,16,40
+5-14,FEH,F,eddy current bolt hole,manual,100,21,03E18,,03,24,13,37,35,agreed,agreed,adjudicated,adjudicated,adjudicated,13,13,37,37,35,32,24,24,,13,37
+5-14,FEH,F,eddy current bolt hole,manual,100,22,03E19,,03,21,10,43,23,agreed,agreed,adjudicated,adjudicated,adjudicated,10,10,48,,23,28,21,21,,10,43
+5-14,FEH,F,eddy current bolt hole,manual,100,23,03E20,,03,21,7,11,70,agreed,agreed,agreed,agreed,agreed,7,7,10,10,70,70,21,21,,7,10
+5-14,FEH,F,eddy current bolt hole,manual,101,1,0402,,04,0,1,43,2,agreed,agreed,agreed,single_ok,agreed,1,1,43,,2,2,0,0,,1,43
+5-14,FEH,F,eddy current bolt hole,manual,101,2,0405,,04,2,0,43,0,agreed,agreed,agreed,agreed,agreed,0,0,43,43,0,0,2,2,,0,43
+5-14,FEH,F,eddy current bolt hole,manual,101,3,0406,,04,56,18,43,49,agreed,agreed,adjudicated,adjudicated,adjudicated,18,18,42,42,49,49,56,56,,18,43
+5-14,FEH,F,eddy current bolt hole,manual,101,4,0407,,04,0,3,8,38,agreed,agreed,agreed,agreed,agreed,3,3,8,8,38,38,0,0,,3,8
+5-14,FEH,F,eddy current bolt hole,manual,101,5,0501,,05,5,5,43,12,agreed,agreed,agreed,agreed,agreed,5,5,43,43,12,12,5,5,,5,43
+5-14,FEH,F,eddy current bolt hole,manual,101,6,0502,,05,0,0,43,0,agreed,agreed,agreed,agreed,agreed,0,0,43,43,0,0,0,0,,0,43
+5-14,FEH,F,eddy current bolt hole,manual,101,7,0504,,05,4,4,43,9,agreed,agreed,agreed,agreed,agreed,4,4,43,43,9,9,4,4,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,101,8,0601,,06,4,5,43,12,agreed,agreed,agreed,imputed,agreed,5,5,45,45,12,12,4,4,,5,43
+5-14,FEH,F,eddy current bolt hole,manual,101,9,0702,,07,1,2,43,5,agreed,agreed,agreed,agreed,agreed,2,2,43,43,5,5,1,1,,2,43
+5-14,FEH,F,eddy current bolt hole,manual,101,10,0703,,07,7,0,43,0,agreed,agreed,agreed,single_ok,agreed,0,0,43,,0,0,7,7,,0,43
+5-14,FEH,F,eddy current bolt hole,manual,101,11,0803,,08,8,5,43,12,agreed,agreed,agreed,single_ok,agreed,5,5,43,,12,12,8,8,,5,43
+5-14,FEH,F,eddy current bolt hole,manual,101,12,0806,0806|0804,08,2,0,20,0,id_minor,agreed,agreed,single_ok,agreed,0,0,20,,0,0,2,2,,0,20
+5-14,FEH,F,eddy current bolt hole,manual,101,13,0807,,08,1,4,22,18,agreed,agreed,agreed,agreed,agreed,4,4,22,22,18,18,1,1,,4,22
+5-14,FEH,F,eddy current bolt hole,manual,101,14,0901,,09,10,2,43,5,agreed,agreed,agreed,single_ok,agreed,2,2,43,,5,5,10,10,,2,43
+5-14,FEH,F,eddy current bolt hole,manual,101,15,0902,,09,7,0,43,0,agreed,agreed,agreed,single_ok,agreed,0,0,42,,0,0,7,7,,0,42
+5-14,FEH,F,eddy current bolt hole,manual,101,16,0903,,09,7,1,43,2,agreed,agreed,agreed,single_ok,agreed,1,1,43,44,2,2,7,7,,1,43
+5-14,FEH,F,eddy current bolt hole,manual,101,17,0905,0905|0906,09,8,4,43,9,id_minor,agreed,agreed,agreed,agreed,4,4,43,43,9,9,8,8,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,101,18,0914,,09,1,4,43,9,agreed,agreed,adjudicated,adjudicated,adjudicated,4,4,42,44,8,9,1,1,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,101,19,1001,,10,11,11,43,28,agreed,agreed,agreed,agreed,agreed,12,12,43,43,28,28,11,11,,12,43
+5-14,FEH,F,eddy current bolt hole,manual,102,1,????,,,6,15,43,35,agreed,agreed,agreed,agreed,agreed,15,15,43,43,35,35,6,6,,15,43
+5-14,FEH,F,eddy current bolt hole,manual,102,2,????,,,8,22,43,51,agreed,agreed,adjudicated,adjudicated,adjudicated,32,,43,,57,57,8,8,,22,43
+5-14,FEH,F,eddy current bolt hole,manual,102,3,????,,,14,16,43,37,agreed,agreed,agreed,imputed,agreed,16,16,,,37,37,14,14,,16,43
+5-14,FEH,F,eddy current bolt hole,manual,102,4,????,,,27,22,43,51,agreed,agreed,adjudicated,adjudicated,adjudicated,23,23,43,45,51,51,27,27,,22,43
+5-14,FEH,F,eddy current bolt hole,manual,102,5,?24,????|?24,24,1,4,42,10,adjudicated,agreed,adjudicated,adjudicated,adjudicated,4,4,42,,10,10,1,1,,4,42
+5-14,FEH,F,eddy current bolt hole,manual,102,6,1302,,13,8,9,43,21,agreed,agreed,agreed,agreed,agreed,9,9,43,43,21,21,8,8,,9,43
+5-14,FEH,F,eddy current bolt hole,manual,102,7,13??,13??|13?,13,10,4,43,9,id_minor,agreed,agreed,agreed,from_pct,,,43,43,9,9,10,10,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,102,8,13?0,13?0|130?,13,5,6,43,14,id_minor,agreed,agreed,agreed,agreed,6,6,43,43,14,14,5,5,,6,43
+5-14,FEH,F,eddy current bolt hole,manual,102,9,1312,,13,7,8,43,19,agreed,agreed,adjudicated,adjudicated,adjudicated,8,,41,,19,19,7,7,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,102,10,1313,1313|13?3,13,27,11,43,26,id_minor,agreed,agreed,single_ok,agreed,11,11,45,43,26,26,27,27,,11,43
+5-14,FEH,F,eddy current bolt hole,manual,102,11,1319,,13,27,11,43,26,agreed,agreed,adjudicated,adjudicated,adjudicated,11,11,42,45,26,24,27,27,,11,43
+5-14,FEH,F,eddy current bolt hole,manual,102,12,132?,,13,3,1,43,2,agreed,agreed,agreed,agreed,agreed,1,1,43,43,2,2,3,3,,1,43
+5-14,FEH,F,eddy current bolt hole,manual,102,13,1402,,14,19,19,43,44,agreed,agreed,agreed,by_pct,agreed,19,19,42,43,44,44,19,19,,19,43
+5-14,FEH,F,eddy current bolt hole,manual,102,14,1502,,15,5,1,43,2,agreed,agreed,agreed,agreed,agreed,1,1,43,43,2,2,5,5,,1,43
+5-14,FEH,F,eddy current bolt hole,manual,102,15,16E1,,16,6,9,23,39,agreed,agreed,adjudicated,adjudicated,adjudicated,1,,22,,39,39,6,6,,9,23
+5-14,FEH,F,eddy current bolt hole,manual,102,16,16E2U,,16,11,10,42,24,agreed,agreed,agreed,agreed,agreed,10,10,42,42,24,24,11,11,,10,42
+5-14,FEH,F,eddy current bolt hole,manual,102,17,16E3,,16,3,7,21,35,agreed,agreed,adjudicated,adjudicated,adjudicated,1,,21,,35,35,3,3,,7,20
+5-14,FEH,F,eddy current bolt hole,manual,102,18,16E4,,16,2,4,43,9,agreed,agreed,agreed,imputed,by_pct,1,4,45,,9,9,2,2,,4,43
+5-14,FEH,F,eddy current bolt hole,manual,102,19,16E5,,16,7,8,43,19,agreed,agreed,agreed,imputed,from_pct,,,45,,19,19,7,7,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,102,20,16E?,,16,16,15,43,35,agreed,agreed,adjudicated,adjudicated,adjudicated,15,15,42,,35,35,16,16,,15,43
+5-14,FEH,F,eddy current bolt hole,manual,103,1,1703,,17,30,12,43,28,agreed,agreed,agreed,single_ok,agreed,12,12,45,43,28,28,30,30,,12,43
+5-14,FEH,F,eddy current bolt hole,manual,103,2,1804,,18,6,11,43,26,agreed,agreed,agreed,agreed,agreed,11,11,43,43,26,26,6,6,,11,43
+5-14,FEH,F,eddy current bolt hole,manual,103,3,1807,,18,11,10,43,23,agreed,agreed,agreed,agreed,agreed,10,10,43,43,23,23,11,11,,10,43
+5-14,FEH,F,eddy current bolt hole,manual,103,4,1810,,18,2,3,43,7,agreed,agreed,agreed,agreed,by_pct,9,3,43,43,7,7,2,2,,3,43
+5-14,FEH,F,eddy current bolt hole,manual,103,5,1811,,18,3,3,43,7,agreed,agreed,agreed,agreed,agreed,3,3,43,43,7,7,3,3,,3,43
+5-14,FEH,F,eddy current bolt hole,manual,103,6,1813,,18,5,6,43,14,agreed,agreed,agreed,agreed,agreed,6,6,43,43,14,14,5,5,,6,43
+5-14,FEH,F,eddy current bolt hole,manual,103,7,1819,,18,21,10,43,23,agreed,agreed,agreed,agreed,agreed,10,10,43,43,23,23,21,21,,10,43
+5-14,FEH,F,eddy current bolt hole,manual,103,8,1820,,18,10,3,43,7,agreed,agreed,agreed,agreed,agreed,3,3,43,43,7,7,10,10,,3,43
+5-14,FEH,F,eddy current bolt hole,manual,103,9,2001,,20,12,12,43,28,agreed,agreed,agreed,agreed,agreed,12,12,43,43,28,28,12,12,,12,43
+5-14,FEH,F,eddy current bolt hole,manual,103,10,2002,,20,15,6,43,14,agreed,agreed,agreed,agreed,agreed,6,6,43,43,14,14,15,15,,6,43
+5-14,FEH,F,eddy current bolt hole,manual,103,11,2003,,20,12,15,43,35,agreed,agreed,agreed,agreed,agreed,15,15,43,43,35,35,12,12,,15,43
+5-14,FEH,F,eddy current bolt hole,manual,103,12,2005,,20,107,28,43,65,agreed,agreed,agreed,by_pct,by_pct,18,28,42,43,65,65,107,107,,28,43
+5-14,FEH,F,eddy current bolt hole,manual,103,13,2008,,20,22,3,43,7,agreed,agreed,agreed,agreed,agreed,3,3,43,43,7,7,22,22,,3,43
+5-14,FEH,F,eddy current bolt hole,manual,103,14,2010,,20,15,8,43,19,agreed,agreed,agreed,imputed,from_pct,,,,,19,19,15,15,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,103,15,2011,,20,4,1,43,2,agreed,agreed,agreed,agreed,agreed,1,1,43,43,2,2,4,4,,1,43
+5-14,FEH,F,eddy current bolt hole,manual,103,16,2011R2,2011R2|2011R?,20,69,14,43,33,id_minor,agreed,agreed,agreed,from_pct,,,43,43,33,33,69,69,,14,43
+5-14,FEH,F,eddy current bolt hole,manual,103,17,2012/20,2012/20|2012/20?,20,24,12,43,28,id_minor,agreed,adjudicated,adjudicated,adjudicated,13,13,43,43,28,28,24,24,,12,43
+5-14,FEH,F,eddy current bolt hole,manual,103,18,2014,,20,87,24,43,56,agreed,agreed,adjudicated,adjudicated,adjudicated,24,,43,43,56,52,87,87,,24,43
+5-14,FEH,F,eddy current bolt hole,manual,103,19,2015,,20,34,8,43,19,agreed,agreed,agreed,agreed,by_pct,8,,43,43,19,19,34,34,,8,43
+5-14,FEH,F,eddy current bolt hole,manual,103,20,2205,,22,1,1,23,4,agreed,agreed,agreed,by_pct,agreed,1,1,43,23,4,4,1,1,,1,23
+5-15,FEA,F,eddy current bolt hole,automatic,104,1,1102,,11,7,20,43,47,agreed,agreed,agreed,agreed,agreed,20,20,43,43,47,47,7,7,,20,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,2,1115,,11,7,17,43,40,agreed,agreed,agreed,agreed,agreed,17,17,43,43,40,40,7,7,,17,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,3,1117,,11,11,12,43,28,agreed,agreed,agreed,agreed,agreed,12,12,43,43,28,28,11,11,,12,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,4,1301,,13,17,23,43,53,agreed,agreed,agreed,agreed,agreed,23,23,43,43,53,53,17,17,,23,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,5,1319,,13,27,19,43,44,agreed,agreed,agreed,agreed,agreed,19,19,43,43,44,44,27,27,,19,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,6,1402,,14,20,21,43,49,agreed,agreed,agreed,agreed,agreed,21,21,43,43,49,49,20,20,,21,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,7,16E7,,16,14,5,18,28,agreed,agreed,agreed,agreed,agreed,5,5,18,18,28,28,14,14,,5,18
+5-15,FEA,F,eddy current bolt hole,automatic,104,8,16E2U,,16,11,22,43,51,agreed,agreed,agreed,agreed,agreed,22,22,43,43,51,51,11,11,,22,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,9,1803,,18,3,11,43,28,agreed,agreed,agreed,agreed,agreed,12,12,43,43,28,28,3,3,,12,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,10,1810,,18,63,20,43,47,agreed,agreed,agreed,agreed,agreed,20,20,43,43,47,47,63,63,,20,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,11,2002,,20,21,7,43,16,agreed,agreed,agreed,agreed,by_pct,2,7,43,43,16,16,21,21,,7,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,12,2012,,20,69,15,43,35,agreed,agreed,agreed,agreed,agreed,15,15,43,43,35,35,69,69,,15,43
+5-15,FEA,F,eddy current bolt hole,automatic,104,13,2015,2615|2015,20,17,1,1,100,adjudicated,agreed,adjudicated,adjudicated,adjudicated,1,1,1,1,100,100,17,17,,1,1
+5-15,FEA,F,eddy current bolt hole,automatic,104,14,2203,,22,128,36,43,84,agreed,agreed,agreed,agreed,agreed,36,36,43,43,84,84,128,128,,36,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,1,0102,0102|0202,01,0,2,43,5,adjudicated,agreed,adjudicated,adjudicated,adjudicated,2,2,43,43,5,5,0,0,,2,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,2,0103,0103|02?7,01,0,2,43,5,adjudicated,agreed,adjudicated,adjudicated,adjudicated,3,3,43,43,5,5,0,0,,2,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,3,0203,,02,6,6,43,14,agreed,agreed,agreed,agreed,agreed,6,6,43,43,14,14,6,6,,6,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,4,0207,,02,0,2,43,5,agreed,agreed,agreed,agreed,agreed,2,2,43,43,5,5,0,0,,2,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,5,0311,0211|0311,03,24,8,43,19,adjudicated,adjudicated,adjudicated,adjudicated,adjudicated,8,8,43,43,19,19,26,24,,8,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,6,0312,0212|0312,03,8,5,43,12,adjudicated,agreed,adjudicated,adjudicated,adjudicated,5,5,,43,12,12,8,8,,5,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,7,0313,0213|0313,03,14,7,43,16,adjudicated,agreed,adjudicated,adjudicated,adjudicated,3,7,43,43,16,16,14,14,,7,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,8,0502,,05,1,1,26,4,agreed,agreed,adjudicated,adjudicated,adjudicated,1,1,22,22,4,4,1,1,,1,26
+5-16,FUT,F,ultrasonic shear wave,manual,105,9,0505,,05,1,3,43,7,agreed,agreed,adjudicated,adjudicated,adjudicated,1,1,43,43,7,7,1,1,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,10,1001,,10,9,5,42,12,agreed,agreed,agreed,agreed,agreed,5,5,42,42,12,12,9,9,,5,42
+5-16,FUT,F,ultrasonic shear wave,manual,105,11,1027,,10,6,2,43,5,agreed,agreed,adjudicated,adjudicated,adjudicated,3,3,43,43,5,5,6,6,,2,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,12,1102,,11,2,3,43,7,agreed,agreed,agreed,agreed,from_pct,,,43,43,7,7,2,2,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,13,1107,1107|1115,11,2,3,43,7,id_minor,agreed,agreed,single_ok,from_pct,,,,43,7,7,2,2,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,14,1118,,11,4,2,43,5,agreed,agreed,adjudicated,adjudicated,adjudicated,3,3,40,43,5,5,4,4,,2,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,15,1207,,12,,1,40,3,agreed,blank,agreed,by_pct,agreed,1,1,40,43,3,3,,,,1,40
+5-16,FUT,F,ultrasonic shear wave,manual,105,16,????,,,1,4,43,9,agreed,agreed,agreed,single_ok,by_pct,,4,,43,9,9,1,1,,4,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,17,????,,,2,0,43,0,agreed,agreed,agreed,agreed,agreed,0,0,43,43,0,0,2,2,,0,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,18,????,,,23,3,43,7,agreed,agreed,agreed,agreed,by_pct,3,,43,43,7,7,23,23,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,105,19,????,,,2,4,43,9,agreed,agreed,agreed,agreed,agreed,4,4,43,43,9,9,2,2,,4,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,1,1611,,16,45,16,43,37,agreed,agreed,agreed,single_ok,by_pct,,16,,43,37,37,45,45,,16,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,2,1644,1644|1614,16,2,3,43,7,id_minor,agreed,agreed,single_ok,by_pct,,3,,43,7,7,2,2,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,3,1645,1645|1615,16,13,10,43,23,id_minor,agreed,adjudicated,adjudicated,adjudicated,10,10,,43,23,25,13,13,,10,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,4,16E2U,16E2U|16E24,16,1,3,43,7,id_minor,agreed,agreed,imputed,agreed,3,3,45,45,7,7,1,1,,3,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,5,1802,,18,5,3,42,7,agreed,agreed,adjudicated,adjudicated,adjudicated,1,1,,,7,7,5,5,,3,42
+5-16,FUT,F,ultrasonic shear wave,manual,106,6,1808,,18,9,0,43,0,agreed,agreed,agreed,single_ok,agreed,0,0,43,,0,0,9,9,,0,43
+5-16,FUT,F,ultrasonic shear wave,manual,106,7,1812,1812|1819,18,54,6,43,14,id_minor,agreed,agreed,single_ok,agreed,6,6,43,,14,14,54,54,,6,43

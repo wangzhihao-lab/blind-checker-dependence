@@ -1,0 +1,17 @@
+figure,sample,method,operation,berens_code,caption,pdf_pages,teardown_figure
+5-1,A,eddy current surface scan,manual,AET,"SAMPLE A, EDDY CURRENT SURFACE SCANS",58-62,7-5
+5-2,A,ultrasonic shear wave,manual,AUT,"SAMPLE A, ULTRASONIC SHEAR WAVE SCANS",63-67,7-5
+5-3,A,ultrasonic shear wave,semi-automatic,AUA,"SAMPLE A, SEMI-AUTOMATIC ULTRASONIC SHEAR WAVE SCANS",68-68,7-5
+5-4,B,eddy current surface scan (specimens below),manual,BET,"SAMPLE B, EDDY CURRENT SURFACE SCANS, SPECIMENS BELOW",69-74,7-6
+5-5,B,eddy current surface scan (specimens overhead),manual,BEO,"SAMPLE B, EDDY CURRENT SURFACE SPECIMENS OVERHEAD",75-75,7-6
+5-6,B,radiographic,manual,BRT,"SAMPLE B, RADIOGRAPHIC NDI",76-79,7-6
+5-7,C,ultrasonic shear wave,manual,CUT,"SAMPLE C, ULTRASONIC SHEAR WAVE SCANS",80-81,7-12
+5-8,C,penetrant,manual,CPT,"SAMPLE C, PENETRANT NDI",82-85,7-12
+5-9,D,ultrasonic shear wave,manual,,"SAMPLE D, ULTRASONIC SHEAR WAVE SCANS",86-88,
+5-10,D,eddy current bolt hole,manual,,"SAMPLE D, MANUAL EDDY CURRENT BOLT HOLE SCANS",89-92,
+5-11,D,eddy current bolt hole,unspecified,,"SAMPLE D, EDDY CURRENT BOLT HOLE SCANS",93-93,
+5-12,E,eddy current bolt hole,manual,EEH,"SAMPLE E, MANUAL EDDY CURRENT BOLT HOLE SCANS",94-98,7-7
+5-13,E,eddy current bolt hole,automatic,EEA,"SAMPLE E, AUTOMATIC EDDY CURRENT BOLT HOLE SCANS",99-99,7-7
+5-14,F,eddy current bolt hole,manual,FEH,"SAMPLE F, MANUAL EDDY CURRENT BOLT HOLE SCANS",100-103,7-8
+5-15,F,eddy current bolt hole,automatic,FEA,"SAMPLE F, AUTOMATIC EDDY CURRENT BOLT HOLE SCANS",104-104,7-8
+5-16,F,ultrasonic shear wave,manual,FUT,"SAMPLE F, ULTRASONIC SHEAR WAVE SCANS",105-106,7-8

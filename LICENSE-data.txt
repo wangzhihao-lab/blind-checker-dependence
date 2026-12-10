@@ -1,0 +1,22 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Xiaoyan Tian, Min Yu, Naihan Han, Zhihao Wang
+
+The files in the data/ folder of this package (the tables we transcribed from
+public reports and the counts we copied from published papers) are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+You are free to share (copy and redistribute the material in any medium or
+format) and adapt (remix, transform, and build upon the material) for any
+purpose, even commercially, provided that you give appropriate credit, provide
+a link to the licence, and indicate if changes were made.
+
+The full legal code of the licence is at
+https://creativecommons.org/licenses/by/4.0/legalcode
+and a summary at
+https://creativecommons.org/licenses/by/4.0/
+
+When you use these files, please cite the paper named in README.md and the
+original reports and papers from which the numbers were transcribed or copied
+(listed in README.md, Section 1). This licence does not cover the third-party
+data sets listed in README.md, Section 4, which are not included here.

@@ -1,0 +1,10 @@
+source,table,page,domain,error_mode,pairing,n_pairs,first_err,second_err,both_err,note
+Erland 1989,Appendix Table 1,2226,penetrant inspection (2 inspectors),missed crack,different,41,15,11,8,"A missed 15, B missed 11, both missed 8; read from page image and text layer"
+Monson 2023,Table 2,1725,firearms bullets,false elimination (matching sets),same,947,33,28,13,"pairs with an Unsuitable determination excluded, as in the source"
+Monson 2023,Table 2,1725,firearms cartridge cases,false elimination (matching sets),same,913,13,13,5,
+Monson 2023,Table 2,1725,firearms bullets,false identification (nonmatching sets),same,1812,19,9,2,
+Monson 2023,Table 2,1725,firearms cartridge cases,false identification (nonmatching sets),same,1886,13,16,2,
+Monson 2023,Table 4,1728,firearms bullets,false elimination (matching sets),different,934,41,33,3,
+Monson 2023,Table 4,1728,firearms cartridge cases,false elimination (matching sets),different,935,25,14,2,
+Monson 2023,Table 4,1728,firearms bullets,false identification (nonmatching sets),different,1844,19,9,0,
+Monson 2023,Table 4,1728,firearms cartridge cases,false identification (nonmatching sets),different,1860,26,5,0,

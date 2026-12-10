@@ -1,0 +1,55 @@
+source,item,value,where,note
+Kawado 2003,n_fields,104720,"full text, Controlled Clinical Trials 24:560-569, Table 1 (p. 565) and p. 564",checked against the full text: 560 case report forms x 187 fields
+Kawado 2003,n_errors_single,358,"full text, Controlled Clinical Trials 24:560-569, Table 1 (p. 565)","checked against the full text: 358 fields with first-entry errors; counted as first-entry errors found by at least one of the four verification methods (two double-entry, two read-aloud) (table note and last line of p. 563: 'We assume that all errors can be revealed through four verification methods'), so a lower bound"
+Kawado 2003,detect_other,0.883,"full text, Controlled Clinical Trials 24:560-569, Table 2 (p. 565)","checked against the full text: re-entered by the other operator, 316/358 fields entered correctly (the paper counts a correct re-entry as detected, p. 564)"
+Kawado 2003,detect_same,0.690,"full text, Controlled Clinical Trials 24:560-569, Table 2 (p. 565)","checked against the full text: re-entered by the same operator, 247/358 fields entered correctly"
+Kawado 2003,n_correct_other,316,"full text, Controlled Clinical Trials 24:560-569, Table 2 (p. 565)",checked against the full text: number of first-entry error fields entered correctly when re-entered by the other operator
+Kawado 2003,n_correct_same,247,"full text, Controlled Clinical Trials 24:560-569, Table 2 (p. 565)",checked against the full text: number of first-entry error fields entered correctly when re-entered by the same operator
+Kawado 2003,n_forms,560,"full text, Controlled Clinical Trials 24:560-569, p. 562","checked against the full text: 560 case report forms, randomly split into two groups of 280; each of the two operators made the first entry of one group"
+Kawado 2003,n_fields_per_form,187,"full text, Controlled Clinical Trials 24:560-569, Table 1 (p. 565)",checked against the full text
+Kawado 2003,n_operators,2,"full text, Controlled Clinical Trials 24:560-569, p. 562",checked against the full text: only two operators; 'the other operator' is the other one of the two
+Harris & French 1980,n_positions,28271,"Table J, p. 16 (PDF p. 23)","condition-code positions coded by the three original coders; Table G, p. 15: AAA 25,521 + AAB 2,556 + ABC/ABX 194 = 28,271"
+Harris & French 1980,p_production,0.0427,"Table F, p. 12 (PDF p. 19); text p. 13 (PDF p. 20)","true production coding error rate (condition codes), measured by the independent expert coder 7 and adjusted for her errors"
+Harris & French 1980,n_errors_production,1180,p. 13 (PDF p. 20),"'The true error rate of 4.27 percent is based on 1,180 errors made by the production coder'"
+Harris & French 1980,dep_missed,369,p. 13 (PDF p. 20),dependent verifier (coder 5) 'missed the remaining 369 (31.27 percent)'
+Harris & French 1980,dep_missed_share,0.3127,p. 13 (PDF p. 20),printed percentage of the 1180 errors missed by the dependent verifier
+Harris & French 1980,n_aab,2556,"Table G, p. 15 (PDF p. 22); Table H total row, p. 16; Appendix Table III, p. 37 (PDF p. 44)","majority-rule cases (AAB, AAX, XXB)"
+Harris & French 1980,aab_expert_minority_only,0.1757,"Table H total row, p. 16 (PDF p. 23); Appendix Table III, p. 37 (PDF p. 44)",share of AAB cases where coder 7 agreed with the minority coder only (B only); Table G's percentage columns are not legible in the text layer
+Harris & French 1980,n_same_wrong_good0,123,"Table K, p. 17 (PDF p. 24)","row '0 poor, 3 good': coder 7 agreed with minority coder only"
+Harris & French 1980,n_same_wrong_good1,172,"Table K, p. 17 (PDF p. 24)","row '1 poor, 2 good'"
+Harris & French 1980,n_same_wrong_good2,154,"Table K, p. 17 (PDF p. 24)","row '2 poor, 1 good'"
+Harris & French 1980,uc_n_records,8973,"Appendix Table III, p. 37 (PDF p. 44); in-text Table W, p. 28 (PDF p. 35)","death certificates in the sample: AAA 8,488 + AAB 455 + ABC/ABX 30"
+Harris & French 1980,uc_p,0.0221,"p. 5 (PDF p. 12); appendix table of error rates, p. 36 (PDF p. 43)","production coder error rate, underlying cause, each-cause level"
+Harris & French 1980,uc_n_aab,455,"Appendix Table III, p. 37 (PDF p. 44); in-text Table W, p. 28 (PDF p. 35)",underlying-cause majority-rule records
+Harris & French 1980,uc_aab_expert_minority_only,0.1648,"Appendix Table III, p. 37 (PDF p. 44)","coder 7 agreed with B only, underlying cause, each-cause level (in-text Table W, p. 28, prints it garbled in the text layer)"
+Groth 2018,n_toe,2155,"Section 2.2, PDF p. 3",training objective elements (TOEs) in SACADA as of July 2017
+Groth 2018,n_crew_toe,26153,"Section 2.2, PDF p. 3",crew-TOE data points (sum over TOEs of the crews that attempted each)
+Groth 2018,n_unsat,209,"Section 2.2, PDF p. 3",UNSAT scores among the crew-TOEs
+Groth 2018,n_toe_unsat,149,"Section 2.2, PDF p. 3",TOEs with one or more crews rated UNSAT
+Groth 2018,n_satdelta,261,"Section 2.2, PDF p. 3",SAT-delta scores (recorded only; not used in the text)
+Groth 2018,n_toe_satdelta,219,"Section 2.2, PDF p. 3",TOEs with one or more SAT-delta ratings (recorded only)
+Groth 2018,mean_crews_text,12,"Section 2.2, PDF p. 3","'on average each TOE was performed by 12 crews' (the computation uses 26,153 / 2,155)"
+HRA empirical study (OSTI 1326362),SGTR HFE 5B1 n_obs,7,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",International HRA Empirical Study
+HRA empirical study (OSTI 1326362),SGTR HFE 5B1 failures,7,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 1B n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 1B failures,7,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 3B n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 3B failures,2,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 3A n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 3A failures,1,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 1A n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 1A failures,1,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 2A n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 2A failures,1,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 2B n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 2B failures,0,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 5B2 n_obs,7,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 5B2 failures,0,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 4A n_obs,14,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),SGTR HFE 4A failures,0,"RESS 191 (2019) 106510, Table 1a, p. 2; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),LOFW HFE 1B n_obs,10,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",only 10 of 14 crews analysed (table footnote); joint HFEs 1A1 and 1B1 not taken
+HRA empirical study (OSTI 1326362),LOFW HFE 1B failures,7,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),LOFW HFE 2B n_obs,7,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),LOFW HFE 2B failures,0,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),LOFW HFE 1A n_obs,10,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",
+HRA empirical study (OSTI 1326362),LOFW HFE 1A failures,0,"RESS 191 (2019) 106510, Table 1b, p. 3; same counts in the author manuscript OSTI 1326362, p. 35",

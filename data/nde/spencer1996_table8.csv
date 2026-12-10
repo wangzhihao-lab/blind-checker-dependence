@@ -1,0 +1,65 @@
+flaw,section,flaw_type,approx_length_in,length_note,Ins1,Ins2,Ins3,Ins4,Ins5,Ins6,Ins7,Ins8,Ins9,Ins10,Ins11,Ins12,total_detects_reported,n_inspected_reported
+1,directed (5.2.5.1),crack,1.0,,1,1,0,1,1,1,1,1,1,0,1,1,10,12
+2,directed (5.2.5.1),crack,8 to 11,# crack not visible for total length,1,1,0,1,1,0,0,0,0,0,0,1,5,12
+3,apparent (5.2.5.2),crack,4.5,,1,1,1,1,1,1,1,1,1,1,1,1,12,12
+4,apparent (5.2.5.2),crack,0.7,,0,1,0,1,0,1,0,0,0,0,0,0,3,12
+5,apparent (5.2.5.2),crack,,length blank in table,0,0,0,1,1,0,1,0,1,0,0,0,4,12
+6,apparent (5.2.5.2),crack,0.7,,1,1,1,1,0,0,1,1,0,1,1,1,9,12
+7,apparent (5.2.5.2),crack,1.5,,1,1,0,1,1,1,1,0,0,1,0,0,7,12
+8,apparent (5.2.5.2),crack,1.3,,0,1,1,1,1,0,1,1,1,1,1,1,10,12
+9,apparent (5.2.5.2),crack,1.5,,0,1,0,1,1,0,1,1,1,1,1,1,9,12
+10,apparent (5.2.5.2),crack,1,,1,1,0,1,1,1,1,0,0,1,0,1,8,12
+11,apparent (5.2.5.2),crack,.3,,1,1,1,1,1,0,1,0,0,1,1,1,9,12
+12,apparent (5.2.5.2),crack,.3,,1,1,1,1,1,0,1,0,0,1,1,1,9,12
+13,apparent (5.2.5.2),crack,0.8,,1,1,1,1,1,1,1,1,0,1,1,1,11,12
+14,apparent (5.2.5.2),crack,0.9,,1,1,1,1,1,1,1,1,0,1,1,1,11,12
+15,apparent (5.2.5.2),popped rivet,,"length blank in table; popped rivet, not a crack (text p. 31)",,1,1,1,1,0,1,1,0,1,1,1,9,11
+16,other aircraft flaws (5.2.5.3),crack,3,,1,1,0,1,1,0,0,1,0,0,0,1,6,12
+17,other aircraft flaws (5.2.5.3),crack,3.3,,,0,1,1,1,1,1,0,0,0,0,0,5,11
+18,other aircraft flaws (5.2.5.3),crack,0.8,,,1,0,1,1,1,1,1,0,0,0,1,7,11
+19,other aircraft flaws (5.2.5.3),crack,1.5,,,0,1,0,1,0,1,0,0,0,0,0,3,11
+20,other aircraft flaws (5.2.5.3),crack,0.2,,,1,0,1,0,0,0,0,0,0,0,1,3,11
+21,other aircraft flaws (5.2.5.3),crack,1.2,,,0,1,0,0,0,1,0,0,1,0,1,4,11
+22,other aircraft flaws (5.2.5.3),crack,0.5,,,0,1,0,0,0,1,0,1,1,0,1,5,11
+23,other aircraft flaws (5.2.5.3),crack,0.5,,,0,0,0,0,0,0,0,0,0,0,1,1,11
+24,other aircraft flaws (5.2.5.3),crack,0.2,,,0,0,0,0,0,0,1,0,0,0,0,1,11
+25,other aircraft flaws (5.2.5.3),crack,0.5,,,0,0,0,0,1,0,0,0,0,0,0,1,11
+26,other aircraft flaws (5.2.5.3),crack,3.3,,,1,0,1,0,0,0,1,0,0,1,1,5,11
+27,other aircraft flaws (5.2.5.3),crack,0.3,,,0,0,1,0,0,0,0,0,0,0,0,1,11
+28,other aircraft flaws (5.2.5.3),crack,0.3,,,0,0,0,0,0,0,0,0,0,1,0,1,11
+29,other aircraft flaws (5.2.5.3),crack,2,,,1,1,1,1,0,0,1,0,1,0,0,6,11
+30,other aircraft flaws (5.2.5.3),crack,0.9,,0,0,1,0,0,0,0,0,0,0,0,0,1,12
+31,other aircraft flaws (5.2.5.3),crack,0.4,,0,0,1,0,0,0,0,0,0,1,1,1,4,12
+32,other aircraft flaws (5.2.5.3),crack,0.8,,0,0,0,0,0,0,0,0,0,0,0,1,1,12
+33,other aircraft flaws (5.2.5.3),crack,0.5,,,0,0,0,0,0,0,0,0,0,0,1,1,11
+34,other aircraft flaws (5.2.5.3),crack,0.5,,1,0,0,0,0,0,0,0,0,0,1,0,2,12
+35,other aircraft flaws (5.2.5.3),crack,0.5,,0,0,1,0,0,1,0,0,0,1,1,0,4,12
+36,other aircraft flaws (5.2.5.3),crack,0.3,,,0,1,0,0,1,1,0,0,1,1,0,5,11
+37,other aircraft flaws (5.2.5.3),crack,0.5,,,0,1,0,0,1,0,0,0,0,0,0,2,11
+38,other aircraft flaws (5.2.5.3),crack,0.3,,1,1,0,1,1,0,0,0,0,0,0,0,4,12
+39,other aircraft flaws (5.2.5.3),crack,2.5,,,1,0,0,1,0,0,0,0,0,0,1,3,11
+40,other aircraft flaws (5.2.5.3),crack,1.5,,1,1,0,0,1,0,1,0,0,0,0,1,5,12
+41,other aircraft flaws (5.2.5.3),crack,0.4,,1,1,0,1,1,0,0,0,0,1,0,0,5,12
+42,other aircraft flaws (5.2.5.3),crack,0.4,,0,1,0,0,0,0,0,0,0,1,0,0,2,12
+43,other aircraft flaws (5.2.5.3),crack,1,,0,0,0,1,0,0,0,0,0,0,0,1,2,12
+44,other aircraft flaws (5.2.5.3),crack,0.5,,1,0,0,0,0,0,0,0,0,0,0,0,1,12
+45,other aircraft flaws (5.2.5.3),crack,1.5,,,0,0,0,0,0,0,0,0,0,0,1,1,11
+46,other aircraft flaws (5.2.5.3),crack,0.3,,0,1,0,0,0,0,0,0,0,0,0,0,1,12
+47,other aircraft flaws (5.2.5.3),crack,1.6,,1,1,1,0,1,1,0,1,0,1,1,1,9,12
+48,other aircraft flaws (5.2.5.3),crack,0.3,,1,0,0,0,0,1,1,0,0,1,0,1,5,12
+49,other aircraft flaws (5.2.5.3),crack,1,,0,0,0,1,0,0,0,0,0,0,0,0,1,12
+50,other aircraft flaws (5.2.5.3),crack,0.7,,0,0,0,0,0,0,1,0,0,1,1,0,3,12
+51,other aircraft flaws (5.2.5.3),crack,0.6,,0,0,0,1,0,0,0,0,0,1,0,0,2,12
+52,other aircraft flaws (5.2.5.3),crack,0.3,,0,0,0,1,1,0,1,1,0,1,1,0,6,12
+53,other aircraft flaws (5.2.5.3),crack,0.8,,1,1,1,0,0,1,1,0,1,1,0,1,8,12
+54,other aircraft flaws (5.2.5.3),crack,0.2,,1,0,0,0,0,0,0,0,0,0,0,0,1,12
+55,other aircraft flaws (5.2.5.3),crack,0.7,,0,1,1,1,0,1,1,0,1,0,1,1,8,12
+56,other aircraft flaws (5.2.5.3),crack,0.2,,1,1,0,0,0,0,1,1,0,1,0,0,5,12
+57,other aircraft flaws (5.2.5.3),crack,1,,1,1,0,1,1,0,1,1,1,1,0,1,9,12
+58,other aircraft flaws (5.2.5.3),crack,0.5,,1,1,0,0,1,1,0,0,0,0,0,0,4,12
+59,other aircraft flaws (5.2.5.3),crack,,length blank in table,0,0,0,0,0,0,0,0,0,1,1,0,2,12
+60,other aircraft flaws (5.2.5.3),crack,0.5,,0,1,0,1,1,1,0,0,0,0,0,1,5,12
+61,other aircraft flaws (5.2.5.3),crack,0.8,,1,0,0,0,0,1,0,0,0,0,0,1,3,12
+62,other aircraft flaws (5.2.5.3),crack,1,,0,1,1,0,1,0,1,1,1,1,1,1,9,12
+63,other aircraft flaws (5.2.5.3),crack,0.3,,0,1,0,0,1,1,0,1,0,1,0,0,5,12
+64,other aircraft flaws (5.2.5.3),crack,0.5,,0,0,0,0,0,1,0,0,0,1,0,0,2,12
