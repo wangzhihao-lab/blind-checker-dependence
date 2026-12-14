@@ -924,8 +924,8 @@ WE_ROWS: tuple[tuple[str, str, str], ...] = (
     ("low", "Low dependence", "1/20"),
     ("moderate", "Moderate dependence", "1/7"),
     ("high", "High dependence", "1/2"),
-    ("meas5", r"Measured, five miss pools of Section~\ref{sec:size}", ""),
-    ("cond", "Measured after conditioning on crack size", ""),
+    ("meas5", r"Mean coefficient, five miss pools of Section~\ref{sec:size}", ""),
+    ("cond", "Median coefficient, conditioned on crack size", ""),
     ("shared", "Shared distribution, EF 5 (2--10), no level", NA),
     ("modshared", r"Moderate dependence, $p$ drawn once from EF 5", "1/7"),
 )
@@ -1978,7 +1978,7 @@ def level_log(spike: Path) -> dict[tuple[str, str], tuple[str, int, int]]:
 def table8(pools: list[dict[str, object]], ck: Checker, spike: Path, r: Reader) -> tuple[str, int, int]:
     """THERP levels against the 29 pools (file ``tab8_levels``, Table 5), from level_score.csv (output of level_pools).
 
-    Both groups have an Intervals column; the counts of the false-alarm group (all 10 false-alarm pools carry a
+    Both groups have an Intervals column (header "Covers $\rho$"); the counts of the false-alarm group (all 10 false-alarm pools carry a
     two-way 95% interval in pools_summary.csv) are recounted from the lo, hi of pools_summary.csv.
     """
     miss = [d for d in pools if d["etype"] == "miss"]
@@ -1990,8 +1990,9 @@ def table8(pools: list[dict[str, object]], ck: Checker, spike: Path, r: Reader) 
              rf"\multicolumn{{3}}{{c}}{{Misses, error rate below 20\% ({len(lowp)} pools)}} & "
              rf"\multicolumn{{3}}{{c}}{{False alarms ({len(fa)} pools)}} \\"),
             r"\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}",
-            (r"Level & $\rho$ & Ratio & Within 1.25 & Intervals & Ratio & Within 1.25 & Intervals & Ratio & "
-             r"Within 1.25 & Intervals \\")]
+            # "In 0.8--1.25": ratio within [1/1.25, 1.25]; "Covers $\rho$": intervals that cover the level
+            (r"Level & $\rho$ & Ratio & In 0.8--1.25 & Covers $\rho$ & Ratio & In 0.8--1.25 & Covers $\rho$ & "
+             r"Ratio & In 0.8--1.25 & Covers $\rho$ \\")]
     fa_ps = [x for x in r.rows("pools") if x["error_type"] == "false_alarm"]
     if len(fa_ps) != len(fa) or {show(x["pool"]) for x in fa_ps} != {show(str(d["pool"])) for d in fa}:
         ck.problem(f"T8: false-alarm pools of pools_summary.csv ({len(fa_ps)}) differ from level_score.csv ({len(fa)})")

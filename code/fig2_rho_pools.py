@@ -38,11 +38,21 @@ and against ``--nde nde_r1.csv`` for the 21 inspection pools and the visual p re
 Spencer's Table 8; the script stops on a difference. The forensic and dermoscopy rates have no second file
 with the same (item-equal-weight) definition: ``results_r1.csv`` holds the pooled rate. The labels of ``Row`` (read by ``r1_pools_summary.py``) carry no rate.
 
-The figure height grows with the number of rows (fixed inches per row, fixed margins); the left
-margin follows the longest row label; the legend sits below the axis in several columns.
+The five miss pools with error rates below 20% (forensic and skin lesions) lie on a light neutral band
+across the labels and the plot; right below them, on the band, a summary row "Mean of these five pools"
+draws their mean rho as a dark grey diamond spanning its 95% interval, with the mean printed beside it.
+Mean and interval are read from ``--pooled level_pooled.csv`` (set ``miss_lowp5``, level ``-``, stat
+``mean_rho``, columns est/lo/hi: the row behind ``pooled.lowp.mean*`` of ``numbers_map.py``); the script
+checks that the five pools are exactly the miss pools below 20%, that their rho equal the per-pool rows
+of that file and average to its mean, and that the three values print as 0.13, 0.09 and 0.18. The
+THERP line of the moderate level is a little darker and thicker than the others.
+
+The figure height grows with the number of rows (fixed inches per row, fixed margins; the summary row
+counts as one); the left margin follows the longest row label; the legend sits below the axis in
+several columns. Width 7 in (504 pt); height 5.43 in (391.2 pt) with the summary row.
 
 Run (from ``spike/``):
-  /bin/bash -c 'uv run --no-project --python cpython-3.12-macos-aarch64-none --with numpy==2.5.4 --with matplotlib python -I fig2_rho_pools.py --twoway twoway_r1.csv --ndetwoway nde_twoway_r1.csv --review review_updates.csv --spencer ../data/nde/spencer1996_table8.csv --derm derm_r1.csv --pools pools_summary.csv --nde nde_r1.csv --out ../figs/fig2_rho_pools'
+  /bin/bash -c 'uv run --no-project --python cpython-3.12-macos-aarch64-none --with numpy==2.5.4 --with matplotlib python -I fig2_rho_pools.py --twoway twoway_r1.csv --ndetwoway nde_twoway_r1.csv --review review_updates.csv --spencer ../data/nde/spencer1996_table8.csv --derm derm_r1.csv --pools pools_summary.csv --nde nde_r1.csv --pooled level_pooled.csv --out ../figs/fig2_rho_pools'
 """
 from __future__ import annotations
 
@@ -65,6 +75,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import matplotlib.transforms
 from matplotlib.lines import Line2D
+from matplotlib.patches import Polygon, Rectangle
 
 LOG = logging.getLogger(__name__)
 
@@ -89,6 +100,19 @@ EDGE_DARK = "#333333"  # marker edge for the two light palette colours
 
 # THERP dependence levels (conditional-probability formula c = p + rho (1 - p))
 THERP_LEVELS: list[tuple[float, str]] = [(0.0, "zero"), (0.05, "low"), (1.0 / 7.0, "moderate"), (0.5, "high")]
+LEVEL_LINE = ("#b0b0b0", 0.6)        # colour and width of the THERP level lines
+MODERATE_LINE = ("#949494", 0.85)    # the moderate level, a little darker and thicker
+
+# the miss pools with error rates below LOW_P get a light band and a summary row (the mean of their rho, with the
+# 95% interval of level_pooled.csv, set miss_lowp5: the numbers of pooled.lowp.mean* in numbers_map.py)
+LOW_P = 0.20
+LOW_P_DOMAINS = ("forensic", "skin lesions")   # where these pools must come from (checked)
+LOW_P_SET = "miss_lowp5"
+LOW_P_SHOWN = ("0.13", "0.09", "0.18")         # mean, lower, upper as the text prints them (checked, not drawn)
+SUMMARY_LABEL = "Mean of these five pools"
+BAND_FACE = "#ECEFF3"                          # one step darker than the panel boxes of Figure 1 (#F4F6F8), for print
+SUMMARY_GREY = "#4D4D4D"
+SUMMARY_HALF_H = 0.32                          # half-height of the summary diamond, in rows
 
 # forensic cells: (dataset, mode) -> label
 FORENSIC_CELLS: dict[tuple[str, str], str] = {
@@ -501,7 +525,54 @@ BLOCK_GAP = 1.55          # data units before a block title (the first block: 1.
 DOMAIN_GAP = 0.45         # extra data units between two domains inside a block
 
 
-def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, float] | None = None) -> None:
+def low_p_summary(blocks: list[tuple[str, list[list[Row]]]], rates: dict[str, float],
+                  pooled: Path) -> tuple[frozenset[str], tuple[float, float, float]]:
+    """The miss pools with error rates below LOW_P and the mean of their rho with its 95% interval.
+
+    The mean and the interval are the row ``set == miss_lowp5, level == -, stat == mean_rho`` of
+    ``level_pooled.csv`` (columns est, lo, hi), the row that ``pooled.lowp.mean``, ``.lo`` and ``.hi`` of
+    ``numbers_map.py`` read.
+
+    Args:
+        blocks: Output of ``build_blocks``.
+        rates: Output of ``pool_rates``.
+        pooled: ``level_pooled.csv``.
+
+    Returns:
+        (keys of the low-rate miss pools, (mean, lower, upper)).
+
+    Raises:
+        ValueError: if the low-rate miss pools are not the forensic and skin-lesion groups at the top of the miss
+            block, if their rho differ from the per-pool rows of ``level_pooled.csv`` or do not average to its mean,
+            or if the mean and interval do not round to LOW_P_SHOWN.
+    """
+    groups = next(g for title, g in blocks if title.startswith(dict(BLOCKS)[MISS]))
+    low = [r for g in groups for r in g if rates[r.key] < LOW_P]
+    top = [r for g in groups[:len(LOW_P_DOMAINS)] for r in g]
+    if [r.key for r in low] != [r.key for r in top] or {r.domain for r in low} != set(LOW_P_DOMAINS):
+        raise ValueError(f"miss pools below {LOW_P:.0%}: {[r.label for r in low]}; expected the groups {LOW_P_DOMAINS}")
+    tab = read_csv(pooled)
+    hit = [x for x in tab if x["set"] == LOW_P_SET and x["level"] == "-" and x["stat"] == "mean_rho"]
+    if len(hit) != 1:
+        raise ValueError(f"{pooled}: {len(hit)} rows for {LOW_P_SET}/-/mean_rho")
+    mean, lo, hi = (_f(hit[0][c]) for c in ("est", "lo", "hi"))
+    per_pool = sorted(_f(x["est"]) for x in tab
+                      if x["level"] == "-" and x["stat"] == "rho" and not x["set"].startswith(LOW_P_SET))
+    mine = sorted(r.centre for r in low)
+    if len(per_pool) != len(mine) or max(abs(a - b) for a, b in zip(per_pool, mine)) > 1e-6:
+        raise ValueError(f"{pooled}: per-pool rho {per_pool} differ from the figure rows {mine}")
+    if abs(sum(mine) / len(mine) - mean) > 1e-6:
+        raise ValueError(f"{pooled}: mean_rho {mean} is not the mean of the five rho {mine}")
+    shown = tuple(f"{v:.2f}" for v in (mean, lo, hi))
+    if shown != LOW_P_SHOWN:
+        raise ValueError(f"{pooled}: mean and interval print as {shown}, expected {LOW_P_SHOWN}")
+    LOG.info("summary row: %d miss pools below %.0f%%; mean rho %.6f [%.6f, %.6f] from %s (%s/-/mean_rho)",
+             len(low), 100 * LOW_P, mean, lo, hi, pooled, LOW_P_SET)
+    return frozenset(r.key for r in low), (mean, lo, hi)
+
+
+def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, float] | None = None,
+         low_keys: frozenset[str] = frozenset(), summary: tuple[float, float, float] | None = None) -> None:
     """Draw and save the figure as PDF and SVG.
 
     Args:
@@ -509,14 +580,20 @@ def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, 
         out: Output path without suffix.
         rates: Row.key -> error rate (``pool_rates``); each row label then ends with `` (NN%)``.
             None draws the labels without rates.
+        low_keys: Pools drawn on a light band (the miss pools with error rates below LOW_P).
+        summary: (mean, lower, upper) drawn as a diamond on a row of its own right below the banded pools;
+            None leaves the row out.
     """
     plt.rcParams.update({**FONT, "svg.fonttype": "none", "pdf.fonttype": 42, "font.size": 7.5,
                          "axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6,
                          "xtick.major.size": 2.5, "ytick.major.size": 0})
 
     ticks: list[float] = []
+    labels: list[str] = []
     rows_at: list[tuple[float, Row]] = []
     headers: list[tuple[float, str]] = []
+    band: list[float] = []
+    summary_y: float | None = None
     y = 0.0
     for bi, (title, domains) in enumerate(blocks):
         y += 1.0 if bi == 0 else BLOCK_GAP
@@ -528,7 +605,17 @@ def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, 
             for r in rows:
                 y += 1.0
                 ticks.append(y)
+                labels.append(r.label if rates is None else f"{r.label} ({pct(rates[r.key])}%)")
                 rows_at.append((y, r))
+                if r.key in low_keys:
+                    band.append(y)
+            nxt = domains[di + 1] if di + 1 < len(domains) else []
+            if summary is not None and rows and all(r.key in low_keys for r in rows) \
+                    and not any(r.key in low_keys for r in nxt):
+                y += 1.0
+                summary_y = y
+                ticks.append(y)
+                labels.append(SUMMARY_LABEL)
     ymax = y + 0.8
     bottom_in = BOTTOM_IN + LEGEND_IN
     height = ymax * IN_PER_UNIT + TOP_IN + bottom_in
@@ -537,8 +624,15 @@ def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, 
 
     for yy, r in rows_at:
         _draw_row(ax, yy, r)
+    if summary is not None and summary_y is not None:
+        mean, lo, hi = summary
+        h = SUMMARY_HALF_H
+        ax.add_patch(Polygon([(lo, summary_y), (mean, summary_y - h), (hi, summary_y), (mean, summary_y + h)],
+                             closed=True, fc=SUMMARY_GREY, ec=SUMMARY_GREY, lw=0.5, zorder=3))
+        ax.text(hi + 0.012, summary_y, f"{mean:.2f}", ha="left", va="center", fontsize=7.5)
     for x, name in THERP_LEVELS:
-        ax.axvline(x, color="#b0b0b0", lw=0.6, zorder=0)
+        colour, width = MODERATE_LINE if name == "moderate" else LEVEL_LINE
+        ax.axvline(x, color=colour, lw=width, zorder=0)
         ax.text(x, 1.008, name, transform=ax.get_xaxis_transform(), ha="center", va="bottom", fontsize=7.5)
     ax.text(X_LIM[0], 1.008, "THERP level:", transform=ax.get_xaxis_transform(), ha="left", va="bottom",
             fontsize=7.5)
@@ -546,8 +640,7 @@ def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, 
     ax.set_xlim(*X_LIM)
     ax.set_ylim(ymax, 0.0)
     ax.set_yticks(ticks)
-    ax.set_yticklabels([r.label if rates is None else f"{r.label} ({pct(rates[r.key])}%)" for _, r in rows_at],
-                       fontsize=7.5)
+    ax.set_yticklabels(labels, fontsize=7.5)
     ax.tick_params(axis="y", pad=3)
     ax.set_xticks([-0.1, 0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6])
     ax.tick_params(axis="x", labelsize=7.5)
@@ -563,6 +656,11 @@ def draw(blocks: list[tuple[str, list[list[Row]]]], out: Path, rates: dict[str, 
     left = (1.05 * lab_w + 3 / 72 + 0.10) / FIG_W
     fig.subplots_adjust(left=left)
     head_tf = matplotlib.transforms.blended_transform_factory(fig.transFigure, ax.transData)
+    if band:  # light band behind the low-rate pools and their summary row, across the labels and the plot
+        y0, y1 = min(band) - 0.5, max(band + ([summary_y] if summary_y is not None else [])) + 0.5
+        x1 = ax.get_position().x1
+        ax.add_patch(Rectangle((0.003, y0), x1 - 0.003, y1 - y0, transform=head_tf, fc=BAND_FACE, ec="none",
+                               zorder=-1, clip_on=False))
     for yh, title in headers:
         ax.text(0.008, yh, title, transform=head_tf, ha="left", va="center", fontsize=8)
 
@@ -652,6 +750,8 @@ def main() -> None:
     ap.add_argument("--pools", type=Path, default=None,
                     help="pools_summary.csv; its column p, if present, is checked against the printed rates")
     ap.add_argument("--nde", type=Path, default=None, help="nde_r1.csv; checks the printed inspection rates")
+    ap.add_argument("--pooled", type=Path, required=True,
+                    help="level_pooled.csv; mean and 95%% interval of the summary row (set miss_lowp5)")
     ap.add_argument("--out", type=Path, required=True, help="output path without suffix")
     a = ap.parse_args()
 
@@ -664,7 +764,8 @@ def main() -> None:
             for r in rows:
                 LOG.info("%-28s | %-19s | %-52s est=%s rng=%s [%.4f, %.4f] %s", title, r.domain, r.label,
                          f"{r.est:.4f}" if r.est is not None else "-", r.rng, r.lo, r.hi, r.kind)
-    draw(blocks, a.out, rates)
+    low_keys, summary = low_p_summary(blocks, rates, a.pooled)
+    draw(blocks, a.out, rates, low_keys, summary)
 
 
 if __name__ == "__main__":

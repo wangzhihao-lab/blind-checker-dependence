@@ -1,22 +1,22 @@
 # MANIFEST
 
-58 files besides this one, 2,632,481 bytes in all, with the SHA-256 of each file.
+59 files besides this one, 2,702,532 bytes in all, with the SHA-256 of each file.
 
 | File | Bytes | SHA-256 |
 |---|---:|---|
 | `LICENSE-code.txt` | 1,170 | `b0c2d1d6b661813a20cff996fb842ca980ff6795ecf7550ee0e1455d1c424f48` |
 | `LICENSE-data.txt` | 1,094 | `9c74ef5db736734d23a82782b697d0857a87cbfdf9f0fc680db1e57335e666f5` |
-| `README.md` | 26,817 | `88352c4b4f00bc0573c5d3194726c1e9cfdee4bd5f132e9d9a9ba91dbadd6cfc` |
-| `code/fig1_overview.py` | 23,424 | `226054833201c06c5247ca617f69fc7152b39d60f40a3d9d986de2a0f34629b0` |
-| `code/fig2_rho_pools.py` | 30,142 | `e590c629819deb274720946cea01a3c4941679795d07e8006c07e123ebe5a0d6` |
-| `code/fig3_item_person.py` | 26,605 | `2234ef1039f82ecc8541437c40fd0e8f848205be55a175d92624899a006e4e2a` |
-| `code/fig4_size.py` | 14,769 | `71a79259a45c641f1cb5e2ac2180dba56be6c96dd284325abe42330603c92d5c` |
-| `code/fig5_checks.py` | 28,079 | `0b07968ba6d62f1537b49e50615101339b37d42f4f59e8f695ee78f1658cd6c7` |
-| `code/fig6_rho_vs_p.py` | 44,865 | `68527a11d7f6f4121fc15c38e2b184de484885492f6847da078cb51a65af2cea` |
-| `code/fig7_contrasts.py` | 23,394 | `cf6f6228e46ddd57f5ae70aadd3933c3edc818d2f4daf8eb167e19239958cae4` |
-| `code/fig_item_rates.py` | 16,026 | `e0f65beb8cf8de35e39f41d0971e5fb8e514c5fb604cd82f3a1fe52ce6b961c1` |
-| `code/make_tables.py` | 151,802 | `455ea8bacc4b4b5ff0b208ab7ce46519fc7c7ed19dd2d32c560300f17b8cda21` |
-| `code/numbers_map.py` | 117,786 | `4fe9e5e149c76f3b4db6faf5369a59de2e24a63f63452082d58037843cba9639` |
+| `README.md` | 27,381 | `032928295f77d0081a5661c043b6902bc0dac622cb2bc5f045628337bceeeec7` |
+| `code/fig1_overview.py` | 32,985 | `970a432cbdce502e61a2f61406498d6f6ee9ac411aebf425c9972aafb14fc11b` |
+| `code/fig2_rho_pools.py` | 36,725 | `af532feb97951a2a82fccc38f9dcd6285b7f400f622bff2f4125d6e94d33ec46` |
+| `code/fig3_item_person.py` | 34,758 | `f89b006dc647e051a519d151a5f0cebb3dc8e44f756976f9c486386ec683b2df` |
+| `code/fig4_size.py` | 27,147 | `769ca3cce5b1832439b9060b519457775985da4eafa46ca5a7d1e216ff01bab5` |
+| `code/fig5_checks.py` | 38,580 | `26d064e8bf6e3e1cb28a476b5b190db6c7331d4d02dc0bed27a33df8ca204822` |
+| `code/fig6_rho_vs_p.py` | 49,410 | `e28b7d4de92f7c439d0e31de80df7e3b5200bc72c2efa764d77d0fd97146137b` |
+| `code/fig7_contrasts.py` | 32,567 | `005fa334b1a2ba4bd2be8954ad6cad4a4ac220102275ea6c4499bff02d126e6a` |
+| `code/fig_item_rates.py` | 16,672 | `00ba2c9a1ab658de937d7b6413044274951e93b83df48805c8b578df8fab5a14` |
+| `code/make_tables.py` | 151,961 | `40c601ee1cbc3d7aaecb5fd66c6584c136ad75ab0ecb80d9c2228aa67e97c57c` |
+| `code/numbers_map.py` | 119,527 | `f335d65fd9116c6affbfee6608676a3693e9281337d0f2b1af0350cb7cc606a6` |
 | `code/r1_chain_twoway.py` | 14,464 | `a3ec23984074d2c5d84536c8703033b35b1be814440bb80c5c534bf39d91ce10` |
 | `code/r1_coppe_check.py` | 4,235 | `c867178245e331b1115ad5605d0453141f6a62cbcd92c3f0e247c98e6688d526` |
 | `code/r1_cover_extra.py` | 11,802 | `e63646b951286158f2e25a772f4ed818d8171411bdf12db416cc4bd94b91b58c` |
@@ -45,6 +45,7 @@
 | `code/r1_published_lowp.py` | 18,966 | `30cbd827e25b37974ccc249ec2d447b9084e4da01772f2f878436f4c964c52b5` |
 | `code/r1_review_updates.py` | 33,618 | `07ceacba7368cd01c0798b928e2538c7e136aa06c552d1ddde2627445315f4ad` |
 | `code/r1_sacada.py` | 10,207 | `13dbc13929a076eb4a9f76b86ec55ddf245a9736df8d2d0d398fe9a553994f68` |
+| `code/r1_sacada_single.py` | 6,047 | `09ba5c79ff9c7f3db58aa4290d4b3da0cdcefc2290c9c26ab1aa3d0c6ca4040d` |
 | `code/r1_selfcheck.py` | 17,393 | `5d792fc90bd4a4492d2b953abdd26b08cac5af6d191f4608c29bf2144fc527d7` |
 | `code/r1_sens5.py` | 40,867 | `6c4fb4b92fe9a5de3da5209057aac72ade776fb1de142a0830d19c605f09b0b1` |
 | `code/r1_strata.py` | 8,530 | `8f20406c7f2fe03e9f35fc8d044c504baecc14b45ce75bf5636200c0309e25c3` |

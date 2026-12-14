@@ -1519,6 +1519,16 @@ def _register_checks(src: Sources, pools: Pools, add: Callable[..., None],
 
     add("cross.a.r", NDEPAIRS, f"r AETxAUT (phi over the geometric mean of the two rho), {xh}", lambda: cross_r("AETxAUT"))
     add("cross.b.r.et", NDEPAIRS, f"r BETxBRT, {xh}", lambda: cross_r("BETxBRT"))
+    # a different inspector using eddy current misses a crack that a radiographic inspector missed (Section 5);
+    # compared in the text with pool.brt.ctwo (a second radiographic inspector)
+    add("cross.b.rtet.cond", NDEPAIRS, f"P(eddy current misses | radiography missed) = P1|2 of BETxBRT, {xh}, "
+        "printed as a percentage",
+        lambda: src.pick(NDEPAIRS, "est", {"analysis": "cross_excl", "dataset": "BETxBRT", "stat": "P1|2"}),
+        percent=True)
+    add("cross.b.rteo.cond", NDEPAIRS, f"P(the other eddy current scan misses | radiography missed) = P1|2 of BEOxBRT, "
+        f"{xh}, printed as a percentage",
+        lambda: src.pick(NDEPAIRS, "est", {"analysis": "cross_excl", "dataset": "BEOxBRT", "stat": "P1|2"}),
+        percent=True)
 
     def cross_stat(analysis: str, stat: str) -> dict[str, float]:
         out = {r["dataset"]: float(r["est"]) for r in src.rows(NDEPAIRS)
@@ -1697,6 +1707,17 @@ def _register_sacada(src: Sources, pools: Pools, add: Callable[..., None]) -> No
     add("sacada.all.zero.under", SAC, "all five functions: c2 / p, the factor by which zero dependence understates c2 "
         "at least", lambda: sv("all", "c2") / sv("all", "p"))
     add("sacada.all.rows.n12to16", SAC, "context rows with 12 to 16 performances", lambda: sn("all", "rows_n12to16"))
+    # contexts with 12-16 performances (one element each), r1_sacada_single.py; not affected by pairs of one crew on
+    # two elements, so their coefficient is the element-level one (Supplementary Section S8)
+    SAC1 = "spike/sacada_single.csv"
+    for stat in ("n_rows", "N", "K"):
+        add(f"sacada.single.{stat.replace('_', '')}", SAC1, f"contexts with 12-16 performances: {stat}",
+            lambda s=stat: src.pick(SAC1, "est", {"set": "single", "weights": "-", "stat": s}))
+    add("sacada.single.p", SAC1, "contexts with 12-16 performances: trial-weighted p, as a percentage",
+        lambda: src.pick(SAC1, "est", {"set": "single", "weights": "trial", "stat": "p"}), percent=True)
+    for side, col in (("", "est"), (".lo", "lo"), (".hi", "hi")):
+        add(f"sacada.single.rho{side}", SAC1, f"contexts with 12-16 performances: rho, {col} (resampling contexts)",
+            lambda c=col: src.pick(SAC1, c, {"set": "single", "weights": "trial", "stat": "rho"}))
     for fn in ("deciding", "diagnosing", "alarms", "indications", "actions"):
         add(f"sacada.{fn}.rho", SAC, f"{fn}: lower bound on rho", lambda f=fn: sv(f, "rho"))
     kappas = [pools._tw(code, "c2") / pools.p(code) for code in FORENSIC_MISS]

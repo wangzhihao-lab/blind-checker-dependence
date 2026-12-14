@@ -2,8 +2,23 @@
 
 ``--panel a`` (default) draws panel (a) below as ``figs/fig7_contrasts`` (Figure 6), ``--panel b`` panel (b) as
 Supplementary Figure S3 (``figs/figS3_sameperson``) and ``--panel c`` panel (c), two methods on the same flaws, as
-Supplementary Figure S2 (``figs/figS2_cross``), with the method codes ET, UT, RT, PT spelt out in its legend.
-Figures 6 and S3 are one column wide (3.5 in); no figure has a panel letter.
+Supplementary Figure S2 (``figs/figS2_cross``), with the method codes ET, UT, RT, PT spelt out in its legend. Figure
+S3 is one column wide (3.5 in); no figure has a panel letter.
+
+Layout of Figure 6. Figures 5, 6 and 7 stand side by side in one row across the full text width (522 pt), each in its
+own minipage at its natural size: Figure 5 163.5 x 160 pt, Figure 6 174 x 160 pt (2.4167 x 2.2222 in), Figure 7
+163.5 x 160 pt (501 pt in all plus two 10.5 pt gaps); the three axes tops lie 21 pt below the figure tops. Figure 6
+needs more than an equal third (167 pt): with its level names inside the axes at the right end, at 167 pt its pool
+names would come within 3 pt of each other and run together. Pools run along x, the coefficient along y, with points,
+intervals, thin joining lines, the dotted zero line and the THERP lines. The pool names are 7 pt, broken over several
+lines ("Latent / prints / 2011"; "(miss)" under erroneous excluded, "(false / alarm)" under erroneous definitive, so
+that name has four lines), and stand at uneven positions (POLICY_X_PT, in points from the left end of the axes) chosen
+so that neighbouring names are all about 4.5 pt apart (the script stops below 4 pt); the "Bloodstain" bracket is as
+wide as the two bloodstain names and runs under the fourth line (34.3 pt below the axis); the level names high,
+moderate and low are inside the axes, right-aligned at its right end, 1.5 pt above their lines, clear of the last
+pool's points, intervals and joining line; the legend is above the axes. Rule A and rule B sit 4 pt left and right of
+the pool position. The script stops if a text leaves the figure, two texts overlap, a level name comes within 1 pt of
+a data line or marker, or the bracket does not run between the pool names and the group name.
 
 Panels (all numbers read from stored result files, none written in this script):
   (a) Points: ``policy_r1.csv``, ``denom == PRES`` and (dataset, mode, C_scope) in POLICY_CELLS
@@ -22,8 +37,9 @@ Panels (all numbers read from stored result files, none written in this script):
       ``rho1`` is the automatic eddy current, drawn hollow); ``rho1`` and ``rho2`` (points only,
       marker by method) and ``phi``. The interval of ``phi`` is two-way (``lo``, ``hi`` of
       ``analysis == cross_excl_twoway``, ``stat == phi``: flaws, method-1 columns and method-2
-      columns resampled, 95%); its point is checked to equal the ``cross_excl`` point. A short grey
-      horizontal line marks sqrt(rho1 * rho2), the geometric mean of the two per-method coefficients.
+      columns resampled, 95%); its point is checked to equal the ``cross_excl`` point. A grey dashed
+      horizontal segment marks sqrt(rho1 * rho2), the geometric mean of the two per-method coefficients
+      (dashed and 1.0 pt thin, so that it does not read as an error-bar cap; its legend entry is drawn the same way).
 Reference lines (definitions): THERP low 0.05, moderate 1/7, high 0.5, named at the right of every panel.
 
 Run (from ``spike/``). Figure 6, panel (a):
@@ -80,11 +96,11 @@ Y_LIM = (-0.05, 0.72)
 
 # (dataset, mode, C_scope) -> tick label
 POLICY_CELLS: dict[tuple[str, str, str], str] = {
-    ("fbi", "FE", "C_narrow"): "Latent\n2011",
-    ("latent2025", "FE", "C_narrow"): "Latent\n2025",
+    ("fbi", "FE", "C_narrow"): "Latent\nprints\n2011",
+    ("latent2025", "FE", "C_narrow"): "Latent\nprints\n2025",
     ("footwear", "FE_strict", "C_narrow"): "Footwear",
-    ("blood", "TruePrompt_E", "C_narrow"): "erroneous\nexcluded",
-    ("blood", "FalsePrompt_D", "C_narrow"): "erroneous\ndefinitive",
+    ("blood", "TruePrompt_E", "C_narrow"): "erroneous\nexcluded\n(miss)",
+    ("blood", "FalsePrompt_D", "C_narrow"): "erroneous\ndefinitive\n(false\nalarm)",
 }
 # the two bloodstain cells in the order of Tables 3 and 6: erroneous excluded first
 # the two bloodstain ticks share a group label "Bloodstain" under a thin bracket (a full
@@ -115,7 +131,7 @@ CROSS_PAIRS: dict[str, tuple[str, str, str, bool]] = {
 # method -> code used in the tick labels of Figure S2 (spelt out in its legend)
 METHOD_CODE: dict[str, str] = {"eddy current": "ET", "ultrasonic": "UT", "radiographic": "RT", "penetrant": "PT"}
 
-# layout in inches: a one-column frame with the axes of (a) above those of (b), from which the two single-panel
+# layout in inches: a one-column frame with the axes of (a) above those of (b), from which the single-panel
 # figures take their axes; Figure S2 on its own
 TICK_PT = 7.5  # tick labels; legends and level names 7 pt, axis labels and panel letters 8 pt
 MAIN_SIZE = (3.5, 4.45)
@@ -123,16 +139,32 @@ MAIN_LEFT, MAIN_RIGHT = 0.46, 0.44  # y label and ticks; THERP level names
 MAIN_AX_H = 1.42
 MAIN_B_BOTTOM = 0.40  # two-line tick labels of (b)
 MAIN_A_BOTTOM = MAIN_B_BOTTOM + MAIN_AX_H + 0.32 + 0.55  # legend of (b), then tick labels and bracket of (a)
-BLOOD_LINE_PT = 22  # bracket of the two bloodstain ticks, points below the axis
+# Figure 6 in the row of Figures 5, 6 and 7: 174 x 160 pt (Figures 5 and 7 are 163.5 pt wide; 501 pt in
+# all plus two 10.5 pt gaps fill the 522 pt text width); axes top 21 pt below the figure top, as in Figures 5 and 7.
+# Layout in points. The x data unit of Figure 6 is one point from the left end of its axes.
+ROW_H_PT, ROW_TOP_PT = 160.0, 21.0
+POLICY_W_PT = 174.0
+POLICY_LEFT_PT, POLICY_RIGHT_PT, POLICY_BOTTOM_PT = 26.5, 0.6, 44.0  # y label and ticks; right edge; pool names
+# pool positions: the gaps between neighbouring names (widths 17.8, 17.8, 26.4, 27.5, 27.5 pt at 7 pt) are all about
+# 4.5 pt, so the positions are not evenly spaced; right of the last pool 26.4 pt stay free for the level names
+POLICY_X_PT = (8.0, 30.5, 57.0, 88.5, 120.5)
+POLICY_DX_PT = 4.0  # rule A this far left, rule B this far right of the pool position
+POLICY_TICK_PT = 7.0  # pool names and the bloodstain group name (at 7.5 pt the names do not fit side by side)
+# bracket under the bloodstain names, points below the axis, under four lines of 7 pt
+POLICY_BLOOD_LINE_PT = 34.3
+LEVEL_LIFT_PT = 1.5  # level names this far above their lines
+LEGEND_LIFT_PT = 1.5  # legend this far above the axes
+FIG_EDGE_PT = 0.5  # every text stays at least this far inside the figure
+LABEL_GAP_PT = 4.0  # least horizontal gap between two tick labels of Figure 6
 # single-panel figures: axes width and height (inches) of that frame; the top margin is the one above (a) there (its
 # legend), the bottom margins those below each panel
 TOP_IN = MAIN_SIZE[1] - MAIN_A_BOTTOM - MAIN_AX_H  # 0.34 in: legend above the axes
-A_BOTTOM_IN = 0.55 + 0.03  # tick labels and bloodstain bracket of (a) (0.55 in the frame, plus a margin)
 B_BOTTOM_IN = MAIN_B_BOTTOM
 CROSS_SIZE = (4.3, 3.0)
 CROSS_LEFT, CROSS_RIGHT = 0.46, 0.44
 CROSS_BOTTOM, CROSS_AX_H = 0.40, 1.95
-GEO_HALF = 0.09  # half width of the geometric-mean line, in category units
+GEO_HALF = 0.125  # half width of the geometric-mean segment, in category units
+GEO_LW, GEO_LS = 1.0, (0, (2.2, 1.4))  # dashed, so the segment does not read as an error-bar cap
 CROSS_ANALYSIS = "cross_excl"  # nde_pairs.csv: pairs of one technician dropped
 CROSS_TWOWAY = "cross_excl_twoway"  # same pair set, two-way bootstrap (interval of phi)
 
@@ -334,7 +366,7 @@ def _legend_above(ax: plt.Axes, handles: list[Line2D], ncol: int = 1) -> None:
 
 
 def _rc() -> None:
-    """Fonts and line widths of all panels (Times New Roman, STIX for mathematics)."""
+    """Fonts and line widths of all panels (global figure rules: Times New Roman, STIX for mathematics)."""
     plt.rcParams.update({**FONT, "svg.fonttype": "none", "pdf.fonttype": 42, "font.size": TICK_PT,
                          "axes.linewidth": 0.6, "xtick.major.width": 0.6, "ytick.major.width": 0.6,
                          "xtick.major.size": 2.5, "ytick.major.size": 2.5})
@@ -355,38 +387,148 @@ def _save(fig: plt.Figure, out: Path) -> None:
     plt.close(fig)
 
 
+def _pt(fig: plt.Figure) -> float:
+    """Points per display unit of the figure."""
+    return 72.0 / fig.dpi
+
+
+def _data_hits(ax: plt.Axes, box: matplotlib.transforms.Bbox, pad: float) -> list[str]:
+    """Data lines and markers of the axes that touch a display box.
+
+    Args:
+        ax: Axes whose ``lines`` drawn in data coordinates are tested (reference lines drawn with ``axhline`` are not
+            data and are skipped).
+        box: Box in display units.
+        pad: Clearance in display units added around the box.
+
+    Returns:
+        A short description of every element that touches the box.
+    """
+    b = matplotlib.transforms.Bbox.from_extents(box.x0 - pad, box.y0 - pad, box.x1 + pad, box.y1 + pad)
+    hits = []
+    for ln in ax.lines:
+        if ln.get_transform() != ax.transData:
+            continue
+        tpath = ln.get_transform().transform_path(ln.get_path())
+        if ln.get_linestyle() not in ("None", "", " ") and len(tpath.vertices) > 1 and tpath.intersects_bbox(b, False):
+            hits.append(f"line {ln.get_xydata().tolist()}")
+        if ln.get_marker() not in (None, "None", "", " "):
+            r = (ln.get_markersize() + ln.get_markeredgewidth()) / 2 / _pt(ax.figure)  # outer edge of the outline
+            for x, y in tpath.vertices:  # distance from the marker centre to the padded box
+                if math.hypot(max(b.x0 - x, 0.0, x - b.x1), max(b.y0 - y, 0.0, y - b.y1)) < r:
+                    hits.append(f"marker {ln.get_xydata().tolist()}")
+    return hits
+
+
+def _check_policy_layout(fig: plt.Figure, ax: plt.Axes, names: list[plt.Text], group: plt.Text,
+                         bracket_y: float) -> None:
+    """Stop unless every text of Figure 6 lies inside the figure, no two texts overlap, the level names miss the
+    data and the bloodstain bracket runs below the pool names.
+
+    Args:
+        fig: The figure, drawn.
+        ax: Its axes (with its legend).
+        names: The three level names.
+        group: The bloodstain group name under the bracket.
+        bracket_y: Height of the bracket in display units.
+
+    Raises:
+        ValueError: on the first problem found.
+    """
+    edge = FIG_EDGE_PT / _pt(fig)
+    fb = fig.bbox
+    texts = ([t for t in ax.get_xticklabels() + ax.get_yticklabels() if t.get_text()]
+             + [ax.yaxis.label] + names + [group])
+    boxes = [(t.get_text(), t.get_window_extent()) for t in texts] + [("legend", ax.get_legend().get_window_extent())]
+    for name, b in boxes:
+        if b.x0 < fb.x0 + edge or b.x1 > fb.x1 - edge or b.y0 < fb.y0 + edge or b.y1 > fb.y1 - edge:
+            raise ValueError(f"Figure 6: {name!r} reaches the figure edge ({b.bounds})")
+    for i, (n1, b1) in enumerate(boxes):
+        for n2, b2 in boxes[i + 1:]:
+            if b1.overlaps(b2):
+                raise ValueError(f"Figure 6: {n1!r} overlaps {n2!r}")
+    for t in names:
+        hits = _data_hits(ax, t.get_window_extent(), 1.0 / _pt(fig))
+        if hits:
+            raise ValueError(f"Figure 6: level name {t.get_text()!r} touches {hits}")
+    low = min(t.get_window_extent().y0 for t in ax.get_xticklabels())
+    if bracket_y >= low or group.get_window_extent().y1 >= bracket_y:
+        raise ValueError("Figure 6: the bloodstain bracket does not run between the pool names and the group name")
+    LOG.info("Figure 6 layout: %d texts inside the figure, none overlapping; level names clear of the data by 1 pt; "
+             "bracket %.1f pt below the lowest pool name", len(boxes), (low - bracket_y) * _pt(fig))
+
+
 def draw_policy(policy: list[tuple[str, Est, Est]], out: Path) -> None:
-    """Draw panel (a) alone (Figure 6), without a panel letter, and save as PDF and SVG.
+    """Draw Figure 6 (panel (a)) for the row of Figures 5-7, without a panel letter, as PDF and SVG.
 
     Args:
         policy: Panel (a) data.
         out: Output path without suffix.
+
+    Raises:
+        ValueError: if two pool names come closer than LABEL_GAP_PT, a text leaves the figure, two texts overlap, a
+            level name touches the data or the bracket is misplaced.
     """
     _rc()
-    size = (MAIN_SIZE[0], A_BOTTOM_IN + MAIN_AX_H + TOP_IN)
-    fig = plt.figure(figsize=size)
-    ax_a = _axes_in(fig, MAIN_LEFT, A_BOTTOM_IN, MAIN_SIZE[0] - MAIN_LEFT - MAIN_RIGHT, MAIN_AX_H)
+    fig = plt.figure(figsize=(POLICY_W_PT / 72.0, ROW_H_PT / 72.0))
+    ax_w = POLICY_W_PT - POLICY_LEFT_PT - POLICY_RIGHT_PT
+    ax_h = ROW_H_PT - POLICY_BOTTOM_PT - ROW_TOP_PT
+    ax_a = fig.add_axes((POLICY_LEFT_PT / POLICY_W_PT, POLICY_BOTTOM_PT / ROW_H_PT, ax_w / POLICY_W_PT,
+                         ax_h / ROW_H_PT))
     fc = METHOD_STYLE["forensic examination"][0]
-
-    _setup(ax_a, [p[0] for p in policy])
-    for i, (_, a, b) in enumerate(policy):
-        _pair(ax_a, i, a, b, _marker_kw("forensic examination", False), _marker_kw("forensic examination", True), fc)
-    name, i0, i1 = BLOOD_GROUP
-    tf = ax_a.get_xaxis_transform()
-    line_off = matplotlib.transforms.ScaledTranslation(0, -BLOOD_LINE_PT / 72, fig.dpi_scale_trans)
-    text_off = matplotlib.transforms.ScaledTranslation(0, -(BLOOD_LINE_PT + 2) / 72, fig.dpi_scale_trans)
-    ax_a.plot([i0 - 0.38, i1 + 0.38], [0, 0], transform=tf + line_off, color="#555555", lw=0.5, clip_on=False)
-    ax_a.text(0.5 * (i0 + i1), 0, name, transform=tf + text_off, ha="center", va="top", fontsize=TICK_PT)
-    _legend_above(ax_a, [
+    # THERP levels (definitions), named inside the axes at the right end, just above each line
+    names = []
+    for y, name in THERP_REF:
+        ax_a.axhline(y, color="#b0b0b0", lw=0.6, zorder=0)
+        names.append(ax_a.annotate(name, xy=(1.0, y), xycoords=("axes fraction", "data"), xytext=(0.0, LEVEL_LIFT_PT),
+                                   textcoords="offset points", ha="right", va="bottom", fontsize=7))
+    ax_a.axhline(0.0, color="#d8d8d8", lw=0.5, ls=(0, (2, 2)), zorder=0)
+    ax_a.set_xticks(POLICY_X_PT)
+    ax_a.set_xticklabels([p[0] for p in policy], fontsize=POLICY_TICK_PT)
+    ax_a.set_xlim(0.0, ax_w)
+    ax_a.set_ylim(*Y_LIM)
+    ax_a.set_yticks([0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6])
+    ax_a.tick_params(axis="x", length=0, pad=3)
+    ax_a.tick_params(axis="y", labelsize=TICK_PT)
+    ax_a.set_ylabel("Dependence coefficient", fontsize=8, labelpad=2.5)
+    for s in ("top", "right"):
+        ax_a.spines[s].set_visible(False)
+    for x, (_, a, b) in zip(POLICY_X_PT, policy):
+        _pair(ax_a, x, a, b, _marker_kw("forensic examination", False), _marker_kw("forensic examination", True), fc,
+              dx=POLICY_DX_PT)
+    lift = matplotlib.transforms.ScaledTranslation(0.0, LEGEND_LIFT_PT / 72.0, fig.dpi_scale_trans)
+    ax_a.legend(handles=[
         Line2D([], [], label="Rule A: repeat of the same error", **_marker_kw("forensic examination", False)),
         Line2D([], [], label="Rule B: no correct conclusive answer", **_marker_kw("forensic examination", True)),
-    ])
-    LOG.info("Figure 6 (panel a): %.2f x %.2f in", *size)
+    ], loc="lower left", bbox_to_anchor=(0.0, 1.0), bbox_transform=ax_a.transAxes + lift, fontsize=7, frameon=False,
+        handletextpad=0.3, borderaxespad=0.0, borderpad=0.0, labelspacing=0.3)
+    fig.canvas.draw()
+    boxes = sorted((t.get_window_extent() for t in ax_a.get_xticklabels()), key=lambda b: b.x0)
+    gaps = [(b2.x0 - b1.x1) * 72 / fig.dpi for b1, b2 in zip(boxes, boxes[1:])]
+    LOG.info("Figure 6 tick label gaps (pt): %s", ", ".join(f"{g:.1f}" for g in gaps))
+    if min(gaps) < LABEL_GAP_PT:
+        raise ValueError(f"Figure 6: tick labels {min(gaps):.1f} pt apart, less than {LABEL_GAP_PT} pt")
+    # bracket under the two bloodstain names, as wide as they are, with the group name below
+    name, i0, i1 = BLOOD_GROUP
+    inv = ax_a.transData.inverted()
+    lab = ax_a.get_xticklabels()
+    x0 = inv.transform((lab[i0].get_window_extent().x0, 0.0))[0]
+    x1 = inv.transform((lab[i1].get_window_extent().x1, 0.0))[0]
+    tf = ax_a.get_xaxis_transform()
+    line_off = matplotlib.transforms.ScaledTranslation(0, -POLICY_BLOOD_LINE_PT / 72, fig.dpi_scale_trans)
+    text_off = matplotlib.transforms.ScaledTranslation(0, -(POLICY_BLOOD_LINE_PT + 2) / 72, fig.dpi_scale_trans)
+    ax_a.plot([x0, x1], [0, 0], transform=tf + line_off, color="#555555", lw=0.5, clip_on=False)
+    group = ax_a.text(0.5 * (x0 + x1), 0, name, transform=tf + text_off, ha="center", va="top",
+                      fontsize=POLICY_TICK_PT)
+    fig.canvas.draw()
+    bracket_y = ax_a.bbox.y0 - POLICY_BLOOD_LINE_PT / _pt(fig)
+    _check_policy_layout(fig, ax_a, names, group, bracket_y)
+    LOG.info("Figure 6 (panel a): %.1f x %.1f pt, axes %.1f x %.1f pt", POLICY_W_PT, ROW_H_PT, ax_w, ax_h)
     _save(fig, out)
 
 
 def draw_person(person: list[tuple[str, Est, Est]], out: Path) -> None:
-    """Draw panel (b) alone (Supplementary Figure S3), without a panel letter, and save as PDF and SVG.
+    """Draw panel (b) (Supplementary Figure S3), without a panel letter, and save as PDF and SVG.
 
     Args:
         person: Panel (b) data.
@@ -410,9 +552,10 @@ def draw_person(person: list[tuple[str, Est, Est]], out: Path) -> None:
 
 
 def draw_cross(cross: list[tuple[str, str, str, bool, Est, Est, Est]], out: Path) -> None:
-    """Draw panel (c) alone (Supplementary Figure S2) and save as PDF and SVG.
+    """Draw panel (c) (Supplementary Figure S2) and save as PDF and SVG.
 
-    The method codes of the tick labels are spelt out in the legend.
+    The method codes of the tick labels are spelt out in the legend, so the figure does not rely on the caption
+    of Figure 6.
 
     Args:
         cross: Panel (c) data.
@@ -426,7 +569,8 @@ def draw_cross(cross: list[tuple[str, str, str, bool, Est, Est, Est]], out: Path
     for i, (_, m1, m2, auto1, r1, r2, ph) in enumerate(cross):
         ax.plot([i - dx, i, i + dx], [r1.est, ph.est, r2.est], color=LINK_GREY, lw=0.6, zorder=1)
         geo = math.sqrt(r1.est * r2.est)
-        ax.plot([i - GEO_HALF, i + GEO_HALF], [geo, geo], color=GEO_GREY, lw=1.4, solid_capstyle="butt", zorder=2)
+        ax.plot([i - GEO_HALF, i + GEO_HALF], [geo, geo], color=GEO_GREY, lw=GEO_LW, ls=GEO_LS, dash_capstyle="butt",
+                zorder=2)
         _interval(ax, i, ph, CROSS_COLOUR)
         ax.plot([i - dx], [r1.est], zorder=3, **_marker_kw(m1, auto1))
         ax.plot([i + dx], [r2.est], zorder=3, **_marker_kw(m2, False))
@@ -435,7 +579,7 @@ def draw_cross(cross: list[tuple[str, str, str, bool, Est, Est, Est]], out: Path
          for m, code in METHOD_CODE.items()]
     h.append(Line2D([], [], label="Eddy current, automatic (ET auto)", **_marker_kw("eddy current", True)))
     h.append(Line2D([], [], label=r"Cross-method $\varphi_{12}$, 95% interval", **_cross_kw()))
-    h.append(Line2D([], [], color=GEO_GREY, lw=1.4, solid_capstyle="butt",
+    h.append(Line2D([], [], color=GEO_GREY, lw=GEO_LW, ls=GEO_LS, dash_capstyle="butt",
                     label=r"Geometric mean $\sqrt{\rho_1 \rho_2}$"))
     _legend_above(ax, h, ncol=2)
     _save(fig, out)

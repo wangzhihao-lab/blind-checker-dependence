@@ -3,7 +3,8 @@
 Each panel is one object pool. For every item (a crack, a same-source print pair, a skin lesion) the error rate is
 the number of people who erred on it divided by the number who judged it; the histogram counts items in 20 equal
 bins on [0, 1]. The grey dashed step line is the expected number of items per bin if every item in the pool had the
-same error probability p (the item-equal-weight mean error rate of the pool): for item i with n_i judgements the
+same error probability p (the item-equal-weight mean error rate of the pool; legend "Expected if all items were
+equally difficult"), drawn with a thin white halo so that it stays visible over any bar colour: for item i with n_i judgements the
 error count is Binomial(n_i, p), and the expected bin counts are the sum over items of the binomial probabilities
 that fall in each bin. Bins are assigned in integer arithmetic (bin = floor(20 m / n), the last bin closed), the same
 rule for the observed and the expected counts, so that rates such as 6/40 = 0.15 do not slip into the lower bin
@@ -23,7 +24,7 @@ Pools and readers (all imported, no data reading written here):
 Colours and shapes come from ``fig2_rho_pools`` (same colour per method as Figure 3). The y axis is linear in (a),
 (b) and (d) (41 to 81 items, counts up to 34); panel (c) has 519 items with counts from 1 to 346 in one panel, so its
 y axis is symmetric-logarithmic (linear below 1, logarithmic above), which keeps the single items in the tail and the
-large zero bin readable at the same time.
+large zero bin readable at the same time; the panel says "log scale" beside the top of its y axis.
 
 The log (``--log``) records, per panel, the number of items and judgements, p and rho from the per-item counts, the
 observed and expected bin counts, and the checks of p and rho against ``pools_summary.csv``, ``twoway_r1.csv``,
@@ -53,6 +54,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib import patheffects
 from matplotlib.lines import Line2D
 from matplotlib.ticker import FixedLocator, NullLocator
 from scipy.stats import binom
@@ -69,6 +71,8 @@ N_BINS = 20
 TOL = 1e-6
 REF_COLOUR = "#666666"
 REF_DASH = (0, (3.0, 1.6))
+# a thin white halo under each dash keeps the reference line visible over any bar colour, also in greyscale
+REF_HALO = [patheffects.withStroke(linewidth=0.9 + 1.4, foreground="white")]
 FIG_W, FIG_H = 7.0, 2.35
 FBI_CELL = rt.Cell("fbi", "FE", "PRES", 1, frozenset({"EXC"}), frozenset())
 
@@ -300,7 +304,7 @@ def draw(pools: list[Pool], out: Path) -> None:
         col = f2.METHOD_STYLE[pool.method][0]
         ax.bar(edges[:-1], obs, width=1.0 / N_BINS, align="edge", color=col, edgecolor=f2.EDGE_DARK,
                linewidth=0.35, zorder=2)
-        ax.stairs(exp, edges, baseline=None, color=REF_COLOUR, lw=0.9, ls=REF_DASH, zorder=3)
+        ax.stairs(exp, edges, baseline=None, color=REF_COLOUR, lw=0.9, ls=REF_DASH, zorder=3, path_effects=REF_HALO)
         ax.set_xlim(0.0, 1.0)
         ax.set_xticks([0.0, 0.25, 0.5, 0.75, 1.0], ["0", "0.25", "0.5", "0.75", "1"])
         top = max(obs.max(), exp.max())
@@ -311,6 +315,8 @@ def draw(pools: list[Pool], out: Path) -> None:
             ax.yaxis.set_major_locator(FixedLocator(ticks))
             ax.set_yticklabels([str(t) for t in ticks])
             ax.yaxis.set_minor_locator(NullLocator())
+            ax.text(0.04, 0.99, "log scale", transform=ax.transAxes, ha="left", va="top", fontsize=7,
+                    color=REF_COLOUR, style="italic")
         else:
             ax.set_ylim(0.0, top * 1.42)
             ax.yaxis.get_major_locator().set_params(integer=True, nbins=5)
@@ -323,7 +329,8 @@ def draw(pools: list[Pool], out: Path) -> None:
                 fontsize=7.5, linespacing=1.3)
     axes[0].set_ylabel("Number of items", fontsize=8)
     fig.text(0.5, 0.015, "Share of people who erred on the item", ha="center", va="bottom", fontsize=8)
-    handle = Line2D([], [], color=REF_COLOUR, lw=0.9, ls=REF_DASH, label="All items equally difficult")
+    handle = Line2D([], [], color=REF_COLOUR, lw=0.9, ls=REF_DASH, path_effects=REF_HALO,
+                    label="Expected if all items were equally difficult")
     fig.legend(handles=[handle], loc="lower right", bbox_to_anchor=(0.992, 0.0), fontsize=7, frameon=False,
                handlelength=2.6, borderpad=0.2)
     out.parent.mkdir(parents=True, exist_ok=True)

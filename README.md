@@ -62,7 +62,7 @@ All scripts are in `code/`. Each script's docstring states its inputs, estimator
 | Dermoscopy | `r1_derm.py` |
 | Aircraft inspection | `r1_nde.py`, `r1_nde_twoway.py`, `r1_nde_pairs.py`, `r1_nde_notinsp.py`, `r1_nde_cols.py`, `r1_pool_sizes.py`, `r1_decomp.py`, `r1_mix.py`, `r1_psa_example.py`, `r1_coppe_check.py` |
 | Across pools | `r1_review_updates.py`, `r1_pools_summary.py`, `r1_chain_twoway.py`, `r1_level_score.py`, `r1_level_pooled.py`, `r1_cover_pooled.py`, `r1_sens5.py`, `r1_worked_example.py` |
-| Published counts and SACADA | `r1_published.py`, `r1_published_lowp.py`, `r1_sacada.py` |
+| Published counts and SACADA | `r1_published.py`, `r1_published_lowp.py`, `r1_sacada.py`, `r1_sacada_single.py` |
 | Figures | `fig1_overview.py`, `fig_item_rates.py`, `fig2_rho_pools.py`, `fig3_item_person.py`, `fig4_size.py`, `fig5_checks.py`, `fig6_rho_vs_p.py`, `fig7_contrasts.py` |
 | Tables | `make_tables.py` (LaTeX tables from the result files, with cell-by-cell checks; `--compile` also compiles each table with `pdflatex` to measure its width) |
 | Shared module | `numbers_map.py` (pool codes and labels and readers of the result files, imported by `r1_level_score.py`, `r1_published_lowp.py`, `r1_handwriting.py` and `fig1_overview.py`; it also maps the numbers of the paper's text to the result files) |
@@ -131,7 +131,7 @@ Put each file at the path shown (relative to the run folder of Section 5) or pas
 
 ### 5.1 Environment
 
-The results in the paper were computed on macOS (Apple silicon) with CPython 3.12.12 run through uv 0.10.7, and numpy 2.5.4, scipy 1.18.1, openpyxl 3.1.5, xlrd 2.0.1 (`r1_sacada.py` only) and matplotlib (figures and `r1_pools_summary.py`; tested with matplotlib 3.11.2). `r1_coppe_check.py` also needs `pdftotext` (poppler). Every script runs in seconds to a few minutes on one core.
+The results in the paper were computed on macOS (Apple silicon) with CPython 3.12.12 run through uv 0.10.7, and numpy 2.5.4, scipy 1.18.1, openpyxl 3.1.5, xlrd 2.0.1 (`r1_sacada.py` and `r1_sacada_single.py` only) and matplotlib (figures and `r1_pools_summary.py`; tested with matplotlib 3.11.2). `r1_coppe_check.py` also needs `pdftotext` (poppler). Every script runs in seconds to a few minutes on one core.
 
 ### 5.2 Folder layout
 
@@ -209,6 +209,7 @@ $UV python -I $C/r1_published.py --pairs ../data/published/published_pairs.csv -
 $UV python -I $C/r1_published_lowp.py --counts ../data/published/published_lowp_counts.csv --pairs published_r1.csv --root .. --out published_lowp.csv --log published_lowp.log --boot 4000
 $UV python -I $C/r1_handwriting.py --data $D/hw2022/pnas.2119944119.sd02.xlsx --root .. --lowp-log published_lowp.log --out .
 uv run --no-project --python 3.12 --with numpy==2.5.4 --with xlrd==2.0.1 python -I $C/r1_sacada.py --dir $D/sacada --out . --boot 4000
+uv run --no-project --python 3.12 --with numpy==2.5.4 --with xlrd==2.0.1 python -I $C/r1_sacada_single.py --dir $D/sacada --sacada sacada_r1.csv --out . --boot 4000
 ```
 
 Figures (written to `run/figs/`, PDF and SVG) and tables (written to `run/tables/`):
@@ -216,9 +217,9 @@ Figures (written to `run/figs/`, PDF and SVG) and tables (written to `run/tables
 ```bash
 mkdir -p ../figs ../tables
 P="$UV --with matplotlib==3.11.2 python -I"
-$P $C/fig1_overview.py --root .. --out ../figs/fig1_overview
+$P $C/fig1_overview.py --root .. --out ../figs/fig1_overview   # add --icons <folder> to embed the two pictures (see below)
 $P $C/fig_item_rates.py --rows $N/havecracks_rowtotals_m.csv --fbi $D/latent2011/fbi_testresponses.txt --derm-data $D/kurvers2016/pnas.1601827113.sd01.xlsx --pools pools_summary.csv --twoway twoway_r1.csv --derm derm_r1.csv --nde nde_r1.csv --out ../figs/fig_item_rates --log fig_item_rates.log
-$P $C/fig2_rho_pools.py --twoway twoway_r1.csv --ndetwoway nde_twoway_r1.csv --review review_updates.csv --spencer $N/spencer1996_table8.csv --derm derm_r1.csv --pools pools_summary.csv --nde nde_r1.csv --out ../figs/fig2_rho_pools
+$P $C/fig2_rho_pools.py --twoway twoway_r1.csv --ndetwoway nde_twoway_r1.csv --review review_updates.csv --spencer $N/spencer1996_table8.csv --derm derm_r1.csv --pools pools_summary.csv --nde nde_r1.csv --pooled level_pooled.csv --out ../figs/fig2_rho_pools
 $P $C/fig3_item_person.py --twoway twoway_r1.csv --ndetwoway nde_twoway_r1.csv --derm derm_r1.csv --out ../figs/fig3_item_person
 $P $C/fig4_size.py --review review_updates.csv --out ../figs/fig4_size
 $P $C/fig4_size.py --panel b --mix mix_r1.csv --out ../figs/figS1_sizemix
@@ -230,6 +231,8 @@ $P $C/fig5_checks.py --panel b --review review_updates.csv --chain-twoway chain_
 $P $C/fig6_rho_vs_p.py --twoway twoway_r1.csv --nde nde_r1.csv --review review_updates.csv --derm derm_r1.csv --pools pools_summary.csv --lowp published_lowp.csv --published published_r1.csv --sacada sacada_r1.csv --handwriting handwriting_r1.csv --out ../figs/fig6_rho_vs_p
 $UV python -I $C/make_tables.py --spike . --out ../tables
 ```
+
+The fingerprint and the skin lesion in Figure 1 are third-party icon pictures (`fingerprint.png`, `irritation.png`) and are not part of this package. Without `--icons`, `fig1_overview.py` leaves the two pictures out and draws the rest of the figure unchanged.
 
 ### 5.4 Checks
 
